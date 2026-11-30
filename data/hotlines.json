@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-11-28",
+  "lastChangedOn": "2026-11-30",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -1652,13 +1652,15 @@
         "checkedOn": "2026-10-25",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-29"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-11-29",
       "links": {
         "guide": "https://pay-call.com/call/td-bank-from-abroad",
         "reachGuide": null
@@ -22456,13 +22458,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/fr/banks/providers/boursobank",
         "reachGuide": null
@@ -25798,7 +25802,7 @@
       "kind": "bank",
       "department": "Everyday banking · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+918026599990",
         "display": "+91 80 2659 9990"
@@ -25811,13 +25815,33 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-11-30T06:42:43.474Z",
+        "number": "+918026599990",
+        "heard": "menu",
+        "firstAnnouncement": "The State Bank of India (SBI) line opens with a language menu: press 2 for English or 9 for other languages.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English"
+          },
+          {
+            "key": "9",
+            "label": "Other languages"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-11-30",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/in/banks/providers/state-bank-of-india",
         "reachGuide": null
@@ -25842,13 +25866,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/in/banks/providers/hdfc-bank",
         "reachGuide": null
@@ -25891,7 +25917,7 @@
       "kind": "bank",
       "department": "Everyday banking · Non-resident Indian (NRI) customers · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+914030998025",
         "display": "+91 40 3099 8025"
@@ -25904,13 +25930,49 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-11-30T06:02:39.646Z",
+        "number": "+914030998025",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to ICICI Bank NRI phone banking. Press 0 to report a lost card or unblock a card, * for new products and services, 1 for bank accounts, 2 for remittance, 3 for loans and 4 for NRI credit or Forex cards.",
+        "options": [
+          {
+            "key": "0",
+            "label": "Report lost card or unblock card"
+          },
+          {
+            "key": "*",
+            "label": "New products and services"
+          },
+          {
+            "key": "1",
+            "label": "Bank accounts"
+          },
+          {
+            "key": "2",
+            "label": "Remittance"
+          },
+          {
+            "key": "3",
+            "label": "Loans"
+          },
+          {
+            "key": "4",
+            "label": "NRI credit card or Forex card"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-11-30",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/in/banks/providers/icici-bank",
         "reachGuide": null
@@ -25922,7 +25984,7 @@
       "kind": "bank",
       "department": "Everyday banking · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+914067174100",
         "display": "+91 40 6717 4100"
@@ -25935,13 +25997,41 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-11-30T06:12:41.154Z",
+        "number": "+914067174100",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Axis Bank NRI phone banking. Press 0 to report a lost card or unauthorized transactions, 1 for existing NRI account information, 2 for Forex card, 3 for remittance queries.",
+        "options": [
+          {
+            "key": "0",
+            "label": "Report lost card or unauthorized transactions"
+          },
+          {
+            "key": "1",
+            "label": "Existing NRI account information"
+          },
+          {
+            "key": "2",
+            "label": "Forex card"
+          },
+          {
+            "key": "3",
+            "label": "Remittance queries"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-11-30",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/in/banks/providers/axis-bank",
         "reachGuide": null
@@ -26121,13 +26211,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/in/banks/providers/federal-bank",
         "reachGuide": null
@@ -27144,13 +27236,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/mizuho-bank",
         "reachGuide": null
@@ -27175,13 +27269,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/smbc-trust-bank-prestia",
         "reachGuide": null
@@ -27237,13 +27333,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/rakuten-bank",
         "reachGuide": null
@@ -27268,13 +27366,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/seven-bank",
         "reachGuide": null
@@ -27299,13 +27399,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/sony-bank",
         "reachGuide": null
@@ -27330,13 +27432,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/sony-bank",
         "reachGuide": null
@@ -27361,13 +27465,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/resona-bank",
         "reachGuide": null
@@ -28725,13 +28831,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/bdo-unibank",
         "reachGuide": null
@@ -28756,13 +28864,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/bpi",
         "reachGuide": null
@@ -28787,13 +28897,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/metrobank",
         "reachGuide": null
@@ -28818,13 +28930,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/philippine-national-bank",
         "reachGuide": null
@@ -28849,13 +28963,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/unionbank",
         "reachGuide": null
@@ -28880,13 +28996,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/rcbc",
         "reachGuide": null
@@ -28911,13 +29029,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/security-bank",
         "reachGuide": null
@@ -28942,13 +29062,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/chinabank",
         "reachGuide": null
@@ -28973,13 +29095,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/landbank",
         "reachGuide": null
@@ -29004,13 +29128,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ph/banks/providers/asia-united-bank",
         "reachGuide": null
@@ -30399,13 +30525,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/intesa-sanpaolo",
         "reachGuide": null
@@ -30461,13 +30589,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/unicredit",
         "reachGuide": null
@@ -30523,13 +30653,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/banco-bpm",
         "reachGuide": null
@@ -30554,13 +30686,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/monte-dei-paschi-di-siena",
         "reachGuide": null
@@ -30585,13 +30719,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/bper-banca",
         "reachGuide": null
@@ -30616,13 +30752,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/fineco",
         "reachGuide": null
@@ -30647,13 +30785,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/bancoposta",
         "reachGuide": null
@@ -30678,13 +30818,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/credit-agricole-italia",
         "reachGuide": null
@@ -30740,13 +30882,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/bnl",
         "reachGuide": null
@@ -30771,13 +30915,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/it/banks/providers/banca-sella",
         "reachGuide": null
@@ -34385,7 +34531,7 @@
       "kind": "bank",
       "department": "Everyday banking · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6469683700",
         "display": "+64 6 968 3700"
@@ -34398,13 +34544,37 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-29"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-11-29T21:22:38.722Z",
+        "number": "+6469683700",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Kia ora. Welcome to TSB\" and a privacy notice. It then offers a menu: 1 for general banking, 2 for scams or unusual account activity, 3 for term investments.",
+        "options": [
+          {
+            "key": "1",
+            "label": "General banking inquiries"
+          },
+          {
+            "key": "2",
+            "label": "Scams or unusual account activity"
+          },
+          {
+            "key": "3",
+            "label": "Term investments"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-11-29",
+      "lastChangedOn": "2026-11-29",
       "links": {
         "guide": "https://pay-call.com/directory/nz/banks/providers/tsb",
         "reachGuide": null
@@ -34571,7 +34741,7 @@
       "kind": "insurance",
       "department": "Customer service · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6433719000",
         "display": "+64 3 371 9000"
@@ -34584,13 +34754,49 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-29"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-11-29T22:32:39.602Z",
+        "number": "+6433719000",
+        "heard": "menu",
+        "firstAnnouncement": "The AMI Insurance line greets callers and offers a keypad menu: 1 for personal or landlord quotes and new policies, 2 to update an existing policy, 3 for claims, 4 for business insurance, 5 for farm and lifestyle insurance. Press 8 to repeat the menu.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Personal or landlord quote / new policy"
+          },
+          {
+            "key": "2",
+            "label": "Update existing policy"
+          },
+          {
+            "key": "3",
+            "label": "Claims inquiries"
+          },
+          {
+            "key": "4",
+            "label": "Business insurance"
+          },
+          {
+            "key": "5",
+            "label": "Farm and lifestyle insurance"
+          },
+          {
+            "key": "8",
+            "label": "Repeat menu"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-11-29",
+      "lastChangedOn": "2026-11-29",
       "links": {
         "guide": "https://pay-call.com/directory/nz/insurance/providers/ami",
         "reachGuide": null
@@ -35731,13 +35937,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/hbl",
         "reachGuide": null
@@ -35948,13 +36156,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/bank-alfalah",
         "reachGuide": null
@@ -35979,13 +36189,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/standard-chartered-pakistan",
         "reachGuide": null
@@ -35997,7 +36209,7 @@
       "kind": "bank",
       "department": "Everyday banking · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+9221111014014",
         "display": "+92 21 111 014 014"
@@ -36010,13 +36222,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-11-30T07:02:40.785Z",
+        "number": "+9221111014014",
+        "heard": "queue",
+        "firstAnnouncement": "The line welcomes callers to the Bank AL Habib call center and offers English on key 2. It then transfers the call to a phone banking officer.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-11-30",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/bank-al-habib",
         "reachGuide": null
@@ -37392,7 +37620,7 @@
       "kind": "bank",
       "department": "Everyday banking · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31203434002",
         "display": "+31 20 343 40 02"
@@ -37405,13 +37633,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-11-30T08:42:39.051Z",
+        "number": "+31203434002",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers as ABN AMRO International Clients and asks them to press 2 for English.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-11-30",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/nl/banks/providers/abn-amro",
         "reachGuide": null
@@ -37436,13 +37680,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/nl/banks/providers/ing-netherlands",
         "reachGuide": null
@@ -37467,13 +37713,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/nl/banks/providers/rabobank",
         "reachGuide": null
@@ -37498,13 +37746,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/nl/banks/providers/rabobank",
         "reachGuide": null
@@ -37529,13 +37779,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/nl/banks/providers/asn-bank",
         "reachGuide": null
@@ -37560,13 +37812,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/nl/banks/providers/triodos-bank",
         "reachGuide": null
@@ -38242,13 +38496,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/bd/banks/providers/brac-bank",
         "reachGuide": null
@@ -38273,13 +38529,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/bd/banks/providers/city-bank",
         "reachGuide": null
@@ -38304,13 +38562,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/bd/banks/providers/islami-bank-bangladesh",
         "reachGuide": null
@@ -38924,13 +39184,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ro/banks/providers/banca-transilvania",
         "reachGuide": null
@@ -38955,13 +39217,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ro/banks/providers/banca-transilvania",
         "reachGuide": null
@@ -38986,13 +39250,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ro/banks/providers/bcr",
         "reachGuide": null
@@ -39017,13 +39283,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ro/banks/providers/brd",
         "reachGuide": null
@@ -39048,13 +39316,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ro/banks/providers/ing-romania",
         "reachGuide": null
@@ -39079,13 +39349,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ro/banks/providers/raiffeisen-romania",
         "reachGuide": null
@@ -39637,13 +39909,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ch/banks/providers/postfinance",
         "reachGuide": null
@@ -39668,13 +39942,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ch/banks/providers/zuercher-kantonalbank",
         "reachGuide": null
@@ -39730,13 +40006,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-30"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-11-30",
       "links": {
         "guide": "https://pay-call.com/directory/ch/banks/providers/swissquote",
         "reachGuide": null
