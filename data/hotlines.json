@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-11-30",
+  "lastChangedOn": "2026-12-01",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -172,7 +172,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-25"
+        "lastConfirmedOn": "2026-12-01"
       },
       "lastTestCall": {
         "testedAt": "2026-11-25T05:49:54.005Z",
@@ -219,17 +219,17 @@
       "waitOnHold": {
         "lowMinutes": 0,
         "highMinutes": 5,
-        "medianMinutes": 1,
+        "medianMinutes": 2,
         "method": "measured"
       },
       "callLength": {
         "lowMinutes": 0,
         "highMinutes": 5,
-        "medianMinutes": 1,
+        "medianMinutes": 2,
         "method": "measured"
       },
       "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-11-25",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/call/chase-from-abroad",
         "reachGuide": null
@@ -18428,7 +18428,7 @@
       "kind": "car-rental",
       "department": "After-rental customer service · Australian 1800 freephone number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+611800141000",
         "display": "1800 141 000"
@@ -18459,13 +18459,37 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T00:12:47.784Z",
+        "number": "+611800141000",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Avis Australia and offers a menu of 3 options. Press 1 for after-return inquiries or FAQs, 2 for an existing booking or a current rental, and 3 for a new rental.",
+        "options": [
+          {
+            "key": "1",
+            "label": "After return inquiry or FAQ"
+          },
+          {
+            "key": "2",
+            "label": "Existing booking or current rental"
+          },
+          {
+            "key": "3",
+            "label": "New rental"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/avis",
         "reachGuide": null
@@ -21197,7 +21221,7 @@
       "kind": "bank",
       "department": "Customer relations and complaints · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+499113693000",
         "display": "+49 911 369 30 00"
@@ -21210,13 +21234,37 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T08:55:38.017Z",
+        "number": "+499113693000",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Consorsbank. Press 1 for existing account holders, 2 for opening a new account, 3 for questions about Consors Finanz products and financing.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Existing account holders"
+          },
+          {
+            "key": "2",
+            "label": "Open a new account"
+          },
+          {
+            "key": "3",
+            "label": "Consors Finanz products and financing"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/de/banks/providers/consorsbank",
         "reachGuide": null
@@ -22666,7 +22714,7 @@
       "kind": "insurance",
       "department": "Roadside assistance · Standard French number",
       "country": "FR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+33140255886",
         "display": "+33 1 40 25 58 86"
@@ -22679,13 +22727,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T10:45:38.189Z",
+        "number": "+33140255886",
+        "heard": "menu",
+        "firstAnnouncement": "Allianz France's virtual assistant Emma greets callers and asks them not to share medical data. Callers say \"données personnelles\" for information on personal data use, or \"continuer\" to continue.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "fr"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/fr/insurance/providers/allianz-france",
         "reachGuide": null
@@ -22697,7 +22756,7 @@
       "kind": "insurance",
       "department": "Customer service · Standard French number",
       "country": "FR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+33140255295",
         "display": "+33 1 40 25 52 95"
@@ -22710,13 +22769,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T10:35:39.894Z",
+        "number": "+33140255295",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers at Allianz France with Alma, a virtual assistant. Callers say \"données personnelles\" for information on personal data handling, or \"continuer\" to continue.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "fr"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/fr/insurance/providers/allianz-france",
         "reachGuide": null
@@ -22741,13 +22811,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/fr/insurance/providers/maif",
         "reachGuide": null
@@ -22772,13 +22844,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/fr/insurance/providers/macif",
         "reachGuide": null
@@ -22790,7 +22864,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Standard French number",
       "country": "FR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+33184903646",
         "display": "+33 1 84 90 36 46"
@@ -22803,13 +22877,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T11:05:36.714Z",
+        "number": "+33184903646",
+        "heard": "menu",
+        "firstAnnouncement": "The Assurance Maladie line greets callers and asks them to say the département of their health insurance office, for example \"Rhône\" or \"69\".",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "fr"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/fr/insurance/providers/assurance-maladie",
         "reachGuide": null
@@ -22821,7 +22906,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Standard French number",
       "country": "FR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+33980980880",
         "display": "+33 9 80 98 08 80"
@@ -22834,13 +22919,33 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T11:35:37.111Z",
+        "number": "+33980980880",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Harmonie Mutuelle. Existing members press 1; to take out a contract or get a personalised quote, press 2.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Existing member"
+          },
+          {
+            "key": "2",
+            "label": "New contract or personalised quote"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "fr"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/fr/insurance/providers/harmonie-mutuelle",
         "reachGuide": null
@@ -22852,7 +22957,7 @@
       "kind": "insurance",
       "department": "Travel insurance assistance · Standard French number",
       "country": "FR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+33141858585",
         "display": "+33 1 41 85 85 85"
@@ -22865,13 +22970,29 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T10:55:36.831Z",
+        "number": "+33141858585",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with a virtual assistant for Europ Assistance, announces the name is changing to Redion, and asks callers to briefly describe their situation. Pressing # gives more information about call recording.",
+        "options": [
+          {
+            "key": "#",
+            "label": "More information about call recording"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "fr"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/fr/insurance/providers/europ-assistance",
         "reachGuide": null
@@ -26231,7 +26352,7 @@
       "kind": "insurance",
       "department": "Customer service · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+912262346234",
         "display": "+91 22 6234 6234"
@@ -26244,13 +26365,33 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T07:25:39.002Z",
+        "number": "+912262346234",
+        "heard": "menu",
+        "firstAnnouncement": "The HDFC ERGO line opens with a language menu: press 1 for English or 3 for other languages.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          },
+          {
+            "key": "3",
+            "label": "Other languages"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/in/insurance/providers/hdfc-ergo",
         "reachGuide": null
@@ -26386,7 +26527,7 @@
       "kind": "insurance",
       "department": "Travel insurance assistance · Policies excluding the Americas · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+912268227600",
         "display": "+91 22 6822 7600"
@@ -26399,13 +26540,37 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T08:25:37.542Z",
+        "number": "+912268227600",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with Tata AIG General Insurance and offers a menu: press 1 for cashless claim registration, 2 for value added services, 3 for any other query.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Cashless claim registration"
+          },
+          {
+            "key": "2",
+            "label": "Value added services"
+          },
+          {
+            "key": "3",
+            "label": "Any other query"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/in/insurance/providers/tata-aig",
         "reachGuide": null
@@ -27498,13 +27663,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/aflac-japan",
         "reachGuide": null
@@ -27560,13 +27727,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/sompo-himawari-life",
         "reachGuide": null
@@ -27653,13 +27822,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/dai-ichi-life",
         "reachGuide": null
@@ -27684,13 +27855,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/metlife-japan",
         "reachGuide": null
@@ -27715,13 +27888,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/japan-post-insurance",
         "reachGuide": null
@@ -27746,13 +27921,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/sompo-japan",
         "reachGuide": null
@@ -29161,13 +29338,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/malayan-insurance",
         "reachGuide": null
@@ -29192,13 +29371,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/standard-insurance",
         "reachGuide": null
@@ -29223,13 +29404,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/pioneer-insurance",
         "reachGuide": null
@@ -29254,13 +29437,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/pioneer-insurance",
         "reachGuide": null
@@ -29285,13 +29470,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/oona-insurance",
         "reachGuide": null
@@ -29316,13 +29503,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/maxicare",
         "reachGuide": null
@@ -29347,13 +29536,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/maxicare",
         "reachGuide": null
@@ -29409,13 +29600,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/intellicare",
         "reachGuide": null
@@ -29440,13 +29633,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/medicard",
         "reachGuide": null
@@ -29471,13 +29666,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/sun-life-philippines",
         "reachGuide": null
@@ -29502,13 +29699,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/pru-life-uk",
         "reachGuide": null
@@ -29533,13 +29732,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/pru-life-uk",
         "reachGuide": null
@@ -29564,13 +29765,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/aia-philippines",
         "reachGuide": null
@@ -29595,13 +29798,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/manulife-philippines",
         "reachGuide": null
@@ -29626,13 +29831,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/axa-philippines",
         "reachGuide": null
@@ -29657,13 +29864,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/pacific-cross-philippines",
         "reachGuide": null
@@ -29688,13 +29897,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/chubb-philippines",
         "reachGuide": null
@@ -29719,13 +29930,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ph/insurance/providers/chubb-philippines",
         "reachGuide": null
@@ -35957,7 +36170,7 @@
       "kind": "bank",
       "department": "Everyday banking · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+9221111331331",
         "display": "+92 21 111 331 331"
@@ -35970,13 +36183,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T04:32:43.402Z",
+        "number": "+9221111331331",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Meezan Bank, Pakistan's premier Islamic bank. Press 2 for instructions in English.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English instructions"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/meezan-bank",
         "reachGuide": null
@@ -35988,7 +36217,7 @@
       "kind": "bank",
       "department": "Everyday banking · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+9221111331332",
         "display": "+92 21 111 331 332"
@@ -36001,13 +36230,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T04:42:46.182Z",
+        "number": "+9221111331332",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Meezan Bank, Pakistan's premier Islamic bank. Press 2 for instructions in English.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English instructions"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/meezan-bank",
         "reachGuide": null
@@ -36032,13 +36277,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/ubl",
         "reachGuide": null
@@ -36063,13 +36310,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/ubl",
         "reachGuide": null
@@ -36094,13 +36343,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/mcb-bank",
         "reachGuide": null
@@ -36125,13 +36376,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/allied-bank",
         "reachGuide": null
@@ -36269,13 +36522,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/national-bank-of-pakistan",
         "reachGuide": null
@@ -36300,13 +36555,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/pk/banks/providers/easypaisa",
         "reachGuide": null
@@ -37845,13 +38102,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/nl/insurance/providers/centraal-beheer",
         "reachGuide": null
@@ -37876,13 +38135,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/nl/insurance/providers/centraal-beheer",
         "reachGuide": null
@@ -37907,13 +38168,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/nl/insurance/providers/interpolis",
         "reachGuide": null
@@ -37938,13 +38201,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/nl/insurance/providers/zilverenkruis",
         "reachGuide": null
@@ -37969,13 +38234,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/nl/insurance/providers/cz",
         "reachGuide": null
@@ -38000,13 +38267,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/nl/insurance/providers/dela",
         "reachGuide": null
@@ -38031,13 +38300,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/nl/insurance/providers/nn",
         "reachGuide": null
@@ -38062,13 +38333,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/nl/insurance/providers/anwb",
         "reachGuide": null
@@ -38093,13 +38366,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/nl/insurance/providers/allianz-assistance",
         "reachGuide": null
@@ -38626,13 +38901,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/bd/insurance/providers/pragati-insurance",
         "reachGuide": null
@@ -38657,13 +38934,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/bd/insurance/providers/milvik",
         "reachGuide": null
@@ -38688,13 +38967,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/bd/insurance/providers/metlife-bangladesh",
         "reachGuide": null
@@ -38750,13 +39031,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/bd/insurance/providers/green-delta-travel",
         "reachGuide": null
@@ -38781,13 +39064,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/bd/insurance/providers/peoples-insurance",
         "reachGuide": null
@@ -39382,13 +39667,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ro/insurance/providers/allianz-tiriac",
         "reachGuide": null
@@ -39413,13 +39700,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ro/insurance/providers/omniasig",
         "reachGuide": null
@@ -39444,13 +39733,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ro/insurance/providers/groupama-sanatate",
         "reachGuide": null
@@ -39462,7 +39753,7 @@
       "kind": "insurance",
       "department": "Individual life insurance · Direct number",
       "country": "RO",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+40212084100",
         "display": "+40 21 208 41 00"
@@ -39475,13 +39766,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T07:45:40.511Z",
+        "number": "+40212084100",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers in Romanian and English on behalf of Metropolitan Life. Press 2 for English.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "ro"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ro/insurance/providers/metropolitan-life",
         "reachGuide": null
@@ -39506,13 +39813,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ro/insurance/providers/mondial-assistance",
         "reachGuide": null
@@ -39865,7 +40174,7 @@
       "kind": "bank",
       "department": "App access / sign-up problems · Shared-cost number",
       "country": "CH",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+41848848064",
         "display": "+41 848 848 064"
@@ -39878,13 +40187,31 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-01"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-01T08:45:37.478Z",
+        "number": "+41848848064",
+        "heard": "private",
+        "firstAnnouncement": "The UBS line greets callers and first asks them to enter their digital banking contract number followed by the hash key. Callers without the number can press the hash key.",
+        "options": [
+          {
+            "key": "#",
+            "label": "Contract number not available"
+          }
+        ],
+        "asksFirstFor": [
+          "accountNumber"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-01",
       "links": {
         "guide": "https://pay-call.com/directory/ch/banks/providers/ubs",
         "reachGuide": null
