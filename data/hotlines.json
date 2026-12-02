@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-01",
+  "lastChangedOn": "2026-12-02",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -11981,7 +11981,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-25"
+        "lastConfirmedOn": "2026-12-02"
       },
       "lastTestCall": {
         "testedAt": "2026-11-25T12:37:53.654Z",
@@ -11997,7 +11997,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-11-25",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/gb/banks/providers/nationwide",
         "reachGuide": null
@@ -17629,7 +17629,7 @@
       "kind": "airline",
       "department": "Flight reservations · Australian 1800 freephone number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+611800627474",
         "display": "1800 627 474"
@@ -17642,13 +17642,37 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T00:20:39.604Z",
+        "number": "+611800627474",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to the Airnorth customer contact centre and offers a keypad menu. Press 1 for a new booking, 2 to amend an existing booking, 3 for prepaid excess baggage, with further options such as group bookings.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New booking"
+          },
+          {
+            "key": "2",
+            "label": "Amend existing booking"
+          },
+          {
+            "key": "3",
+            "label": "Prepaid excess baggage"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/airlines/providers/airnorth",
         "reachGuide": null
@@ -17673,13 +17697,15 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/airlines/providers/jetstar",
         "reachGuide": null
@@ -17872,13 +17898,15 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/airlines/providers/rex",
         "reachGuide": null
@@ -18104,7 +18132,7 @@
       "kind": "hotel",
       "department": "Loyalty account support · Australian geographic or mobile number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+61284172968",
         "display": "+61 2 8417 2968"
@@ -18117,13 +18145,31 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T02:00:41.442Z",
+        "number": "+61284172968",
+        "heard": "private",
+        "firstAnnouncement": "The IHG Hotels & Resorts line welcomes callers to IHG One Rewards and asks them to enter their IHG One Rewards member number. Callers without a member number can press 0.",
+        "options": [
+          {
+            "key": "0",
+            "label": "No member number"
+          }
+        ],
+        "asksFirstFor": [
+          "customerNumber"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/hotels/providers/ihg",
         "reachGuide": null
@@ -18285,7 +18331,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Australian geographic or mobile number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+61283108838",
         "display": "+61 2 8310 8838"
@@ -18298,13 +18344,37 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T01:40:40.044Z",
+        "number": "+61283108838",
+        "heard": "menu",
+        "firstAnnouncement": "The Avis Australia line offers 3 options: press 1 for a new rental quote or booking, 2 for an existing booking or a current rental, 3 for inquiries after return.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New rental quote or booking"
+          },
+          {
+            "key": "2",
+            "label": "Existing booking or current rental"
+          },
+          {
+            "key": "3",
+            "label": "Inquiries after return"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/avis",
         "reachGuide": null
@@ -18397,7 +18467,7 @@
       "kind": "car-rental",
       "department": "After-rental customer service · Australian geographic or mobile number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+61283108817",
         "display": "+61 2 8310 8817"
@@ -18410,13 +18480,37 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T01:30:40.162Z",
+        "number": "+61283108817",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Avis Australia\" and offers 3 options. Press 1 for after-return inquiries or FAQs, 2 for existing bookings before pickup or during a rental, 3 for a new rental quote or booking.",
+        "options": [
+          {
+            "key": "1",
+            "label": "After return inquiry or FAQ"
+          },
+          {
+            "key": "2",
+            "label": "Existing booking or current rental"
+          },
+          {
+            "key": "3",
+            "label": "New rental quote or booking"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/avis",
         "reachGuide": null
@@ -18662,7 +18756,7 @@
       "kind": "car-rental",
       "department": "Roadside assistance · Australian 1800 freephone number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+611800656550",
         "display": "1800 656 550"
@@ -18675,13 +18769,33 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T01:00:41.105Z",
+        "number": "+611800656550",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Budget\" and offers roadside assistance options. Press 1 for roadside assistance for all vehicles except trucks and large buses, or 2 for trucks and buses over 12 seats.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Roadside assistance, all vehicles except trucks and large bu"
+          },
+          {
+            "key": "2",
+            "label": "Roadside assistance, trucks and buses over 12 seats"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/budget",
         "reachGuide": null
@@ -18693,7 +18807,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Australian geographic or mobile number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+61283032293",
         "display": "+61 2 8303 2293"
@@ -18706,13 +18820,53 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T01:20:39.402Z",
+        "number": "+61283032293",
+        "heard": "menu",
+        "firstAnnouncement": "The line answers as Red Spot (Enterprise Australia) and offers a keypad menu: 1 for bookings, extensions or cancellations, 2 for commercial or mining vehicles, 3 for breakdowns, 4 for accidents or damage claims, 5 for accounts payable and receivable, 6 for feedback or general inquiries. Pressing # repeats the options.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Bookings, extensions or cancellations"
+          },
+          {
+            "key": "2",
+            "label": "Commercial or mining vehicle rentals"
+          },
+          {
+            "key": "3",
+            "label": "Vehicle breakdowns"
+          },
+          {
+            "key": "4",
+            "label": "Accidents or damage claims"
+          },
+          {
+            "key": "5",
+            "label": "Accounts payable and receivable"
+          },
+          {
+            "key": "6",
+            "label": "Feedback or general inquiries"
+          },
+          {
+            "key": "#",
+            "label": "Repeat options"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/enterprise",
         "reachGuide": null
@@ -18768,13 +18922,15 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/enterprise",
         "reachGuide": null
@@ -18786,7 +18942,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Australian geographic or mobile number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+61393306100",
         "display": "+61 3 9330 6100"
@@ -18799,13 +18955,37 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T02:10:42.165Z",
+        "number": "+61393306100",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Welcome to Europcar\" and offers a keypad menu. Press 1 for a new or existing reservation, 2 if currently driving one of their vehicles, or 3 to speak to an agent about a past rental.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New or existing reservation"
+          },
+          {
+            "key": "2",
+            "label": "Currently driving a vehicle"
+          },
+          {
+            "key": "3",
+            "label": "Agent about a past rental"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/europcar",
         "reachGuide": null
@@ -18901,7 +19081,7 @@
       "kind": "car-rental",
       "department": "After-rental customer service · Australian 1800 freephone number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+611800550078",
         "display": "1800 550 078"
@@ -18914,13 +19094,41 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T00:10:39.105Z",
+        "number": "+611800550078",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers from the Hertz customer service team and notes the menu has changed. Press 1 for new or existing bookings, 2 for vehicle damage, 3 for a rental receipt copy, 4 for help after returning a vehicle.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New or existing booking"
+          },
+          {
+            "key": "2",
+            "label": "Vehicle damage"
+          },
+          {
+            "key": "3",
+            "label": "Rental receipt copy"
+          },
+          {
+            "key": "4",
+            "label": "Help after returning vehicle"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/hertz",
         "reachGuide": null
@@ -18932,7 +19140,7 @@
       "kind": "car-rental",
       "department": "Loyalty account support · Australian 1800 freephone number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+611800500023",
         "display": "1800 500 023"
@@ -18945,13 +19153,41 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T00:00:41.182Z",
+        "number": "+611800500023",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to the Hertz Gold Plus Rewards line and offers 4 options. Press 1 for President's Circle members, 2 for Five Star members, 3 for Gold Plus Rewards members, or 4 for roadside assistance.",
+        "options": [
+          {
+            "key": "1",
+            "label": "President's Circle members"
+          },
+          {
+            "key": "2",
+            "label": "Five Star members"
+          },
+          {
+            "key": "3",
+            "label": "Gold Plus Rewards members"
+          },
+          {
+            "key": "4",
+            "label": "Roadside assistance"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/hertz",
         "reachGuide": null
@@ -25148,7 +25384,7 @@
       "kind": "insurance",
       "department": "Claims · Standard Irish number",
       "country": "IE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+35318583200",
         "display": "+353 1 858 3200"
@@ -25161,13 +25397,29 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T10:23:41.715Z",
+        "number": "+35318583200",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to AXA Insurance DAC and offers a keypad menu. Press 1 for car breakdown or lost car keys; further options include cracked or damaged windscreens.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Car breakdown or lost car keys"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ie/insurance/providers/axa-ireland",
         "reachGuide": null
@@ -25179,7 +25431,7 @@
       "kind": "insurance",
       "department": "Claims · Standard Irish number",
       "country": "IE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+35316133990",
         "display": "+353 1 613 3990"
@@ -25192,13 +25444,41 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T09:53:53.829Z",
+        "number": "+35316133990",
+        "heard": "menu",
+        "firstAnnouncement": "The Allianz Ireland line gives a data protection notice, then a menu: press 1 for motor breakdown assistance, 2 for windscreen claims, 3 for emergency home assistance, 4 for Allianz customer claims.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Motor breakdown assistance"
+          },
+          {
+            "key": "2",
+            "label": "Windscreen claim"
+          },
+          {
+            "key": "3",
+            "label": "Emergency home assistance"
+          },
+          {
+            "key": "4",
+            "label": "Allianz customer claims"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ie/insurance/providers/allianz-ireland",
         "reachGuide": null
@@ -25210,7 +25490,7 @@
       "kind": "insurance",
       "department": "Claims · Standard Irish number",
       "country": "IE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+35318986400",
         "display": "+353 1 898 6400"
@@ -25223,13 +25503,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T10:33:42.429Z",
+        "number": "+35318986400",
+        "heard": "message",
+        "firstAnnouncement": "The line greets callers to Aviva Claims, notes that calls may be recorded for training, records and fraud prevention, and states that Aviva is regulated by the Central Bank of Ireland. It then announces a mandatory regulatory message.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ie/insurance/providers/aviva-ireland",
         "reachGuide": null
@@ -25254,13 +25545,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ie/insurance/providers/vhi",
         "reachGuide": null
@@ -25285,13 +25578,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ie/insurance/providers/laya-healthcare",
         "reachGuide": null
@@ -25303,7 +25598,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Standard Irish number",
       "country": "IE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+35315625100",
         "display": "+353 1 562 5100"
@@ -25316,13 +25611,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T09:43:41.151Z",
+        "number": "+35315625100",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Irish Life Health with a privacy notice, then asks whether they are looking to take out a new policy.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ie/insurance/providers/irish-life-health",
         "reachGuide": null
@@ -25334,7 +25640,7 @@
       "kind": "insurance",
       "department": "Individual life insurance · Standard Irish number",
       "country": "IE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+35317041010",
         "display": "+353 1 704 1010"
@@ -25347,13 +25653,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T10:03:40.929Z",
+        "number": "+35317041010",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Irish Life with a privacy notice update. A voice assistant then asks callers to say in a few words what they are calling about.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ie/insurance/providers/irish-life",
         "reachGuide": null
@@ -25378,13 +25695,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ie/insurance/providers/zurich-life",
         "reachGuide": null
@@ -25409,13 +25728,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ie/insurance/providers/multitrip",
         "reachGuide": null
@@ -26403,7 +26724,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+914469006900",
         "display": "+91 44 6900 6900"
@@ -26416,13 +26737,33 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T04:20:40.637Z",
+        "number": "+914469006900",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers as Star Health and Allied Insurance Company Limited, India's first standalone health insurance company. Callers press 1 for English or 4 for other languages.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          },
+          {
+            "key": "4",
+            "label": "Other languages"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/in/insurance/providers/star-health",
         "reachGuide": null
@@ -26434,7 +26775,7 @@
       "kind": "insurance",
       "department": "Individual life insurance · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+912268276827",
         "display": "+91 22 6827 6827"
@@ -26447,13 +26788,33 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T04:00:40.220Z",
+        "number": "+912268276827",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Life Insurance Corporation of India and asks them to select a language: Hindi, 2 for English, 3 for regional languages.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English"
+          },
+          {
+            "key": "3",
+            "label": "Regional languages"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/in/insurance/providers/life-insurance-corporation-of-india",
         "reachGuide": null
@@ -26478,13 +26839,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/in/insurance/providers/hdfc-life",
         "reachGuide": null
@@ -26496,7 +26859,7 @@
       "kind": "insurance",
       "department": "Individual life insurance · Non-resident Indian (NRI) customers · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+912269289090",
         "display": "+91 22 6928 9090"
@@ -26509,13 +26872,29 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T04:10:43.809Z",
+        "number": "+912269289090",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to SBI Life and asks them to press 1 for information in English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/in/insurance/providers/sbi-life",
         "reachGuide": null
@@ -27696,13 +28075,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/aflac-japan",
         "reachGuide": null
@@ -27791,13 +28172,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/nippon-life",
         "reachGuide": null
@@ -30025,13 +30408,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ph/airlines/providers/sunlight-air",
         "reachGuide": null
@@ -30056,13 +30441,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ph/airlines/providers/singapore-airlines-philippines",
         "reachGuide": null
@@ -30074,7 +30461,7 @@
       "kind": "airline",
       "department": "Flight reservations · English · Standard Philippine number",
       "country": "PH",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+63285393987",
         "display": "+63 2 8539 3987"
@@ -30087,13 +30474,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T03:50:40.742Z",
+        "number": "+63285393987",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling EVA Airways and asks them to press 1 to continue in English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ph/airlines/providers/eva-air-philippines",
         "reachGuide": null
@@ -30180,13 +30583,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/dusit-thani-manila",
         "reachGuide": null
@@ -30211,13 +30616,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/seda-bgc",
         "reachGuide": null
@@ -30304,13 +30711,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/discovery-boracay",
         "reachGuide": null
@@ -30397,13 +30806,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/the-bellevue-manila",
         "reachGuide": null
@@ -30428,13 +30839,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/the-manila-hotel",
         "reachGuide": null
@@ -30490,13 +30903,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ph/car-rentals/providers/avis-philippines",
         "reachGuide": null
@@ -31161,13 +31576,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/unipol",
         "reachGuide": null
@@ -31223,13 +31640,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/unipol",
         "reachGuide": null
@@ -31254,13 +31673,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/generali-italia",
         "reachGuide": null
@@ -31316,13 +31737,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/allianz-italia",
         "reachGuide": null
@@ -31378,13 +31801,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/axa-italia",
         "reachGuide": null
@@ -31440,13 +31865,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/fondo-est",
         "reachGuide": null
@@ -31502,13 +31929,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/zurich-life-italia",
         "reachGuide": null
@@ -31533,13 +31962,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/europ-assistance-italia",
         "reachGuide": null
@@ -31595,13 +32026,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/allianz-travel-globy",
         "reachGuide": null
@@ -36575,7 +37008,7 @@
       "kind": "insurance",
       "department": "Customer service · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+922132412623",
         "display": "+92 21 3241 2623"
@@ -36588,13 +37021,24 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T06:04:54.441Z",
+        "number": "+922132412623",
+        "heard": "queue",
+        "firstAnnouncement": "The line greets callers to Adamjee Insurance head office and invites them to dial a known extension or hold for assistance. Callers who wait are placed on hold.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/adamjee-insurance",
         "reachGuide": null
@@ -36699,7 +37143,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+9221111435700",
         "display": "+92 21 111 435 700"
@@ -36712,13 +37156,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T05:44:58.542Z",
+        "number": "+9221111435700",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers on behalf of EFU Life Assurance Limited in English and Urdu. Callers can press 1 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/efu-health",
         "reachGuide": null
@@ -36730,7 +37190,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+9221111111544",
         "display": "+92 21 111 111 544"
@@ -36743,13 +37203,24 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T04:58:04.422Z",
+        "number": "+9221111111544",
+        "heard": "queue",
+        "firstAnnouncement": "The line thanks callers for calling the Jubilee Health Approval Center and transfers them to a call center agent. Callers are asked to hold.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/jubilee-health",
         "reachGuide": null
@@ -36761,7 +37232,7 @@
       "kind": "insurance",
       "department": "Individual life insurance · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+923041115550",
         "display": "+92 304 111 5550"
@@ -36774,13 +37245,33 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T06:25:01.261Z",
+        "number": "+923041115550",
+        "heard": "menu",
+        "firstAnnouncement": "The State Life Insurance bancassurance line greets callers and offers a language choice: press 1 for Urdu or 2 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Urdu"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/state-life",
         "reachGuide": null
@@ -36805,13 +37296,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/state-life",
         "reachGuide": null
@@ -36836,13 +37329,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/jubilee-life",
         "reachGuide": null
@@ -36867,13 +37362,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/efu-life",
         "reachGuide": null
@@ -36885,7 +37382,7 @@
       "kind": "insurance",
       "department": "Individual life insurance · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+9221111115433",
         "display": "+92 21 111 115 433"
@@ -36898,13 +37395,33 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T05:18:02.122Z",
+        "number": "+9221111115433",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Adamjee Life\" and offers a language choice: press 1 for Urdu or 2 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Urdu"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/adamjee-life",
         "reachGuide": null
@@ -36929,13 +37446,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/pak-qatar-family-takaful",
         "reachGuide": null
@@ -36947,7 +37466,7 @@
       "kind": "insurance",
       "department": "Claims · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+9221111000301",
         "display": "+92 21 111 000 301"
@@ -36960,13 +37479,33 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T04:48:02.381Z",
+        "number": "+9221111000301",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers on behalf of TPL Insurance Limited, mentioning insurance and Sharia-compliant Takaful coverage. It offers star for Takaful customers and 1 for English.",
+        "options": [
+          {
+            "key": "*",
+            "label": "Takaful customers"
+          },
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/tpl-travel-insurance",
         "reachGuide": null
@@ -36991,13 +37530,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/pk/insurance/providers/united-travel-guardian",
         "reachGuide": null
@@ -39908,13 +40449,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ro/airlines/providers/animawings",
         "reachGuide": null
@@ -39939,13 +40482,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ro/hotels/providers/hilton-garden-inn-bucharest",
         "reachGuide": null
@@ -39988,7 +40533,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Direct number",
       "country": "RO",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+40213119000",
         "display": "+40 21 311 90 00"
@@ -40001,13 +40546,24 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-02T08:18:42.618Z",
+        "number": "+40213119000",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers on behalf of Radisson Blu Hotel Bucharest with a virtual assistant that asks how it can help. Callers state their request by voice.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ro/hotels/providers/radisson-blu-bucharest",
         "reachGuide": null
@@ -40032,13 +40588,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ro/hotels/providers/novotel-bucharest",
         "reachGuide": null
@@ -40125,13 +40683,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ro/car-rentals/providers/avis-romania",
         "reachGuide": null
@@ -40156,13 +40716,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-02"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-02",
       "links": {
         "guide": "https://pay-call.com/directory/ro/car-rentals/providers/europcar-romania",
         "reachGuide": null
