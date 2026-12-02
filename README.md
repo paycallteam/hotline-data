@@ -1,5 +1,7 @@
 # PayCall hotline data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24753423.svg)](https://doi.org/10.5281/zenodo.24753423)
+
 Open data on customer-service and government hotlines in the **U.S., Canada, the UK, Australia, Germany, Mexico, France, Ireland** and more countries as they are added (the data lists all):
 
 - **Official numbers and hours**, each with the organisation's own source URL and the date PayCall checked it; hours also in machine form (time zone, days, opening and closing time) where known
@@ -83,6 +85,8 @@ Add it as a remote MCP server or connector in your AI client. Tools:
 > Source: PayCall (https://pay-call.com/hotlines.json)
 
 For numbers and hours, also cite the organisation's own source URL. For menu routes and hold times, cite PayCall with the test date.
+
+Archived on Zenodo: DOI [10.5281/zenodo.24753423](https://doi.org/10.5281/zenodo.24753423) (all versions; v2026.12 = [10.5281/zenodo.24753424](https://doi.org/10.5281/zenodo.24753424)). Cite the DOI in papers and articles.
 
 The license covers the hotline data, not the texts of PayCall's websites.
 
