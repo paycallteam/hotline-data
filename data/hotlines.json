@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-02",
+  "lastChangedOn": "2026-12-03",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -15,7 +15,8 @@
     "scope": "The hotline data in this file: numbers, hours, sources, test results, phone-menu routes and measured times. The texts of PayCall's websites are not covered.",
     "attribution": "PayCall (https://pay-call.com/hotlines.json)"
   },
-  "howToCite": "Free to reuse, also commercially, with a credit and link to PayCall (pay-call.com/hotlines.json). Cite the organisation's own source URL for numbers and hours, and PayCall with the test date for test results, routes and measured times.",
+  "doi": "https://doi.org/10.5281/zenodo.24753423",
+  "howToCite": "Free to reuse, also commercially, with a credit and link to PayCall (pay-call.com/hotlines.json). In papers and articles cite the archived dataset: PayCall, Inc., PayCall Hotline Data, Zenodo, doi:10.5281/zenodo.24753423. Cite the organisation's own source URL for numbers and hours, and PayCall with the test date for test results, routes and measured times.",
   "lookup": {
     "byNumber": "https://pay-call.com/hotlines.json?number=+18008291040 (any format; main or other numbers of a hotline)",
     "byId": "https://pay-call.com/hotlines.json?id=irs",
@@ -5648,13 +5649,20 @@
         "checkedOn": "2026-10-21",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 1,
+        "method": "measured"
+      },
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/call/verizon-from-abroad",
         "reachGuide": null
@@ -19199,7 +19207,7 @@
       "kind": "car-rental",
       "department": "Accessibility assistance · Australian 1800 freephone number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+611800801122",
         "display": "1800 801 122"
@@ -19212,13 +19220,33 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-03T00:04:25.203Z",
+        "number": "+611800801122",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Hertz reservations and recommends hertz.com.au for the best rates. A menu follows: press 1 for Australian bookings and inquiries, press 2 for international bookings.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Australian bookings and inquiries"
+          },
+          {
+            "key": "2",
+            "label": "International bookings"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/au/car-rentals/providers/hertz",
         "reachGuide": null
@@ -30346,13 +30374,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/airlines/providers/philippine-airlines",
         "reachGuide": null
@@ -30521,13 +30551,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/makati-shangri-la",
         "reachGuide": null
@@ -30552,13 +30584,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/the-peninsula-manila",
         "reachGuide": null
@@ -35888,7 +35922,7 @@
       "kind": "airline",
       "department": "Flight reservations · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6435203080",
         "display": "+64 3 520 3080"
@@ -35901,13 +35935,37 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-03T01:09:24.345Z",
+        "number": "+6435203080",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Sounds Air and offers a menu: 1 for flight information, new bookings, changes and refunds, 2 for administration or account queries, 0 for everything else. Callers about an existing booking should have their booking number ready.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Flight information, bookings, changes, refunds"
+          },
+          {
+            "key": "2",
+            "label": "Administration or account queries"
+          },
+          {
+            "key": "0",
+            "label": "Everything else"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/nz/airlines/providers/sounds-air",
         "reachGuide": null
@@ -36056,13 +36114,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/nz/hotels/providers/distinction-dunedin",
         "reachGuide": null
@@ -36074,7 +36134,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6434500045",
         "display": "+64 3 450 0045"
@@ -36087,13 +36147,49 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-03T00:14:29.622Z",
+        "number": "+6434500045",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Bonjour\" and thanks them for calling Sofitel Queenstown Hotel and Spa. It offers 1 for reservations, 2 for the spa, 3 for reception, 4 for food and beverages, 5 for sales, or 7 followed by a room number or extension.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Reservations"
+          },
+          {
+            "key": "2",
+            "label": "Spa"
+          },
+          {
+            "key": "3",
+            "label": "Reception"
+          },
+          {
+            "key": "4",
+            "label": "Food and beverages"
+          },
+          {
+            "key": "5",
+            "label": "Sales"
+          },
+          {
+            "key": "7",
+            "label": "Room number or extension"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/nz/hotels/providers/sofitel-queenstown",
         "reachGuide": null
@@ -36167,7 +36263,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6437412800",
         "display": "+64 3 741 2800"
@@ -36180,13 +36276,45 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-03T01:19:24.385Z",
+        "number": "+6437412800",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Crowne Plaza Christchurch and offers a menu: 1 for reservations, 2 for an existing booking, 3 for meetings and events, 4 for sales and marketing, 5 for Marketplace restaurant. Callers who hold are transferred to reception.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Reservations"
+          },
+          {
+            "key": "2",
+            "label": "Existing booking"
+          },
+          {
+            "key": "3",
+            "label": "Meetings and events"
+          },
+          {
+            "key": "4",
+            "label": "Sales and marketing"
+          },
+          {
+            "key": "5",
+            "label": "Marketplace restaurant"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/nz/hotels/providers/crowne-plaza-christchurch",
         "reachGuide": null
@@ -36198,7 +36326,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6434503450",
         "display": "+64 3 450 3450"
@@ -36211,13 +36339,37 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-03T00:24:24.725Z",
+        "number": "+6434503450",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to QT Queenstown and offers a keypad menu. Press 1 for reservations, 2 for restaurant or bar bookings, and 3 for business enquiries.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Reservations"
+          },
+          {
+            "key": "2",
+            "label": "Restaurant or bar bookings"
+          },
+          {
+            "key": "3",
+            "label": "Business enquiries"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/nz/hotels/providers/qt-queenstown",
         "reachGuide": null

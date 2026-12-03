@@ -40,6 +40,11 @@
         }
       ]
     },
+    "doi": {
+      "type": "string",
+      "format": "uri",
+      "description": "Zenodo concept DOI of the archived dataset (all versions)"
+    },
     "language": {
       "enum": [
         "en",
