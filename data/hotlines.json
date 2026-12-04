@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-03",
+  "lastChangedOn": "2026-12-04",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -33,6 +33,7 @@
     "estimate": "Set by PayCall where measurements are missing or misleading."
   },
   "fields": {
+    "insideCountryOnly": "On phone and otherNumbers, only when true: the number answers calls from inside its own country only (Italian 800 and 803, Indian 1800, Brazilian 0800 …), so it can't be reached from abroad. Use another number of the hotline.",
     "status": "tested: a phone-menu route (to a person, or a tested dead end) is on record; checked: the test robot called the line and recorded what it says first; listed: taken from the organisation's own source only.",
     "hours": "text: the organisation's own wording; schedule: { timeZone (IANA), periods: [{ days (mon…sun), opens, closes (local 24-hour time, 24:00 = midnight) }] } where the text is unambiguous, else null (for example \"local time\" on a line that serves several time zones). Holidays stay in the text.",
     "lastTestCall": "testedAt (UTC), number, heard (menu, private, queue, closed or message), firstAnnouncement, options (keys heard), asksFirstFor (data asked for first), voiceAssistant, language. null until a test call reached the line.",
@@ -1640,7 +1641,7 @@
       "kind": "bank",
       "department": "U.S. toll-free line (check routing with your carrier)",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18887519000",
         "display": "+1 888-751-9000"
@@ -1654,14 +1655,35 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-29"
+        "lastConfirmedOn": "2026-12-03"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-03T14:39:26.301Z",
+        "number": "+18887519000",
+        "heard": "private",
+        "firstAnnouncement": "The TD Bank line first asks callers to enter their card or account number followed by the pound sign. Press 1 to report a lost, stolen or not working debit card, or 3 for other options.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Report lost, stolen or not working debit card"
+          },
+          {
+            "key": "3",
+            "label": "Other options"
+          }
+        ],
+        "asksFirstFor": [
+          "cardNumber",
+          "accountNumber"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-29",
+      "lastTestedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/call/td-bank-from-abroad",
         "reachGuide": null
@@ -2631,14 +2653,24 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-23"
+        "lastConfirmedOn": "2026-12-03"
       },
       "lastTestCall": null,
       "route": null,
-      "waitOnHold": null,
-      "callLength": null,
+      "waitOnHold": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 3,
+        "method": "measured"
+      },
+      "callLength": {
+        "lowMinutes": 15,
+        "highMinutes": 20,
+        "medianMinutes": 15,
+        "method": "measured"
+      },
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-23",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/call/ato-from-abroad",
         "reachGuide": null
@@ -3622,7 +3654,7 @@
       "kind": "airline",
       "department": "Bookings and changes · U.S. toll-free line",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18004359792",
         "display": "1-800-435-9792"
@@ -3636,9 +3668,18 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-27"
+        "lastConfirmedOn": "2026-12-03"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-03T14:44:53.376Z",
+        "number": "+18004359792",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Southwest Airlines and a voice assistant asks them to say in a few words why they are calling. Suggested topics are Rapid Rewards, a new reservation, an existing reservation, flight status, bags, check-in or credit card.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": {
@@ -3647,8 +3688,8 @@
         "medianMinutes": 12,
         "method": "measured"
       },
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/call/southwest-from-abroad",
         "reachGuide": null
@@ -5412,7 +5453,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-28"
+        "lastConfirmedOn": "2026-12-03"
       },
       "lastTestCall": {
         "testedAt": "2026-11-27T02:48:23.134Z",
@@ -5432,13 +5473,13 @@
         "method": "measured"
       },
       "callLength": {
-        "lowMinutes": 15,
-        "highMinutes": 35,
-        "medianMinutes": 27,
+        "lowMinutes": 5,
+        "highMinutes": 30,
+        "medianMinutes": 16,
         "method": "measured"
       },
       "lastTestedOn": "2026-11-27",
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/call/apple-from-abroad",
         "reachGuide": null
@@ -12401,13 +12442,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/admiral",
         "reachGuide": null
@@ -12452,7 +12495,7 @@
       "kind": "insurance",
       "department": "Travel insurance assistance · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+442086861666",
         "display": "+44 20 8686 1666"
@@ -12465,13 +12508,33 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-03T14:19:25.715Z",
+        "number": "+442086861666",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers as Allianz Partners emergency medical assistance and asks for recording consent. Press 1 to accept call recording or 2 to decline.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Agree to call recording"
+          },
+          {
+            "key": "2",
+            "label": "Decline call recording"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/allianz-assistance",
         "reachGuide": null
@@ -28365,13 +28428,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/jp/airlines/providers/japan-airlines",
         "reachGuide": null
@@ -28458,13 +28523,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/airlines/providers/jetstar-japan",
         "reachGuide": null
@@ -28489,13 +28556,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/airlines/providers/skymark-airlines",
         "reachGuide": null
@@ -28520,13 +28589,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/jp/airlines/providers/airdo",
         "reachGuide": null
@@ -28582,13 +28653,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/airlines/providers/solaseed-air",
         "reachGuide": null
@@ -28613,13 +28686,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/jp/airlines/providers/zipair",
         "reachGuide": null
@@ -28675,13 +28750,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/apa-hotel-higashi-shinjuku-kabukicho-tower",
         "reachGuide": null
@@ -28768,13 +28845,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/risonare-atami",
         "reachGuide": null
@@ -28799,13 +28878,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/the-okura-tokyo",
         "reachGuide": null
@@ -28830,13 +28911,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/imperial-hotel-tokyo",
         "reachGuide": null
@@ -28861,13 +28944,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/imperial-hotel-tokyo",
         "reachGuide": null
@@ -28879,7 +28964,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Standard Japanese number",
       "country": "JP",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+81368331111",
         "display": "+81 3 6833 1111"
@@ -28892,13 +28977,29 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T02:20:58.485Z",
+        "number": "+81368331111",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers on behalf of Hotel Gracery Shinjuku. Press 1 for inquiries in English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Inquiries in English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/hotel-gracery-shinjuku",
         "reachGuide": null
@@ -28923,13 +29024,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/cerulean-tower-tokyu-hotel",
         "reachGuide": null
@@ -28954,13 +29057,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/hotel-granvia-kyoto",
         "reachGuide": null
@@ -28985,13 +29090,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/hotel-granvia-kyoto",
         "reachGuide": null
@@ -29047,13 +29154,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/car-rentals/providers/nippon-rent-a-car-narita",
         "reachGuide": null
@@ -29140,13 +29249,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/car-rentals/providers/times-car-rental",
         "reachGuide": null
@@ -29171,13 +29282,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/car-rentals/providers/budget-rent-a-car-narita",
         "reachGuide": null
@@ -29388,13 +29501,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/call/apple-from-abroad",
         "reachGuide": null
@@ -30407,13 +30522,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/airlines/providers/philippine-airlines",
         "reachGuide": null
@@ -30683,13 +30800,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/henann-prime-beach-resort",
         "reachGuide": null
@@ -30778,13 +30897,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/discovery-boracay",
         "reachGuide": null
@@ -30796,7 +30917,7 @@
       "kind": "hotel",
       "department": "Hotel reservations · Standard Philippine number",
       "country": "PH",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+63288880777",
         "display": "+63 2 8888 0777"
@@ -30809,13 +30930,24 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-03T02:09:27.445Z",
+        "number": "+63288880777",
+        "heard": "message",
+        "firstAnnouncement": "The line greets callers with \"Thank you for calling Okada Manila where great stories begin\" and a privacy notice about processing personal data. Callers who agree are asked to stay on the line.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/okada-manila",
         "reachGuide": null
@@ -30906,13 +31038,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/radisson-blu-cebu",
         "reachGuide": null
@@ -31001,13 +31135,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/car-rentals/providers/europcar-manila-airport-terminal-2",
         "reachGuide": null
@@ -31063,13 +31199,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/car-rentals/providers/anis-transport",
         "reachGuide": null
@@ -31094,13 +31232,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/car-rentals/providers/viaje-car-rental",
         "reachGuide": null
@@ -31125,13 +31265,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ph/car-rentals/providers/saferide-car-rental",
         "reachGuide": null
@@ -31210,7 +31352,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800303303",
-        "display": "+39 800 303 303"
+        "display": "+39 800 303 303",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -31274,7 +31417,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800575757",
-        "display": "+39 800 57 57 57"
+        "display": "+39 800 57 57 57",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -31503,7 +31647,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800771100",
-        "display": "+39 800 771100"
+        "display": "+39 800 771100",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -31633,7 +31778,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800993388",
-        "display": "+39 800 99 33 88"
+        "display": "+39 800 99 33 88",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -31730,7 +31876,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800880880",
-        "display": "+39 800 880 880"
+        "display": "+39 800 880 880",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -31794,7 +31941,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800686868",
-        "display": "+39 800 68 68 68"
+        "display": "+39 800 68 68 68",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -31858,7 +32006,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800009928",
-        "display": "+39 800 009928"
+        "display": "+39 800 009928",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -31922,7 +32071,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800132121",
-        "display": "+39 800 13 21 21"
+        "display": "+39 800 13 21 21",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -32019,7 +32169,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39803803",
-        "display": "+39 803 803"
+        "display": "+39 803 803",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -32238,7 +32389,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800860200",
-        "display": "+39 800 860 200"
+        "display": "+39 800 860 200",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -32300,7 +32452,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800177850",
-        "display": "+39 800 177 850"
+        "display": "+39 800 177 850",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -32734,7 +32887,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800334440",
-        "display": "+39 800 334440"
+        "display": "+39 800 334440",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -32827,7 +32981,8 @@
       "status": "listed",
       "phone": {
         "e164": "+39800947447",
-        "display": "+39 800 947447"
+        "display": "+39 800 947447",
+        "insideCountryOnly": true
       },
       "otherNumbers": [],
       "hours": null,
@@ -32868,13 +33023,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/br/banks/providers/banrisul",
         "reachGuide": null
@@ -35990,13 +36147,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/nz/airlines/providers/air-chathams",
         "reachGuide": null
@@ -36425,13 +36584,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/nz/hotels/providers/the-hotel-britomart",
         "reachGuide": null
@@ -36580,13 +36741,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/nz/car-rentals/providers/sixt-new-zealand",
         "reachGuide": null
@@ -36673,13 +36836,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/nz/car-rentals/providers/ezi-car-rental",
         "reachGuide": null
@@ -36704,13 +36869,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/nz/car-rentals/providers/omega-rental-cars",
         "reachGuide": null
@@ -39790,13 +39957,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/bd/airlines/providers/biman",
         "reachGuide": null
@@ -39852,13 +40021,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/bd/airlines/providers/novoair",
         "reachGuide": null
@@ -39883,13 +40054,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/bd/airlines/providers/air-astra",
         "reachGuide": null
@@ -39914,13 +40087,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/bd/hotels/providers/pan-pacific-sonargaon",
         "reachGuide": null
@@ -40038,13 +40213,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/bd/hotels/providers/holiday-inn-dhaka",
         "reachGuide": null
@@ -40539,13 +40716,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ro/airlines/providers/tarom",
         "reachGuide": null
@@ -40570,13 +40749,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ro/airlines/providers/flyone",
         "reachGuide": null
@@ -40667,13 +40848,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ro/hotels/providers/jw-marriott-bucharest",
         "reachGuide": null
@@ -40773,13 +40956,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ro/hotels/providers/grand-hotel-continental",
         "reachGuide": null
@@ -40804,13 +40989,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ro/car-rentals/providers/autonom-baia-mare",
         "reachGuide": null
@@ -41080,13 +41267,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/axa-switzerland",
         "reachGuide": null
@@ -41111,13 +41300,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/zurich-switzerland",
         "reachGuide": null
@@ -41142,13 +41333,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/mobiliar",
         "reachGuide": null
@@ -41173,13 +41366,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/css",
         "reachGuide": null
@@ -41204,13 +41399,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/helsana",
         "reachGuide": null
@@ -41235,13 +41432,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/sanitas",
         "reachGuide": null
@@ -41266,13 +41465,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/sanitas",
         "reachGuide": null
@@ -41297,13 +41498,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/swiss-life",
         "reachGuide": null
@@ -41359,13 +41562,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-03"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-03",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/allianz-travel",
         "reachGuide": null

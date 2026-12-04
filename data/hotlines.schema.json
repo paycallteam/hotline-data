@@ -140,6 +140,9 @@
             },
             "display": {
               "type": "string"
+            },
+            "insideCountryOnly": {
+              "type": "boolean"
             }
           }
         },
@@ -167,6 +170,9 @@
                     "type": "null"
                   }
                 ]
+              },
+              "insideCountryOnly": {
+                "type": "boolean"
               }
             }
           }
