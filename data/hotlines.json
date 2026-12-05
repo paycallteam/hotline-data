@@ -174,7 +174,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-01"
+        "lastConfirmedOn": "2026-12-04"
       },
       "lastTestCall": {
         "testedAt": "2026-11-25T05:49:54.005Z",
@@ -220,18 +220,18 @@
       },
       "waitOnHold": {
         "lowMinutes": 0,
-        "highMinutes": 5,
-        "medianMinutes": 2,
+        "highMinutes": 15,
+        "medianMinutes": 3,
         "method": "measured"
       },
       "callLength": {
         "lowMinutes": 0,
-        "highMinutes": 5,
-        "medianMinutes": 2,
+        "highMinutes": 15,
+        "medianMinutes": 3,
         "method": "measured"
       },
       "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/call/chase-from-abroad",
         "reachGuide": null
@@ -12301,7 +12301,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Help when membership number is unknown · UK freephone number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+44800132203",
         "display": "0800 132 203"
@@ -12314,13 +12314,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T11:15:57.809Z",
+        "number": "+44800132203",
+        "heard": "queue",
+        "firstAnnouncement": "The line welcomes callers to AXA Health and says the call will be answered shortly. It also points to www.axahealth.co.uk/membersupport for live chat and the online account.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/axa-health",
         "reachGuide": null
@@ -12398,7 +12409,7 @@
       "kind": "insurance",
       "department": "Claims · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443332202033",
         "display": "0333 220 2033"
@@ -12411,13 +12422,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T09:55:57.775Z",
+        "number": "+443332202033",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Admiral and a virtual assistant says it will ask a few quick questions to direct them to the right team.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/admiral",
         "reachGuide": null
@@ -12664,7 +12686,7 @@
       "kind": "insurance",
       "department": "Claims · Personal motor policies — check policy prefix · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443450306925",
         "display": "0345 030 6925"
@@ -12677,13 +12699,45 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T10:15:58.889Z",
+        "number": "+443450306925",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers as Aviva Motor Claims and offers a keypad menu. Press 1 if at the roadside, 2 for customer services about your policy (changes, renewals, quotes), 3 for a commercial motor policy, 4 for brokers, 5 for a personal motor claim.",
+        "options": [
+          {
+            "key": "1",
+            "label": "At the roadside"
+          },
+          {
+            "key": "2",
+            "label": "Customer services: policy changes, renewals, quotes"
+          },
+          {
+            "key": "3",
+            "label": "Commercial motor policy"
+          },
+          {
+            "key": "4",
+            "label": "Brokers"
+          },
+          {
+            "key": "5",
+            "label": "Personal motor claim"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/aviva",
         "reachGuide": null
@@ -12695,7 +12749,7 @@
       "kind": "insurance",
       "department": "Claims · Aviva Zero policies (AZC) · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443453057555",
         "display": "0345 305 7555"
@@ -12708,13 +12762,37 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T10:35:58.855Z",
+        "number": "+443453057555",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Aviva motor claims and notes that non-emergency new claims and existing claims can be handled online at aviva.co.uk. Press 1 if at the roadside, 2 if broken down, or 3 for windscreen or glass claims.",
+        "options": [
+          {
+            "key": "1",
+            "label": "At the roadside"
+          },
+          {
+            "key": "2",
+            "label": "Broken down"
+          },
+          {
+            "key": "3",
+            "label": "Windscreen or glass claims"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/aviva",
         "reachGuide": null
@@ -12860,13 +12938,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/direct-line",
         "reachGuide": null
@@ -12878,7 +12958,7 @@
       "kind": "insurance",
       "department": "Claims · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443306785550",
         "display": "0330 678 5550"
@@ -12891,13 +12971,41 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T09:46:01.814Z",
+        "number": "+443306785550",
+        "heard": "menu",
+        "firstAnnouncement": "The LV= General Insurance line thanks callers and offers a keypad menu. Press 1 for windscreen or glass damage claims, 2 to report a new motor incident, 3 to discuss a current claim, 4 to discuss or change a policy.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Windscreen or glass damage claim"
+          },
+          {
+            "key": "2",
+            "label": "Report a new motor incident"
+          },
+          {
+            "key": "3",
+            "label": "Discuss a current claim"
+          },
+          {
+            "key": "4",
+            "label": "Discuss or change your policy"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/lv",
         "reachGuide": null
@@ -12972,7 +13080,7 @@
       "kind": "insurance",
       "department": "Individual life insurance · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443700600015",
         "display": "03700 600 015"
@@ -12985,13 +13093,33 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T11:05:58.251Z",
+        "number": "+443700600015",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Legal & General customer service. Agents or doctors' surgeries calling about a medical report press 1; customers or policyholders press 2.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Agents or doctors' surgeries (medical reports)"
+          },
+          {
+            "key": "2",
+            "label": "Customers or policyholders"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/legal-and-general",
         "reachGuide": null
@@ -13063,13 +13191,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/post-office-travel",
         "reachGuide": null
@@ -13127,13 +13257,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/royal-london",
         "reachGuide": null
@@ -13158,13 +13290,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/scottish-widows",
         "reachGuide": null
@@ -13269,7 +13403,7 @@
       "kind": "insurance",
       "department": "New policy inquiries · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443306783326",
         "display": "0330 678 3326"
@@ -13282,13 +13416,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T09:35:57.729Z",
+        "number": "+443306783326",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling Vitality and gives a regulatory notice. A voice prompt then asks whether the call is about a new policy or a quote.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/gb/insurance/providers/vitality",
         "reachGuide": null
@@ -20766,13 +20911,15 @@
         "checkedOn": "2026-11-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-23",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/dak-gesundheit",
         "reachGuide": null
@@ -20859,13 +21006,15 @@
         "checkedOn": "2026-11-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-23",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/kkh",
         "reachGuide": null
@@ -21094,13 +21243,15 @@
         "checkedOn": "2026-11-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-23",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/huk-coburg",
         "reachGuide": null
@@ -21731,7 +21882,7 @@
       "kind": "insurance",
       "department": "Claims · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+498938002300",
         "display": "+49 89 3800 2300"
@@ -21744,13 +21895,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T11:36:01.517Z",
+        "number": "+498938002300",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers at Allianz Assistance with Alex, an AI-powered virtual assistant, and notes that a transcript is made. Callers say \"Datenschutz\" for the privacy policy or \"weiter\" to continue.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/allianz",
         "reachGuide": null
@@ -21762,7 +21924,7 @@
       "kind": "insurance",
       "department": "Claims · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+4922114835803",
         "display": "+49 221 148 35803"
@@ -21775,13 +21937,33 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T08:55:58.757Z",
+        "number": "+4922114835803",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to AXA Deutschland. Press 0 for a car breakdown or questions about the travel protection policy (Schutzbrief), or 1 for damage to or involving the vehicle.",
+        "options": [
+          {
+            "key": "0",
+            "label": "Car breakdown or travel protection policy questions"
+          },
+          {
+            "key": "1",
+            "label": "Damage to or involving your vehicle"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/axa",
         "reachGuide": null
@@ -21806,13 +21988,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/debeka",
         "reachGuide": null
@@ -21837,13 +22021,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/hansemerkur-leben",
         "reachGuide": null
@@ -21868,13 +22054,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/adac-auslandskrankenschutz",
         "reachGuide": null
@@ -21917,7 +22105,7 @@
       "kind": "insurance",
       "department": "New policy inquiries · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+4989558957570",
         "display": "+49 89 558 95 75 70"
@@ -21930,13 +22118,29 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T11:45:58.097Z",
+        "number": "+4989558957570",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to ADAC Versicherung and offers a menu: press or say 1 for advice on insurance products; a further option covers questions about existing insurance contracts.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Advice on insurance products"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/adac-auslandskrankenschutz",
         "reachGuide": null
@@ -21961,13 +22165,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/envivas",
         "reachGuide": null
@@ -27065,13 +27271,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/in/airlines/providers/air-india",
         "reachGuide": null
@@ -27096,13 +27304,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/in/airlines/providers/air-india",
         "reachGuide": null
@@ -27127,13 +27337,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/in/airlines/providers/indigo",
         "reachGuide": null
@@ -27331,7 +27543,7 @@
       "kind": "hotel",
       "department": "Hotel reservations · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+912266011825",
         "display": "+91 22 6601 1825"
@@ -27344,13 +27556,33 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T07:40:59.280Z",
+        "number": "+912266011825",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers on behalf of the Indian Hotels Company Limited (IHCL), owner of Taj Hotels. Press 1 to plan a stay at IHCL brands, or 2 for the travel advisory desk for multi-destination itineraries.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Plan your stay"
+          },
+          {
+            "key": "2",
+            "label": "Travel advisory desk"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/in/hotels/providers/taj-hotels",
         "reachGuide": null
@@ -27424,7 +27656,7 @@
       "kind": "hotel",
       "department": "Hotel reservations · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+911169110606",
         "display": "+91 11 6911 0606"
@@ -27437,13 +27669,37 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-04T05:36:00.007Z",
+        "number": "+911169110606",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to The Oberoi Hotels & Resorts Reservation Center. Press 1 for reservations, 2 for Oberoi One, Oberoi Select or gift vouchers, and 9 for any other inquiry.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Reservations"
+          },
+          {
+            "key": "2",
+            "label": "Oberoi One, Oberoi Select, gift vouchers"
+          },
+          {
+            "key": "9",
+            "label": "Other inquiries"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/in/hotels/providers/oberoi-hotels",
         "reachGuide": null
@@ -27561,13 +27817,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/in/hotels/providers/trident-nariman-point-mumbai",
         "reachGuide": null
@@ -27592,13 +27850,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/in/hotels/providers/hyderabad-marriott",
         "reachGuide": null
@@ -28814,13 +29074,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/okinawa-prince-hotel",
         "reachGuide": null
@@ -29187,13 +29449,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/car-rentals/providers/nissan-rent-a-car",
         "reachGuide": null
@@ -29315,13 +29579,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/jp/car-rentals/providers/budget-rent-a-car-narita",
         "reachGuide": null
@@ -33180,13 +33446,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/br/insurance/providers/coris",
         "reachGuide": null
@@ -39476,13 +39744,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/nl/hotels/providers/hotel-new-york-rotterdam",
         "reachGuide": null
@@ -40182,13 +40452,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/bd/hotels/providers/radisson-blu-dhaka",
         "reachGuide": null
@@ -41595,13 +41867,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-04"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-04",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/erv",
         "reachGuide": null
