@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-04",
+  "lastChangedOn": "2026-12-06",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -43025,6 +43025,279 @@
       "lastChangedOn": "2026-11-28",
       "links": {
         "guide": "https://pay-call.com/marriott-bonvoy-customer-service-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "irs-business-and-specialty-tax",
+      "name": "IRS",
+      "kind": "government",
+      "department": "IRS Business & Specialty Tax line (U.S. toll-free, Mon–Fri 7am–7pm U.S. local time)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18008294933",
+        "display": "1-800-829-4933"
+      },
+      "otherNumbers": [],
+      "hours": {
+        "text": "Monday to Friday, 7 a.m. to 7 p.m. local time",
+        "schedule": null
+      },
+      "officialTip": null,
+      "source": {
+        "url": "https://www.irs.gov/help/let-us-help-you",
+        "checkedOn": "2026-12-06",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-11-18"
+      },
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": {
+        "lowMinutes": 0,
+        "highMinutes": 30,
+        "medianMinutes": 3,
+        "method": "measured"
+      },
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 35,
+        "medianMinutes": 4,
+        "method": "measured"
+      },
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-06",
+      "links": {
+        "guide": "https://pay-call.com/call/irs-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "irs-refund-hotline",
+      "name": "IRS",
+      "kind": "government",
+      "department": "IRS refund hotline (U.S. toll-free, automated, current-year refunds only)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18008291954",
+        "display": "1-800-829-1954"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.irs.gov/refunds",
+        "checkedOn": "2026-12-06",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-06",
+      "links": {
+        "guide": "https://pay-call.com/call/irs-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "irs-practitioner-priority-service",
+      "name": "IRS",
+      "kind": "government",
+      "department": "IRS Practitioner Priority Service (tax professionals with Form 2848, 8821 or 8655 only)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18668604259",
+        "display": "1-866-860-4259"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.irs.gov/tax-professionals/practitioner-priority-service",
+        "checkedOn": "2026-12-06",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-06",
+      "links": {
+        "guide": "https://pay-call.com/call/irs-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hmrc-income-tax-from-outside-the-uk",
+      "name": "HMRC",
+      "kind": "government",
+      "department": "HMRC Income Tax, also for non-UK residents and Capital Gains Tax (from outside the UK)",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+441355359022",
+        "display": "+44 135 535 9022"
+      },
+      "otherNumbers": [
+        {
+          "e164": "+443002003300",
+          "display": "0300 200 3300",
+          "label": "From a UK phone"
+        }
+      ],
+      "hours": {
+        "text": "Monday to Friday, 8 a.m. to 6 p.m. UK time; closed on bank holidays",
+        "schedule": {
+          "timeZone": "Europe/London",
+          "periods": [
+            {
+              "days": [
+                "mon",
+                "tue",
+                "wed",
+                "thu",
+                "fri"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ]
+        }
+      },
+      "officialTip": null,
+      "source": {
+        "url": "https://www.gov.uk/find-hmrc-contacts/non-uk-residents-income-tax-and-capital-gains-enquiries",
+        "checkedOn": "2026-12-06",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-06",
+      "links": {
+        "guide": "https://pay-call.com/call/hmrc-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hmrc-national-insurance-from-outside-the-uk",
+      "name": "HMRC",
+      "kind": "government",
+      "department": "HMRC National Insurance (from outside the UK)",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+441912037010",
+        "display": "+44 191 203 7010"
+      },
+      "otherNumbers": [
+        {
+          "e164": "+443002003500",
+          "display": "0300 200 3500",
+          "label": "From a UK phone"
+        }
+      ],
+      "hours": {
+        "text": "Monday to Friday, 8 a.m. to 6 p.m. UK time; closed on bank holidays",
+        "schedule": {
+          "timeZone": "Europe/London",
+          "periods": [
+            {
+              "days": [
+                "mon",
+                "tue",
+                "wed",
+                "thu",
+                "fri"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ]
+        }
+      },
+      "officialTip": null,
+      "source": {
+        "url": "https://www.gov.uk/find-hmrc-contacts/national-insurance-enquiries",
+        "checkedOn": "2026-12-06",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-06",
+      "links": {
+        "guide": "https://pay-call.com/call/hmrc-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hmrc-online-services-support-from-outside-the-uk",
+      "name": "HMRC",
+      "kind": "government",
+      "department": "HMRC online services technical support (from outside the UK)",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+441619308445",
+        "display": "+44 161 930 8445"
+      },
+      "otherNumbers": [
+        {
+          "e164": "+443002003600",
+          "display": "0300 200 3600",
+          "label": "From a UK phone"
+        }
+      ],
+      "hours": {
+        "text": "Monday to Friday, 8 a.m. to 6 p.m. UK time; closed on bank holidays",
+        "schedule": {
+          "timeZone": "Europe/London",
+          "periods": [
+            {
+              "days": [
+                "mon",
+                "tue",
+                "wed",
+                "thu",
+                "fri"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ]
+        }
+      },
+      "officialTip": null,
+      "source": {
+        "url": "https://www.gov.uk/find-hmrc-contacts/technical-support-with-hmrc-online-services",
+        "checkedOn": "2026-12-06",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-06",
+      "links": {
+        "guide": "https://pay-call.com/call/hmrc-from-abroad",
         "reachGuide": null
       }
     }
