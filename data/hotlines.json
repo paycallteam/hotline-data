@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-06",
+  "lastChangedOn": "2026-12-07",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -174,7 +174,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-04"
+        "lastConfirmedOn": "2026-12-06"
       },
       "lastTestCall": {
         "testedAt": "2026-11-25T05:49:54.005Z",
@@ -220,18 +220,18 @@
       },
       "waitOnHold": {
         "lowMinutes": 0,
-        "highMinutes": 15,
-        "medianMinutes": 3,
+        "highMinutes": 10,
+        "medianMinutes": 2,
         "method": "measured"
       },
       "callLength": {
         "lowMinutes": 0,
-        "highMinutes": 15,
-        "medianMinutes": 3,
+        "highMinutes": 10,
+        "medianMinutes": 4,
         "method": "measured"
       },
       "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-06",
       "links": {
         "guide": "https://pay-call.com/call/chase-from-abroad",
         "reachGuide": null
@@ -14808,7 +14808,7 @@
       "kind": "bank",
       "department": "Everyday banking · Australian geographic or mobile number",
       "country": "AU",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+61354450666",
         "display": "+61 3 5445 0666"
@@ -14821,13 +14821,41 @@
         "checkedOn": "2026-11-16",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-06"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-06T22:44:10.385Z",
+        "number": "+61354450666",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Bendigo Bank and offers a menu: press 1 for automated phone banking, 2 for cards, 3 for loans, 4 for anything else including e-banking.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Automated phone banking"
+          },
+          {
+            "key": "2",
+            "label": "Cards"
+          },
+          {
+            "key": "3",
+            "label": "Loans"
+          },
+          {
+            "key": "4",
+            "label": "Anything else incl. e-banking"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-06",
+      "lastChangedOn": "2026-12-06",
       "links": {
         "guide": "https://pay-call.com/directory/au/banks/providers/bendigo-bank",
         "reachGuide": null
@@ -23599,7 +23627,7 @@
       "kind": "airline",
       "department": "Customer relations and complaints · Calls from Africa and the Indian Ocean region · Standard French number",
       "country": "FR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+33170392210",
         "display": "+33 1 70 39 22 10"
@@ -23612,13 +23640,29 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T11:39:07.651Z",
+        "number": "+33170392210",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Corsair and offers a keypad menu: press 1 for flight status information, with further options for making or changing a booking.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Flight status"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "fr"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/fr/airlines/providers/corsair",
         "reachGuide": null
@@ -23674,13 +23718,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/fr/hotels/providers/hilton-paris-opera",
         "reachGuide": null
@@ -23736,13 +23782,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/fr/car-rentals/providers/avis",
         "reachGuide": null
@@ -23798,13 +23846,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/fr/car-rentals/providers/budget",
         "reachGuide": null
@@ -23816,7 +23866,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Standard French number",
       "country": "FR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+33173137416",
         "display": "+33 1 73 13 74 16"
@@ -23829,13 +23879,29 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T12:29:07.515Z",
+        "number": "+33173137416",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Europcar and asks them to press 1 to continue in French.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Continue in French"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "fr"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/fr/car-rentals/providers/europcar",
         "reachGuide": null
@@ -23860,13 +23926,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/fr/car-rentals/providers/enterprise",
         "reachGuide": null
@@ -23922,13 +23990,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/fr/car-rentals/providers/sixt",
         "reachGuide": null
@@ -23940,7 +24010,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Standard French number",
       "country": "FR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+33141919525",
         "display": "+33 1 41 91 95 25"
@@ -23953,13 +24023,37 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T10:54:07.535Z",
+        "number": "+33141919525",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling Hertz and offers a keypad menu: 1 for help with a reservation, 2 for help with the website, 9 to repeat.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Help with a reservation"
+          },
+          {
+            "key": "2",
+            "label": "Help with the website"
+          },
+          {
+            "key": "9",
+            "label": "Repeat message"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "fr"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/fr/car-rentals/providers/hertz",
         "reachGuide": null
@@ -24015,13 +24109,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/fr/rail/providers/eurostar",
         "reachGuide": null
@@ -27450,7 +27546,7 @@
       "kind": "airline",
       "department": "Customer relations and complaints · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+914442554255",
         "display": "+91 44 4255 4255"
@@ -27463,13 +27559,29 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T04:14:08.696Z",
+        "number": "+914442554255",
+        "heard": "menu",
+        "firstAnnouncement": "The Alliance Air line opens with a language menu: press 1 for English, with a Hindi option also offered.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/in/airlines/providers/alliance-air",
         "reachGuide": null
@@ -27494,13 +27606,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/in/airlines/providers/alliance-air",
         "reachGuide": null
@@ -27525,13 +27639,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/in/airlines/providers/akasa-air",
         "reachGuide": null
@@ -27755,13 +27871,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/in/hotels/providers/lemon-tree-hotels",
         "reachGuide": null
@@ -27914,13 +28032,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/in/car-rentals/providers/revv",
         "reachGuide": null
@@ -27932,7 +28052,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Standard Indian number",
       "country": "IN",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+919654999666",
         "display": "+91 96549 99666"
@@ -27945,13 +28065,33 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T05:04:13.909Z",
+        "number": "+919654999666",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to ECO Mobility and offers a keypad menu: press 1 for chauffeur drive or 2 for self drive.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Chauffeur drive"
+          },
+          {
+            "key": "2",
+            "label": "Self drive"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/in/car-rentals/providers/eco-mobility",
         "reachGuide": null
@@ -27976,13 +28116,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/in/car-rentals/providers/eco-mobility",
         "reachGuide": null
@@ -28038,13 +28180,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/in/car-rentals/providers/savaari",
         "reachGuide": null
@@ -28069,13 +28213,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/mufg-bank",
         "reachGuide": null
@@ -28184,7 +28330,7 @@
       "kind": "bank",
       "department": "Everyday banking · Japanese · Standard Japanese number",
       "country": "JP",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+81676354671",
         "display": "+81 6 7635 4671"
@@ -28197,13 +28343,24 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T00:54:08.225Z",
+        "number": "+81676354671",
+        "heard": "queue",
+        "firstAnnouncement": "The SBI Shinsei Bank line says this number is for reporting a lost Cash Card or financial fraud. Callers are told an operator will be with them shortly.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/sbi-shinsei-bank",
         "reachGuide": null
@@ -28492,13 +28649,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/orix-life",
         "reachGuide": null
@@ -31099,13 +31258,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/ph/hotels/providers/henann-prime-beach-resort",
         "reachGuide": null
@@ -31434,13 +31595,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/ph/car-rentals/providers/anis-transport",
         "reachGuide": null
@@ -33322,13 +33485,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/br/insurance/providers/porto-seguro",
         "reachGuide": null
@@ -33353,13 +33518,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/br/insurance/providers/mapfre-brasil",
         "reachGuide": null
@@ -35797,13 +35964,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-06"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-06",
       "links": {
         "guide": "https://pay-call.com/directory/nz/banks/providers/heartland-bank",
         "reachGuide": null
@@ -38150,13 +38319,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/pk/airlines/providers/pakistan-international-airlines",
         "reachGuide": null
@@ -38199,7 +38370,7 @@
       "kind": "airline",
       "department": "Flight reservations · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+9221111247742",
         "display": "+92 21 111 247 742"
@@ -38212,13 +38383,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T06:04:14.661Z",
+        "number": "+9221111247742",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to the AirSial contact center and offers English by pressing 2.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/pk/airlines/providers/airsial",
         "reachGuide": null
@@ -38243,13 +38430,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/pk/airlines/providers/fly-jinnah",
         "reachGuide": null
@@ -38323,7 +38512,7 @@
       "kind": "airline",
       "department": "Flight reservations · Standard Pakistani contact number",
       "country": "PK",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+9221111225535",
         "display": "+92 21 111 225 535"
@@ -38336,13 +38525,45 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T05:54:08.962Z",
+        "number": "+9221111225535",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Emirates and offers a menu: 1 for Skywards reward bookings or account queries, 2 for reservations and ticketing, 3 for travel agents, 4 for Emirates Holidays. For all other queries, callers are asked to hold.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Skywards reward bookings or account"
+          },
+          {
+            "key": "2",
+            "label": "Reservations and ticketing"
+          },
+          {
+            "key": "3",
+            "label": "Travel agents"
+          },
+          {
+            "key": "4",
+            "label": "Emirates Holidays"
+          },
+          {
+            "key": "hold",
+            "label": "All other queries"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/pk/airlines/providers/emirates-pakistan",
         "reachGuide": null
@@ -38460,13 +38681,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/pk/hotels/providers/karachi-marriott",
         "reachGuide": null
@@ -38553,13 +38776,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/pk/hotels/providers/movenpick-karachi",
         "reachGuide": null
@@ -38987,13 +39212,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/pk/car-rentals/providers/carlay-car-rental",
         "reachGuide": null
@@ -39514,7 +39741,7 @@
       "kind": "airline",
       "department": "Flight reservations · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31204747747",
         "display": "+31 20 474 77 47"
@@ -39527,13 +39754,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T09:14:08.218Z",
+        "number": "+31204747747",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to the KLM customer service line and offers English by pressing 2.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/airlines/providers/klm",
         "reachGuide": null
@@ -39558,13 +39801,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/airlines/providers/transavia",
         "reachGuide": null
@@ -39576,7 +39821,7 @@
       "kind": "airline",
       "department": "Flight reservations · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31880885885",
         "display": "+31 88 088 58 85"
@@ -39589,13 +39834,33 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T10:24:10.038Z",
+        "number": "+31880885885",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with a welcome from TUI and a language menu. Press 1 for Dutch or 2 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Dutch"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/airlines/providers/tui-fly",
         "reachGuide": null
@@ -39607,7 +39872,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31207104000",
         "display": "+31 20 710 4000"
@@ -39620,13 +39885,33 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T09:34:09.417Z",
+        "number": "+31207104000",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Hilton Amsterdam Airport Schiphol and offers 1 for individual reservations of up to 9 rooms and 2 for conferences, events or groups of 10 rooms or more. Callers who stay on the line reach the operator.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Individual reservations (up to 9 rooms)"
+          },
+          {
+            "key": "2",
+            "label": "Conferences, events, groups of 10+ rooms"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/hotels/providers/hilton-amsterdam-schiphol",
         "reachGuide": null
@@ -39651,13 +39936,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/hotels/providers/amsterdam-marriott",
         "reachGuide": null
@@ -39682,13 +39969,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/hotels/providers/ibis-amsterdam-centre",
         "reachGuide": null
@@ -39713,13 +40002,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/hotels/providers/hotel-new-york-rotterdam",
         "reachGuide": null
@@ -39777,13 +40068,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/car-rentals/providers/sixt-netherlands",
         "reachGuide": null
@@ -39808,13 +40101,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/car-rentals/providers/europcar-netherlands",
         "reachGuide": null
@@ -39839,13 +40134,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/car-rentals/providers/avis-netherlands",
         "reachGuide": null
@@ -39870,13 +40167,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/nl/car-rentals/providers/hertz-netherlands",
         "reachGuide": null
@@ -40580,13 +40879,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/directory/bd/car-rentals/providers/giant-car",
         "reachGuide": null
@@ -42910,7 +43211,7 @@
       "kind": "hotel",
       "department": "Booking.com international support",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31202450100",
         "display": "+31 20 245 0100"
@@ -42923,13 +43224,29 @@
         "checkedOn": "2026-10-25",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T09:04:41.491Z",
+        "number": "+31202450100",
+        "heard": "message",
+        "firstAnnouncement": "The line plays a voicemail notice saying the person being called is unavailable and invites callers to leave a message after the tone. Pressing # after the message gives more options.",
+        "options": [
+          {
+            "key": "#",
+            "label": "More options after leaving message"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/hotels/booking-com",
         "reachGuide": null
@@ -43179,13 +43496,15 @@
         "checkedOn": "2026-12-06",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-06",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/call/hmrc-from-abroad",
         "reachGuide": null
@@ -43252,7 +43571,7 @@
       "kind": "government",
       "department": "HMRC online services technical support (from outside the UK)",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+441619308445",
         "display": "+44 161 930 8445"
@@ -43289,13 +43608,24 @@
         "checkedOn": "2026-12-06",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-07"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-07T08:14:07.070Z",
+        "number": "+441619308445",
+        "heard": "message",
+        "firstAnnouncement": "The HMRC online services helpdesk line greets callers, states a recent average wait of 10 minutes and suggests using the digital assistant instead. It directs callers to gov.uk, search \"contact HMRC\", choose HMRC online services and use Ask HMRC online.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-06",
+      "lastTestedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-07",
       "links": {
         "guide": "https://pay-call.com/call/hmrc-from-abroad",
         "reachGuide": null
