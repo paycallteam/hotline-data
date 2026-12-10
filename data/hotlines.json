@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-09",
+  "lastChangedOn": "2026-12-10",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -4359,7 +4359,7 @@
       "kind": "insurance",
       "department": "Auto / home / property claims · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002524633",
         "display": "1-800-252-4633"
@@ -4372,13 +4372,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T17:55:29.390Z",
+        "number": "+18002524633",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Travelers and offers a speech menu. Callers say \"new claim\", \"existing claim\" or \"roadside assistance\" for towing or roadside reimbursement.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/travelers-from-abroad",
         "reachGuide": null
@@ -4390,7 +4401,7 @@
       "kind": "insurance",
       "department": "Business claims · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002386225",
         "display": "1-800-238-6225"
@@ -4403,13 +4414,33 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T17:25:29.409Z",
+        "number": "+18002386225",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Travelers and asks them to press or say 1 for a business insurance claim or 2 for a personal insurance claim.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Business insurance claim"
+          },
+          {
+            "key": "2",
+            "label": "Personal insurance claim"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/travelers-from-abroad",
         "reachGuide": null
@@ -4452,7 +4483,7 @@
       "kind": "insurance",
       "department": "Claims · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002252467",
         "display": "1-800-225-2467"
@@ -4465,13 +4496,37 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T16:40:29.663Z",
+        "number": "+18002252467",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers at the Liberty Mutual Insurance claims department and asks how it can help. Callers say \"existing claim\" or press 1, say \"new claim\" or press 2, or press 3 if not calling about a claim.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Existing claim"
+          },
+          {
+            "key": "2",
+            "label": "New claim"
+          },
+          {
+            "key": "3",
+            "label": "Not about a claim"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/liberty-mutual-from-abroad",
         "reachGuide": null
@@ -4855,7 +4910,7 @@
       "kind": "insurance",
       "department": "General questions / contact routing · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002255244",
         "display": "1-800-225-5244"
@@ -4868,13 +4923,41 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T16:50:28.844Z",
+        "number": "+18002255244",
+        "heard": "menu",
+        "firstAnnouncement": "The AIG line opens with a recording notice and a keypad menu. Press 1 to report a claim, 2 for property and casualty insurance, 3 for commercial insurance, or 5 for corporate information, investor relations, shareholders, human resources or vendors.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Report a claim"
+          },
+          {
+            "key": "2",
+            "label": "Property and casualty insurance"
+          },
+          {
+            "key": "3",
+            "label": "Commercial insurance"
+          },
+          {
+            "key": "5",
+            "label": "Corporate info, investor relations, shareholders, HR, vendor"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/aig-from-abroad",
         "reachGuide": null
@@ -4899,13 +4982,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/aig-from-abroad",
         "reachGuide": null
@@ -5134,7 +5219,7 @@
       "kind": "insurance",
       "department": "Dental card / plan questions · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002446224",
         "display": "1-800-244-6224"
@@ -5147,13 +5232,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T17:45:28.089Z",
+        "number": "+18002446224",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers on behalf of Cigna Healthcare with an AI assistant, advises dialling 911 in a medical emergency, and asks what they are calling about today.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/cigna-from-abroad",
         "reachGuide": null
@@ -5196,7 +5292,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002255695",
         "display": "1-800-225-5695"
@@ -5209,13 +5305,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T17:00:31.232Z",
+        "number": "+18002255695",
+        "heard": "menu",
+        "firstAnnouncement": "The New York Life line greets callers with a voice assistant asking what they need help with, suggesting phrases such as make a payment, billing information, auto pay, cash value, loans or claims.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/new-york-life-from-abroad",
         "reachGuide": null
@@ -5227,7 +5334,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. direct line",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+12125766600",
         "display": "+1 212-576-6600"
@@ -5240,13 +5347,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T15:40:29.774Z",
+        "number": "+12125766600",
+        "heard": "menu",
+        "firstAnnouncement": "The New York Life line greets callers with a voice assistant asking what they need help with. Callers can say things like make a payment, billing information, auto pay, cash value, loans or claims.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/new-york-life-from-abroad",
         "reachGuide": null
@@ -5551,7 +5669,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-10"
       },
       "lastTestCall": {
         "testedAt": "2026-11-27T02:48:23.134Z",
@@ -5565,19 +5683,19 @@
       },
       "route": null,
       "waitOnHold": {
-        "lowMinutes": 5,
+        "lowMinutes": 0,
         "highMinutes": 10,
         "medianMinutes": 6,
         "method": "measured"
       },
       "callLength": {
-        "lowMinutes": 5,
+        "lowMinutes": 0,
         "highMinutes": 30,
-        "medianMinutes": 16,
+        "medianMinutes": 14,
         "method": "measured"
       },
       "lastTestedOn": "2026-11-27",
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/apple-from-abroad",
         "reachGuide": null
@@ -6307,7 +6425,7 @@
       "kind": "finance",
       "department": "U.S. toll-free line (check routing with your carrier)",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18009269400",
         "display": "1-800-926-9400"
@@ -6320,13 +6438,29 @@
         "checkedOn": "2026-10-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-09"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-09T16:55:25.840Z",
+        "number": "+18009269400",
+        "heard": "menu",
+        "firstAnnouncement": "The MoneyGram line thanks callers and asks them to choose a language: say \"English\" or press 1 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-09",
+      "lastChangedOn": "2026-12-09",
       "links": {
         "guide": "https://pay-call.com/call/moneygram-from-abroad",
         "reachGuide": null
@@ -6338,7 +6472,7 @@
       "kind": "finance",
       "department": "U.S. toll-free (often blocked from abroad)",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18887364859",
         "display": "1-888-736-4859"
@@ -6351,13 +6485,29 @@
         "checkedOn": "2026-10-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T15:20:29.405Z",
+        "number": "+18887364859",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling Remitly and offers a language choice: press 1 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/remitly-from-abroad",
         "reachGuide": null
@@ -6416,7 +6566,7 @@
       "kind": "finance",
       "department": "U.S. toll-free (often blocked from abroad)",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18778151531",
         "display": "1-877-815-1531"
@@ -6429,13 +6579,29 @@
         "checkedOn": "2026-10-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T14:40:29.891Z",
+        "number": "+18778151531",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Thank you for calling Xoom, a PayPal service\" and asks them to press 1 to continue in English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/xoom-from-abroad",
         "reachGuide": null
@@ -6507,13 +6673,15 @@
         "checkedOn": "2026-10-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/nelnet-from-abroad",
         "reachGuide": null
@@ -6571,13 +6739,15 @@
         "checkedOn": "2026-10-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-09"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-09",
       "links": {
         "guide": "https://pay-call.com/call/aidvantage-from-abroad",
         "reachGuide": null
@@ -6635,13 +6805,15 @@
         "checkedOn": "2026-11-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-23",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/mohela-from-abroad",
         "reachGuide": null
@@ -6699,13 +6871,15 @@
         "checkedOn": "2026-10-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-09"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-09",
       "links": {
         "guide": "https://pay-call.com/call/sallie-mae-from-abroad",
         "reachGuide": null
@@ -6730,13 +6904,15 @@
         "checkedOn": "2026-10-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/sallie-mae-from-abroad",
         "reachGuide": null
@@ -9023,7 +9199,7 @@
       "kind": "insurance",
       "department": "Claims · British Columbia · Canadian direct number",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+16045208222",
         "display": "1-604-520-8222"
@@ -9036,13 +9212,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T16:30:27.279Z",
+        "number": "+16045208222",
+        "heard": "queue",
+        "firstAnnouncement": "The line greets callers at the ICBC claims call centre and points to icbc.com/claims for checking claims, submitting documents or filing online. Callers can stay on the line to speak to a customer service representative.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/icbc-from-abroad",
         "reachGuide": null
@@ -9377,13 +9564,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/pacific-blue-cross",
         "reachGuide": null
@@ -9705,7 +9894,7 @@
       "kind": "insurance",
       "department": "Travel insurance assistance · Canadian direct number",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+16042784108",
         "display": "1-604-278-4108"
@@ -9718,13 +9907,33 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T15:50:28.924Z",
+        "number": "+16042784108",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers at TuGo claims and says collect calls are accepted. Press 1 for English, enter an extension if known, press 0 for a receptionist, or stay on the line for a licensed insurance adviser.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          },
+          {
+            "key": "0",
+            "label": "Receptionist"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/tugo",
         "reachGuide": null
@@ -13758,13 +13967,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/airlines/providers/jet2",
         "reachGuide": null
@@ -13860,7 +14071,7 @@
       "kind": "airline",
       "department": "Accessibility assistance · UK freephone number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+448001456920",
         "display": "0800 145 6920"
@@ -13873,13 +14084,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T11:40:27.781Z",
+        "number": "+448001456920",
+        "heard": "message",
+        "firstAnnouncement": "The line welcomes callers to TUI's assisted travel team. For any other department, it directs callers to the TUI holiday line on 02034512688.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/airlines/providers/tui-airways",
         "reachGuide": null
@@ -13891,7 +14113,7 @@
       "kind": "airline",
       "department": "Customer service · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443448747747",
         "display": "0344 874 7747"
@@ -13904,13 +14126,31 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T10:40:26.347Z",
+        "number": "+443448747747",
+        "heard": "private",
+        "firstAnnouncement": "The line welcomes callers to Virgin Atlantic and then asks Flying Club members to enter their member number. Callers who are not members press 9.",
+        "options": [
+          {
+            "key": "9",
+            "label": "Not a Flying Club member"
+          }
+        ],
+        "asksFirstFor": [
+          "customerNumber"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/airlines/providers/virgin-atlantic",
         "reachGuide": null
@@ -13922,7 +14162,7 @@
       "kind": "airline",
       "department": "Customer service · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443442092722",
         "display": "0344 209 2722"
@@ -13935,13 +14175,31 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T10:30:27.795Z",
+        "number": "+443442092722",
+        "heard": "private",
+        "firstAnnouncement": "The line welcomes callers to Virgin Atlantic and asks Flying Club members to enter their member number. Non-members press 9.",
+        "options": [
+          {
+            "key": "9",
+            "label": "Not a Flying Club member"
+          }
+        ],
+        "asksFirstFor": [
+          "customerNumber"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/airlines/providers/virgin-atlantic",
         "reachGuide": null
@@ -13953,7 +14211,7 @@
       "kind": "airline",
       "department": "Flight reservations · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443305515151",
         "display": "+44 330 551 5151"
@@ -13966,13 +14224,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T10:00:28.567Z",
+        "number": "+443305515151",
+        "heard": "menu",
+        "firstAnnouncement": "The easyJet line greets callers with a privacy notice, then an automated assistant asks whether the call is about an easyJet package holiday to route them to the right team.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/airlines/providers/easyjet",
         "reachGuide": null
@@ -14115,7 +14384,7 @@
       "kind": "hotel",
       "department": "Hotel reservations · UK freephone number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+448000232337",
         "display": "0800 023 2337"
@@ -14128,13 +14397,33 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T11:00:26.767Z",
+        "number": "+448000232337",
+        "heard": "queue",
+        "firstAnnouncement": "The line thanks callers for calling Marriott Bonvoy and says the next available associate will assist shortly. Callers press 1 to agree to call recording, or press 2 or stay on the line to decline.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Agree to call recording"
+          },
+          {
+            "key": "2",
+            "label": "Decline call recording"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/hotels/providers/marriott",
         "reachGuide": null
@@ -14146,7 +14435,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443330038101",
         "display": "0333 003 8101"
@@ -14159,13 +14448,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T10:10:27.175Z",
+        "number": "+443330038101",
+        "heard": "queue",
+        "firstAnnouncement": "The Premier Inn reservation centre line warns of high wait times due to a website issue affecting amendments and cancellations. Callers with bookings for today or tomorrow are asked to hold for an agent; others are advised to call back tomorrow.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/hotels/providers/premier-inn",
         "reachGuide": null
@@ -14177,7 +14477,7 @@
       "kind": "hotel",
       "department": "Hotel reservations · UK geographic or 03 number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+442830640900",
         "display": "+44 28 3064 0900"
@@ -14190,13 +14490,41 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T09:35:25.668Z",
+        "number": "+442830640900",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers for Radisson Hotels and notes that bookings made through an online travel company must be changed with that company. Press 1 for new reservations, 2 to modify a reservation, 3 for hotel-specific questions or 4 for customer service.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New reservations"
+          },
+          {
+            "key": "2",
+            "label": "Modify existing reservation"
+          },
+          {
+            "key": "3",
+            "label": "Hotel-specific questions"
+          },
+          {
+            "key": "4",
+            "label": "Customer service"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/hotels/providers/radisson",
         "reachGuide": null
@@ -14221,13 +14549,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/hotels/providers/travelodge",
         "reachGuide": null
@@ -14239,7 +14569,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · UK freephone number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+448000282390",
         "display": "0800 028 2390"
@@ -14252,13 +14582,29 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T11:10:29.781Z",
+        "number": "+448000282390",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Alamo Rent A Car, notes AI call analysis, and offers the star key for privacy details. A voice assistant then asks yes-or-no questions, starting with whether the caller wants to reserve a vehicle.",
+        "options": [
+          {
+            "key": "*",
+            "label": "Privacy information"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/alamo",
         "reachGuide": null
@@ -14283,13 +14629,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/alamo",
         "reachGuide": null
@@ -14363,7 +14711,7 @@
       "kind": "car-rental",
       "department": "Roadside assistance · UK freephone number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+44800200888",
         "display": "0800 200 888"
@@ -14376,13 +14724,33 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T11:50:26.567Z",
+        "number": "+44800200888",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers as Avis Budget Assist and offers 2 options. Press 1 for car assistance or 2 for van assistance.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Car assistance"
+          },
+          {
+            "key": "2",
+            "label": "Van assistance"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/avis",
         "reachGuide": null
@@ -14394,7 +14762,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · UK freephone number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+448082844444",
         "display": "0808 284 4444"
@@ -14407,13 +14775,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T12:50:27.468Z",
+        "number": "+448082844444",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with Budget's welcome and a voice assistant asks whether they are calling to book a new reservation.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/budget",
         "reachGuide": null
@@ -14425,7 +14804,7 @@
       "kind": "car-rental",
       "department": "After-rental customer service · UK freephone number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+448082843455",
         "display": "0808 284 3455"
@@ -14438,13 +14817,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T12:40:27.507Z",
+        "number": "+448082843455",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with Budget's welcome and a voice assistant asks whether they are calling to book a new reservation.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/budget",
         "reachGuide": null
@@ -14564,13 +14954,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/enterprise",
         "reachGuide": null
@@ -14595,13 +14987,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/enterprise",
         "reachGuide": null
@@ -14657,13 +15051,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/europcar",
         "reachGuide": null
@@ -14706,7 +15102,7 @@
       "kind": "car-rental",
       "department": "Roadside assistance · UK freephone number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+44800289494",
         "display": "0800 28 94 94"
@@ -14719,13 +15115,29 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T12:10:26.475Z",
+        "number": "+44800289494",
+        "heard": "menu",
+        "firstAnnouncement": "The Hertz breakdown and incident reporting line greets callers and offers a keypad menu. Press 1 for vehicle assistance such as breakdowns, flat tyres or warning lights; a further option covers reporting an incident with a Hertz vehicle.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Vehicle assistance (breakdown, flat tyre, warning lights)"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/hertz",
         "reachGuide": null
@@ -14737,7 +15149,7 @@
       "kind": "car-rental",
       "department": "Reservations, rental and roadside support · UK freephone number",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+448001218303",
         "display": "0800 121 8303"
@@ -14750,13 +15162,29 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T11:30:28.255Z",
+        "number": "+448001218303",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to National Car Rental, mentions AI call analysis and offers the star key for privacy details. It then asks yes/no questions by voice, starting with whether the caller wants to reserve a vehicle.",
+        "options": [
+          {
+            "key": "*",
+            "label": "Privacy information"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/national-car-rental",
         "reachGuide": null
@@ -21673,7 +22101,7 @@
       "kind": "shipping",
       "department": "Customer service",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+492284333112",
         "display": "+49 228 4333 112"
@@ -21686,13 +22114,24 @@
         "checkedOn": "2026-11-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T08:40:25.849Z",
+        "number": "+492284333112",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to the Deutsche Post DHL private customer service and warns of delivery delays due to high parcel volumes. Callers then speak first with the AI-supported voicebot Jana.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-23",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call-germany-from-abroad",
         "reachGuide": null
@@ -22546,13 +22985,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/airlines/providers/condor",
         "reachGuide": null
@@ -22577,13 +23018,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/airlines/providers/discover-airlines",
         "reachGuide": null
@@ -22657,7 +23100,7 @@
       "kind": "airline",
       "department": "Customer service · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+493053676791",
         "display": "+49 30 53 676 791"
@@ -22670,13 +23113,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T09:10:25.463Z",
+        "number": "+493053676791",
+        "heard": "queue",
+        "firstAnnouncement": "The line welcomes callers to Sundair and asks them to wait briefly for the next free agent. It notes that calls may be monitored for quality and training.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/airlines/providers/sundair",
         "reachGuide": null
@@ -22688,7 +23142,7 @@
       "kind": "airline",
       "department": "Flight reservations · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+4951122004321",
         "display": "+49 511 2200 4321"
@@ -22701,13 +23155,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T13:20:35.857Z",
+        "number": "+4951122004321",
+        "heard": "message",
+        "firstAnnouncement": "Instead of TUI fly, a network notice says the call cannot be completed for security reasons, as it may come from an invalid, unknown or potentially fraudulent source. Callers are asked to check the number and contact their network operator if the problem persists.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/airlines/providers/tui-fly",
         "reachGuide": null
@@ -22732,13 +23197,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/hotels/providers/ao-hostels",
         "reachGuide": null
@@ -22763,13 +23230,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/hotels/providers/accor",
         "reachGuide": null
@@ -22794,13 +23263,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/hotels/providers/bb-hotels",
         "reachGuide": null
@@ -22874,7 +23345,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · New phone bookings: Flex rate only · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+4969244330431",
         "display": "+49 69 244 330 431"
@@ -22887,13 +23358,29 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T13:50:26.889Z",
+        "number": "+4969244330431",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Premier Inn in German and asks them to press 1 to continue in German.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Continue in German"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/hotels/providers/premier-inn",
         "reachGuide": null
@@ -22967,7 +23454,7 @@
       "kind": "car-rental",
       "department": "Roadside assistance · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+493025799899",
         "display": "+49 30 257 99899"
@@ -22980,13 +23467,29 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T09:00:27.017Z",
+        "number": "+493025799899",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to the Avis Budget roadside assistance (Pannenhilfe) and asks them to press 1 to continue in German.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Continue in German"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/car-rentals/providers/avis",
         "reachGuide": null
@@ -23011,13 +23514,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/car-rentals/providers/buchbinder",
         "reachGuide": null
@@ -23060,7 +23565,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+4940520188000",
         "display": "+49 40 520 188 000"
@@ -23073,13 +23578,29 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T13:00:26.540Z",
+        "number": "+4940520188000",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Welcome to Europcar\" and asks them to press 1 for German.",
+        "options": [
+          {
+            "key": "1",
+            "label": "German"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/de/car-rentals/providers/europcar",
         "reachGuide": null
@@ -28222,13 +28743,15 @@
         "checkedOn": "2026-11-27",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/in/airlines/providers/indigo",
         "reachGuide": null
@@ -34644,13 +35167,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/br/airlines/providers/american-airlines-brasil",
         "reachGuide": null
@@ -37579,13 +38104,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/nz/hotels/providers/sudima-hotels",
         "reachGuide": null
@@ -44340,7 +44867,7 @@
       "kind": "other",
       "department": "Marriott Bonvoy member support: UK freephone",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+448002182008",
         "display": "0800 218 2008"
@@ -44353,13 +44880,33 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T12:00:27.088Z",
+        "number": "+448002182008",
+        "heard": "queue",
+        "firstAnnouncement": "The line greets callers to Marriott Bonvoy member service and says the next available Marriott associate will assist shortly. Callers press 1 to agree to call recording, or press 2 or stay on the line otherwise.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Agree to call recording"
+          },
+          {
+            "key": "2",
+            "label": "Do not agree to recording"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/marriott-bonvoy-customer-service-from-abroad",
         "reachGuide": null
