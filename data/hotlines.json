@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-10",
+  "lastChangedOn": "2026-12-11",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -4016,7 +4016,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18007828332",
         "display": "1-800-782-8332"
@@ -4029,13 +4029,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T18:12:17.738Z",
+        "number": "+18007828332",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to State Farm, notes that automated bots and AI assist or route calls, and asks whether they are calling for roadside assistance.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/state-farm-from-abroad",
         "reachGuide": null
@@ -4047,7 +4058,7 @@
       "kind": "insurance",
       "department": "Auto / home / property claims · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18007325246",
         "display": "1-800-732-5246"
@@ -4060,13 +4071,26 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T17:17:15.633Z",
+        "number": "+18007325246",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with State Farm's automated AI assistant, which asks for a 9 digit claim number. Callers can also say \"new claim\" to file a new claim.",
+        "options": [],
+        "asksFirstFor": [
+          "other"
+        ],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/state-farm-from-abroad",
         "reachGuide": null
@@ -4204,7 +4228,7 @@
       "kind": "insurance",
       "department": "Claims · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18008413000",
         "display": "1-800-841-3000"
@@ -4217,13 +4241,26 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T18:52:19.254Z",
+        "number": "+18008413000",
+        "heard": "private",
+        "firstAnnouncement": "The GEICO line greets callers, notes they may interact with AI, and asks for the policy number first. Callers can also say \"I don't have it\".",
+        "options": [],
+        "asksFirstFor": [
+          "other"
+        ],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/geico-from-abroad",
         "reachGuide": null
@@ -4235,7 +4272,7 @@
       "kind": "insurance",
       "department": "Roadside assistance · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18004243426",
         "display": "1-800-424-3426"
@@ -4248,13 +4285,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T14:42:18.864Z",
+        "number": "+18004243426",
+        "heard": "menu",
+        "firstAnnouncement": "The GEICO line greets callers, notes that they may interact with AI, and asks whether they are a service provider or a GEICO policyholder.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/geico-from-abroad",
         "reachGuide": null
@@ -4266,7 +4314,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18007266033",
         "display": "1-800-726-6033"
@@ -4279,13 +4327,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T17:07:18.648Z",
+        "number": "+18007266033",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Allstate and a voice assistant asks whether they need help with claims (yes or no). It then asks callers to say in a few words why they are calling.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/allstate-from-abroad",
         "reachGuide": null
@@ -4297,7 +4356,7 @@
       "kind": "insurance",
       "department": "Auto / home / property claims · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002557828",
         "display": "1-800-255-7828"
@@ -4310,13 +4369,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T18:15:30.176Z",
+        "number": "+18002557828",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Thanks for calling Allstate\" and asks whether they need help with claims (yes or no). A voice assistant then asks callers to say in a few words why they are calling.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/allstate-from-abroad",
         "reachGuide": null
@@ -4452,7 +4522,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002908206",
         "display": "1-800-290-8206"
@@ -4465,13 +4535,37 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T19:05:29.754Z",
+        "number": "+18002908206",
+        "heard": "menu",
+        "firstAnnouncement": "The Liberty Mutual line asks how it can help and offers a menu: say or press 1 for managing an existing policy, 2 for claims, 3 for purchasing a new policy.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Manage existing policy"
+          },
+          {
+            "key": "2",
+            "label": "Claims"
+          },
+          {
+            "key": "3",
+            "label": "Purchase a new policy / sales"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/liberty-mutual-from-abroad",
         "reachGuide": null
@@ -4551,13 +4645,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/chubb-from-abroad",
         "reachGuide": null
@@ -4600,7 +4696,7 @@
       "kind": "insurance",
       "department": "Claims · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18004357764",
         "display": "1-800-435-7764"
@@ -4613,13 +4709,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T14:52:14.965Z",
+        "number": "+18004357764",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to the Farmers Insurance Claims Center and a voice assistant asks whether they need roadside assistance, a glass-only claim, a new claim, or help with an existing claim.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/farmers-from-abroad",
         "reachGuide": null
@@ -4693,7 +4800,7 @@
       "kind": "insurance",
       "department": "Non-AARP home service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18006245578",
         "display": "1-800-624-5578"
@@ -4706,13 +4813,26 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T15:52:16.583Z",
+        "number": "+18006245578",
+        "heard": "private",
+        "firstAnnouncement": "The line welcomes callers to The Hartford and first asks them to enter their primary phone number, starting with the area code.",
+        "options": [],
+        "asksFirstFor": [
+          "other"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/the-hartford-from-abroad",
         "reachGuide": null
@@ -4724,7 +4844,7 @@
       "kind": "insurance",
       "department": "AARP auto service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18004236789",
         "display": "1-800-423-6789"
@@ -4737,13 +4857,26 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T14:32:17.369Z",
+        "number": "+18004236789",
+        "heard": "private",
+        "firstAnnouncement": "The line welcomes callers to the AARP auto insurance program from The Hartford. It then asks for the caller's primary phone number, including area code.",
+        "options": [],
+        "asksFirstFor": [
+          "other"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/the-hartford-from-abroad",
         "reachGuide": null
@@ -4755,7 +4888,7 @@
       "kind": "insurance",
       "department": "AARP home service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18004230567",
         "display": "1-800-423-0567"
@@ -4768,13 +4901,26 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T20:05:28.674Z",
+        "number": "+18004230567",
+        "heard": "private",
+        "firstAnnouncement": "The line welcomes callers to the AARP home insurance program from The Hartford and asks them to enter their primary phone number, starting with the area code.",
+        "options": [],
+        "asksFirstFor": [
+          "other"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/the-hartford-from-abroad",
         "reachGuide": null
@@ -4799,13 +4945,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/american-family-from-abroad",
         "reachGuide": null
@@ -4817,7 +4965,7 @@
       "kind": "insurance",
       "department": "General questions / contact routing · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18003460346",
         "display": "1-800-346-0346"
@@ -4830,13 +4978,49 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T19:15:30.053Z",
+        "number": "+18003460346",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Auto-Owners Insurance in Lansing, Michigan, with a keypad menu. Press 1 for an extension, 2 for claims, 3 for customer care billing, 4 for the life company, 6 for online access and the mobile app, 8 for agency automation support.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Known extension"
+          },
+          {
+            "key": "2",
+            "label": "Claims"
+          },
+          {
+            "key": "3",
+            "label": "Customer care billing"
+          },
+          {
+            "key": "4",
+            "label": "Life company"
+          },
+          {
+            "key": "6",
+            "label": "Online access and mobile app"
+          },
+          {
+            "key": "8",
+            "label": "Agency automation support"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/auto-owners-from-abroad",
         "reachGuide": null
@@ -4892,13 +5076,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/nationwide-from-abroad",
         "reachGuide": null
@@ -5033,7 +5219,7 @@
       "kind": "insurance",
       "department": "Medicare supplement · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18005235800",
         "display": "1-800-523-5800"
@@ -5046,13 +5232,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T15:42:18.021Z",
+        "number": "+18005235800",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to UnitedHealthcare about Medicare supplement plan coverage with Avery, a virtual assistant. Avery asks callers to state their question, such as making a payment, glasses coverage or claim status.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/unitedhealthcare-from-abroad",
         "reachGuide": null
@@ -5108,13 +5305,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/aetna-from-abroad",
         "reachGuide": null
@@ -5126,7 +5325,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18004574708",
         "display": "1-800-457-4708"
@@ -5139,13 +5338,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T15:02:17.531Z",
+        "number": "+18004574708",
+        "heard": "menu",
+        "firstAnnouncement": "The Humana Medicare line greets callers and a voice assistant asks them to describe why they are calling, for example resetting an online password or asking what a flu shot costs.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/humana-from-abroad",
         "reachGuide": null
@@ -5157,7 +5367,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002752583",
         "display": "1-800-275-2583"
@@ -5170,13 +5380,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T18:55:28.712Z",
+        "number": "+18002752583",
+        "heard": "menu",
+        "firstAnnouncement": "The Independence Blue Cross (IBX) customer service line welcomes callers and a voice assistant asks whether they are calling as a member or a provider.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/independence-blue-cross-from-abroad",
         "reachGuide": null
@@ -5274,13 +5495,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/blue-cross-blue-shield-from-abroad",
         "reachGuide": null
@@ -5407,7 +5630,7 @@
       "kind": "insurance",
       "department": "General questions / contact routing · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18006385433",
         "display": "1-800-638-5433"
@@ -5420,13 +5643,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T16:02:18.260Z",
+        "number": "+18006385433",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling MetLife and asks whether they are an automated AI assistant. Callers are asked to say yes or no.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/metlife-from-abroad",
         "reachGuide": null
@@ -5451,13 +5685,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/prudential-from-abroad",
         "reachGuide": null
@@ -5482,13 +5718,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/lincoln-financial-from-abroad",
         "reachGuide": null
@@ -5513,13 +5751,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/call/massmutual-from-abroad",
         "reachGuide": null
@@ -5531,7 +5771,7 @@
       "kind": "insurance",
       "department": "Travel assistance · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18006541908",
         "display": "1-800-654-1908"
@@ -5544,13 +5784,29 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T16:12:17.604Z",
+        "number": "+18006541908",
+        "heard": "menu",
+        "firstAnnouncement": "The Allianz Travel Insurance line offers English with key 1, then the virtual assistant Avery asks whether the call is about a medical emergency.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/allianz-travel-from-abroad",
         "reachGuide": null
@@ -5562,7 +5818,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18008265248",
         "display": "1-800-826-5248"
@@ -5575,13 +5831,41 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T18:42:18.068Z",
+        "number": "+18008265248",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with Travel Guard's welcome and a 4-option menu. Press 1 for emergency travel assistance, 2 to buy or learn about insurance, 3 for claims, 4 to modify or ask about an existing policy.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Emergency travel assistance"
+          },
+          {
+            "key": "2",
+            "label": "Buy or learn about insurance"
+          },
+          {
+            "key": "3",
+            "label": "Claims"
+          },
+          {
+            "key": "4",
+            "label": "Modify or questions about existing policy"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/travel-guard-from-abroad",
         "reachGuide": null
@@ -5593,7 +5877,7 @@
       "kind": "insurance",
       "department": "Travel assistance · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18008261300",
         "display": "1-800-826-1300"
@@ -5606,13 +5890,41 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T18:32:18.004Z",
+        "number": "+18008261300",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Thank you for calling Travel Guard\" and offers 4 options. Press 1 for emergency travel assistance, 2 to buy or learn about Travel Guard insurance, 3 for claims, 4 to modify or ask about an existing policy.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Emergency travel assistance"
+          },
+          {
+            "key": "2",
+            "label": "Buy or learn about insurance"
+          },
+          {
+            "key": "3",
+            "label": "Claims"
+          },
+          {
+            "key": "4",
+            "label": "Existing policy changes or questions"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/travel-guard-from-abroad",
         "reachGuide": null
@@ -5624,7 +5936,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18008742442",
         "display": "1-800-874-2442"
@@ -5637,13 +5949,29 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T19:12:16.266Z",
+        "number": "+18008742442",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers from Generali Global Assistance, announces the new brand name ReadyOn with no changes to coverage or service, and invites callers to dial a known extension. For all other inquiries, callers press 1.",
+        "options": [
+          {
+            "key": "1",
+            "label": "All other inquiries"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/generali-travel-from-abroad",
         "reachGuide": null
@@ -5940,7 +6268,7 @@
       "kind": "shipping",
       "department": "U.S. toll-free line (check routing with your carrier)",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18004633339",
         "display": "1-800-463-3339"
@@ -5953,13 +6281,34 @@
         "checkedOn": "2026-10-23",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T16:47:15.291Z",
+        "number": "+18004633339",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to FedEx, mentions new mobile features and asks whether they are calling from a cell phone. A voice assistant then asks what specifically it can help with.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
-      "waitOnHold": null,
-      "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "waitOnHold": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 1,
+        "method": "measured"
+      },
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 2,
+        "method": "measured"
+      },
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/fedex-from-abroad",
         "reachGuide": null
@@ -8899,14 +9248,24 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-27"
+        "lastConfirmedOn": "2026-12-11"
       },
       "lastTestCall": null,
       "route": null,
-      "waitOnHold": null,
-      "callLength": null,
+      "waitOnHold": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 1,
+        "method": "measured"
+      },
+      "callLength": {
+        "lowMinutes": 5,
+        "highMinutes": 20,
+        "medianMinutes": 14,
+        "method": "measured"
+      },
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/ca/banks/providers/td-canada-trust",
         "reachGuide": null
@@ -8982,7 +9341,7 @@
       "kind": "insurance",
       "department": "Billing · Canadian toll-free line",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18003605009",
         "display": "1-800-360-5009"
@@ -8995,13 +9354,33 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T19:35:29.927Z",
+        "number": "+18003605009",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to Aviva Canada's billing department and asks brokers or broker-purchased policyholders to choose an option. Press 1 for personal lines policies or 2 for commercial lines policies.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Broker: personal lines policies"
+          },
+          {
+            "key": "2",
+            "label": "Broker: commercial lines policies"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/aviva",
         "reachGuide": null
@@ -9168,7 +9547,7 @@
       "kind": "insurance",
       "department": "Claims · British Columbia · Canadian toll-free line",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18009104222",
         "display": "1-800-910-4222"
@@ -9181,13 +9560,24 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T19:22:17.234Z",
+        "number": "+18009104222",
+        "heard": "queue",
+        "firstAnnouncement": "The line greets callers at the ICBC claims call center and points to icbc.com/claims for checking claims, submitting documents or filing online. Callers can stay on the line to speak to a customer service representative.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/icbc-from-abroad",
         "reachGuide": null
@@ -9458,7 +9848,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Ontario · Canadian toll-free line",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18003559133",
         "display": "1-800-355-9133"
@@ -9471,13 +9861,29 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T19:25:29.632Z",
+        "number": "+18003559133",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Medavie Blue Cross and asks them to have their policy number ready. Press 1 for service in English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/medavie-blue-cross",
         "reachGuide": null
@@ -9489,7 +9895,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Other Canadian regions · Canadian toll-free line",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18006674511",
         "display": "1-800-667-4511"
@@ -9502,13 +9908,29 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T16:32:16.494Z",
+        "number": "+18006674511",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Medavie Blue Cross and asks them to have their policy number ready. Callers press 1 for service in English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/medavie-blue-cross",
         "reachGuide": null
@@ -9615,7 +10037,7 @@
       "kind": "insurance",
       "department": "Individual life insurance · Canadian toll-free line",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18004636236",
         "display": "1-800-463-6236"
@@ -9628,13 +10050,41 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T15:12:17.609Z",
+        "number": "+18004636236",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to iA Financial Group and lets them dial an extension or press # for the directory by name. Press 1 for insurance, 2 for savings and retirement, or 3 for loans.",
+        "options": [
+          {
+            "key": "#",
+            "label": "Dial by name"
+          },
+          {
+            "key": "1",
+            "label": "Insurance"
+          },
+          {
+            "key": "2",
+            "label": "Savings and retirement"
+          },
+          {
+            "key": "3",
+            "label": "Loans"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/ia-financial-group",
         "reachGuide": null
@@ -9708,7 +10158,7 @@
       "kind": "insurance",
       "department": "Workplace benefits · Canadian toll-free line",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002686195",
         "display": "1-800-268-6195"
@@ -9721,13 +10171,29 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T18:35:28.596Z",
+        "number": "+18002686195",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Manulife Group Benefits and offers service in English by pressing 1.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/manulife",
         "reachGuide": null
@@ -9783,13 +10249,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/sun-life",
         "reachGuide": null
@@ -9832,7 +10300,7 @@
       "kind": "insurance",
       "department": "Customer service · Canadian toll-free line",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002683763",
         "display": "1-800-268-3763"
@@ -9845,13 +10313,29 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T18:25:28.964Z",
+        "number": "+18002683763",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with a thank-you from Manulife Individual Health, Dental, Travel and Life Insurance. It offers press 1 for service in English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Service in English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/manulife-coverme-travel",
         "reachGuide": null
@@ -9863,7 +10347,7 @@
       "kind": "insurance",
       "department": "Travel insurance assistance · Canadian toll-free line",
       "country": "CA",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18006630399",
         "display": "1-800-663-0399"
@@ -9876,13 +10360,33 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T16:22:15.604Z",
+        "number": "+18006630399",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers at TuGo claims, says collect calls are accepted, and offers 1 for English or 0 for a receptionist; callers can also enter a known extension. Callers who stay on the line are connected to the next available licensed insurance adviser.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          },
+          {
+            "key": "0",
+            "label": "Receptionist"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/ca/insurance/providers/tugo",
         "reachGuide": null
@@ -14923,13 +15427,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/enterprise",
         "reachGuide": null
@@ -15020,13 +15526,15 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/gb/car-rentals/providers/enterprise",
         "reachGuide": null
@@ -23051,13 +23559,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/de/airlines/providers/eurowings",
         "reachGuide": null
@@ -23082,13 +23592,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/call/lufthansa-from-abroad",
         "reachGuide": null
@@ -23327,13 +23839,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/de/hotels/providers/ihg",
         "reachGuide": null
@@ -23405,13 +23919,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/de/car-rentals/providers/avis",
         "reachGuide": null
@@ -23423,7 +23939,7 @@
       "kind": "car-rental",
       "department": "After-rental customer service · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+496171681283",
         "display": "+49 6171 681 283"
@@ -23436,13 +23952,29 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T08:40:31.180Z",
+        "number": "+496171681283",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling Avis and Budget and asks them to press 1 for German.",
+        "options": [
+          {
+            "key": "1",
+            "label": "German"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/de/car-rentals/providers/avis",
         "reachGuide": null
@@ -23547,13 +24079,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/de/car-rentals/providers/budget",
         "reachGuide": null
@@ -23625,13 +24159,15 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/de/car-rentals/providers/europcar",
         "reachGuide": null
@@ -23643,7 +24179,7 @@
       "kind": "car-rental",
       "department": "Roadside assistance · Lost rental key · German direct number",
       "country": "DE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+498966060060",
         "display": "+49 89 66060060"
@@ -23656,13 +24192,24 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-11T09:50:29.349Z",
+        "number": "+498966060060",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to SIXT with a digital assistant that asks them to describe their request in their own words; no keys need to be pressed.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-11",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/de/car-rentals/providers/sixt",
         "reachGuide": null
@@ -25543,7 +26090,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Standard Mexican number",
       "country": "MX",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+525552021701",
         "display": "+52 55 5202 1701"
@@ -25556,13 +26103,33 @@
         "checkedOn": "2026-11-26",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-10T21:05:29.306Z",
+        "number": "+525552021701",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for choosing Bupa México, offers English with 1 and says the menu has changed. For emergencies or ground ambulance within Mexico press 0, followed by a promotion for the Bupa México app.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          },
+          {
+            "key": "0",
+            "label": "Emergency or ground ambulance in Mexico"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "es"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-10",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/mx/insurance/providers/bupa-mexico",
         "reachGuide": null
@@ -35074,13 +35641,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/br/airlines/providers/gol",
         "reachGuide": null
@@ -35105,13 +35674,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/br/airlines/providers/emirates-brasil",
         "reachGuide": null
@@ -35231,13 +35802,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/br/hotels/providers/windsor-hoteis",
         "reachGuide": null
@@ -35262,13 +35835,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/br/hotels/providers/bourbon-atibaia",
         "reachGuide": null
@@ -35324,13 +35899,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/br/hotels/providers/rosewood-sao-paulo",
         "reachGuide": null
@@ -35386,13 +35963,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/br/hotels/providers/hilton-sao-paulo-morumbi",
         "reachGuide": null
@@ -35448,13 +36027,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/br/hotels/providers/fasano-rio",
         "reachGuide": null
@@ -35541,13 +36122,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/br/car-rentals/providers/movida",
         "reachGuide": null
@@ -35572,13 +36155,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-11"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-11",
       "links": {
         "guide": "https://pay-call.com/directory/br/car-rentals/providers/movida",
         "reachGuide": null
@@ -44275,13 +44860,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/cr/insurance/providers/grupo-ins",
         "reachGuide": null
@@ -44306,13 +44893,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/cr/insurance/providers/qualitas",
         "reachGuide": null
@@ -44337,13 +44926,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/cr/insurance/providers/sagicor",
         "reachGuide": null
@@ -44368,13 +44959,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/cr/insurance/providers/adisa",
         "reachGuide": null
@@ -44399,13 +44992,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-10"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-10",
       "links": {
         "guide": "https://pay-call.com/directory/cr/insurance/providers/assist-card",
         "reachGuide": null
