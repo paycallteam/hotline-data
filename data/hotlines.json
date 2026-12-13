@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-12",
+  "lastChangedOn": "2026-12-13",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -184,7 +184,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-07"
+        "lastConfirmedOn": "2026-12-13"
       },
       "lastTestCall": {
         "testedAt": "2026-11-25T05:49:54.005Z",
@@ -237,11 +237,11 @@
       "callLength": {
         "lowMinutes": 0,
         "highMinutes": 10,
-        "medianMinutes": 4,
+        "medianMinutes": 5,
         "method": "measured"
       },
       "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-13",
       "links": {
         "guide": "https://pay-call.com/call/chase-from-abroad",
         "reachGuide": null
@@ -31831,13 +31831,13 @@
       "waitOnHold": {
         "lowMinutes": 0,
         "highMinutes": 5,
-        "medianMinutes": 3,
+        "medianMinutes": 2,
         "method": "measured"
       },
       "callLength": {
         "lowMinutes": 0,
-        "highMinutes": 20,
-        "medianMinutes": 10,
+        "highMinutes": 25,
+        "medianMinutes": 13,
         "method": "measured"
       },
       "lastTestedOn": null,
