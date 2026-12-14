@@ -1,0 +1,64 @@
+name: Sync to Hugging Face
+
+# Copies data/hotlines.csv to huggingface.co/datasets/PayCall/hotline-data after every data sync,
+# and keeps the figures in the dataset card in step. Needs the repository secret HF_TOKEN
+# (a Hugging Face token with write access to that dataset only).
+on:
+  workflow_run:
+    workflows: ["Sync hotline data"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Upload CSV and card figures
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${HF_TOKEN:-}" ]; then echo "HF_TOKEN is not set; nothing uploaded"; exit 1; fi
+          pip install --quiet "huggingface_hub>=0.25"
+          python - <<'PY'
+          import csv, datetime, re
+          from huggingface_hub import HfApi, CommitOperationAdd, hf_hub_download
+
+          REPO = "PayCall/hotline-data"
+          api = HfApi()
+          rows = list(csv.DictReader(open("data/hotlines.csv", encoding="utf-8")))
+          if len(rows) < 10:
+              raise SystemExit(f"Only {len(rows)} rows, keeping the old copy")
+          tested = sum(1 for r in rows if r["last_tested_on"])
+          abroad = sum(1 for r in rows if r["reachable_from_abroad_confirmed_on"])
+          routes = sum(1 for r in rows if r["route_result"])
+          waits = sum(1 for r in rows if r["wait_median_min"])
+          today = datetime.date.today().isoformat()
+
+          card = open(hf_hub_download(REPO, "README.md", repo_type="dataset"), encoding="utf-8").read()
+          new_card = re.sub(r"Snapshot of https://pay-call\.com/hotlines\.csv on [0-9-]+ \([0-9,]+ rows\)\.",
+                            f"Copy of https://pay-call.com/hotlines.csv from {today} ({len(rows):,} rows).", card)
+          new_card = re.sub(r"Copy of https://pay-call\.com/hotlines\.csv from [0-9-]+ \([0-9,]+ rows\)\.",
+                            f"Copy of https://pay-call.com/hotlines.csv from {today} ({len(rows):,} rows).", new_card)
+          new_card = new_card.replace("This copy is updated from time to time. The live API and the [GitHub mirror]", "This copy, the live API and the [GitHub mirror]")
+          new_card = re.sub(r"On [0-9-]+: [0-9,]+ lines confirmed from abroad, [0-9,]+ called by the robot, [0-9,]+ phone-menu routes, [0-9,]+ measured hold times\.",
+                            f"On {today}: {abroad:,} lines confirmed from abroad, {tested:,} called by the robot, {routes:,} phone-menu routes, {waits:,} measured hold times.", new_card)
+
+          old_csv = open(hf_hub_download(REPO, "hotlines.csv", repo_type="dataset"), "rb").read()
+          new_csv = open("data/hotlines.csv", "rb").read()
+          if old_csv == new_csv:
+              print("CSV unchanged; nothing uploaded")
+              raise SystemExit(0)
+          ops = [CommitOperationAdd("hotlines.csv", new_csv)]
+          if new_card != card:
+              ops.append(CommitOperationAdd("README.md", new_card.encode("utf-8")))
+          api.create_commit(REPO, operations=ops, repo_type="dataset",
+                            commit_message=f"Data {today}: {len(rows)} rows, {tested} tested, {abroad} reached from abroad")
+          print(f"Uploaded {len(rows)} rows ({tested} tested, {abroad} from abroad)")
+          PY
