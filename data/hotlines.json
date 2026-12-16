@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-15",
+  "lastChangedOn": "2026-12-16",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -184,7 +184,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-15"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": {
         "testedAt": "2026-11-25T05:49:54.005Z",
@@ -231,7 +231,7 @@
       "waitOnHold": {
         "lowMinutes": 0,
         "highMinutes": 10,
-        "medianMinutes": 2,
+        "medianMinutes": 3,
         "method": "measured"
       },
       "callLength": {
@@ -241,7 +241,7 @@
         "method": "measured"
       },
       "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-12-15",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/call/chase-from-abroad",
         "reachGuide": null
@@ -32174,14 +32174,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-30"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-30",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/jp/banks/providers/sony-bank",
         "reachGuide": null
@@ -32469,7 +32469,7 @@
       "kind": "insurance",
       "department": "Individual life insurance · Standard Japanese number",
       "country": "JP",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+81356856300",
         "display": "+81 3 5685 6300"
@@ -32483,14 +32483,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-01"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T02:43:36.711Z",
+        "number": "+81356856300",
+        "heard": "person",
+        "firstAnnouncement": "A person answered directly, without a phone menu.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "ja"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-01",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/jp/insurance/providers/dai-ichi-life",
         "reachGuide": null
@@ -32811,7 +32820,7 @@
       "kind": "airline",
       "department": "Flight reservations · Standard Japanese number",
       "country": "JP",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+81367411122",
         "display": "+81 3 6741 1122"
@@ -32825,14 +32834,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T04:23:36.111Z",
+        "number": "+81367411122",
+        "heard": "queue",
+        "firstAnnouncement": "The line thanks callers on behalf of the AIRDO reservation centre and says it is connecting them to an agent. Callers are asked to hold.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "ja"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/jp/airlines/providers/airdo",
         "reachGuide": null
@@ -32891,14 +32909,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-04"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/jp/airlines/providers/solaseed-air",
         "reachGuide": null
@@ -32957,14 +32975,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/jp/airlines/providers/starflyer",
         "reachGuide": null
@@ -33009,7 +33027,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Standard Japanese number",
       "country": "JP",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+81337711045",
         "display": "+81 3 3771 1045"
@@ -33023,14 +33041,28 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-08"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T03:03:35.478Z",
+        "number": "+81337711045",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers as Toyoko Inn Shinagawa Oimachi and presents a keypad menu. Press 1 for new web reservations; another option for new phone reservations follows.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New web reservation"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "ja"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-08",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/toyoko-inn-tokyo-shinagawa-oimachi",
         "reachGuide": null
@@ -33056,14 +33088,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-04"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/okinawa-prince-hotel",
         "reachGuide": null
@@ -33159,7 +33191,7 @@
       "kind": "hotel",
       "department": "Hotel reservations · Standard Japanese number",
       "country": "JP",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+81335041251",
         "display": "+81 3 3504 1251"
@@ -33173,14 +33205,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T03:53:43.098Z",
+        "number": "+81335041251",
+        "heard": "person",
+        "firstAnnouncement": "A person answered directly, without a phone menu.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "ja"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/jp/hotels/providers/imperial-hotel-tokyo",
         "reachGuide": null
@@ -33488,7 +33529,7 @@
       "kind": "car-rental",
       "department": "Reservations, rental and roadside support · Standard Japanese number",
       "country": "JP",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+81476945701",
         "display": "+81 476 94 5701"
@@ -33502,14 +33543,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-08"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T03:23:44.134Z",
+        "number": "+81476945701",
+        "heard": "person",
+        "firstAnnouncement": "A person answered directly, without a phone menu.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "ja"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-08",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/jp/car-rentals/providers/orix-rent-a-car-narita",
         "reachGuide": null
@@ -33828,14 +33878,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/call/apple-from-abroad",
         "reachGuide": null
@@ -36517,7 +36567,7 @@
       "kind": "insurance",
       "department": "Customer service · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+390642115505",
         "display": "+39 06 42115505"
@@ -36531,14 +36581,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-02"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T08:33:35.909Z",
+        "number": "+390642115505",
+        "heard": "menu",
+        "firstAnnouncement": "The AXA Assistance line greets callers and says an operator in Italy will handle the call. Press 1 for a new roadside assistance request, 2 for an existing roadside request, replacement car, reimbursements and other car or travel assistance, with further options for medical assistance.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New roadside assistance request"
+          },
+          {
+            "key": "2",
+            "label": "Existing roadside request, replacement car, reimbursements, "
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-02",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/axa-italia",
         "reachGuide": null
@@ -36604,7 +36672,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+3906510311",
         "display": "+39 06 510311"
@@ -36618,14 +36686,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-02"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T08:43:36.721Z",
+        "number": "+3906510311",
+        "heard": "message",
+        "firstAnnouncement": "The line greets callers to Fondo Est, says its operators answer from Italy and that customer service is available to members Monday to Friday from 8:30 to 18:30. It notes the number only assists Fondo Est members and refers to the full privacy notice on the website.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-02",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/insurance/providers/fondo-est",
         "reachGuide": null
@@ -36835,7 +36912,7 @@
       "kind": "airline",
       "department": "Flight reservations · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+390685960020",
         "display": "+39 06 85960020"
@@ -36849,14 +36926,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T13:38:40.411Z",
+        "number": "+390685960020",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling ITA Airways. Press 1 to speak to an agent in Italian or 2 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Agent in Italian"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/airlines/providers/ita-airways",
         "reachGuide": null
@@ -36868,7 +36963,7 @@
       "kind": "airline",
       "department": "Flight reservations · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+390452886140",
         "display": "+39 045 2886140"
@@ -36882,14 +36977,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T12:48:36.553Z",
+        "number": "+390452886140",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers in Italian and English on behalf of Air Dolomiti. Press 1 for Italian or 2 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Italian"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/airlines/providers/air-dolomiti",
         "reachGuide": null
@@ -36901,7 +37014,7 @@
       "kind": "airline",
       "department": "Accessibility assistance · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+390236524582",
         "display": "+39 02 36524582"
@@ -36915,14 +37028,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-08"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T12:08:37.960Z",
+        "number": "+390236524582",
+        "heard": "message",
+        "firstAnnouncement": "The line thanks callers for calling Ryanair and explains it is dedicated only to customers with reduced mobility who need assistance during their journey. It then notes that calls with agents are recorded and kept for at least 90 days.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-08",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/airlines/providers/ryanair-italia",
         "reachGuide": null
@@ -36934,7 +37056,7 @@
       "kind": "airline",
       "department": "Accessibility assistance · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+390694803497",
         "display": "+39 06 94803497"
@@ -36948,14 +37070,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T13:48:37.973Z",
+        "number": "+390694803497",
+        "heard": "message",
+        "firstAnnouncement": "The line welcomes callers to Volotea customer service and states that customer service is available from 8 to 19, Monday to Sunday. It refers callers to the FAQ section on the Volotea website.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/airlines/providers/volotea-italia",
         "reachGuide": null
@@ -36981,14 +37112,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/hotels/providers/starhotels",
         "reachGuide": null
@@ -37032,7 +37163,7 @@
       "kind": "hotel",
       "department": "Hotel reservations · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+3902895261",
         "display": "+39 02 895261"
@@ -37046,14 +37177,28 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-08"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T12:28:36.777Z",
+        "number": "+3902895261",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling the UNA group headquarters in Italian and English. Press 1 for Italian.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Italian"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-08",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/hotels/providers/una-italian-hospitality",
         "reachGuide": null
@@ -37179,7 +37324,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+390635091",
         "display": "+39 06 35091"
@@ -37193,14 +37338,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T13:08:42.061Z",
+        "number": "+390635091",
+        "heard": "person",
+        "firstAnnouncement": "A person answered directly, without a phone menu.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/hotels/providers/rome-cavalieri",
         "reachGuide": null
@@ -37296,7 +37450,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+3907841908900",
         "display": "+39 0784 1908900"
@@ -37310,14 +37464,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T13:58:36.551Z",
+        "number": "+3907841908900",
+        "heard": "menu",
+        "firstAnnouncement": "The Baglioni Resort Sardinia line offers a language choice: press 1 for English or 2 for Italian. It then notes that calls may be recorded and requests are handled from Italy.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          },
+          {
+            "key": "2",
+            "label": "Italian"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/hotels/providers/baglioni-resort-sardinia",
         "reachGuide": null
@@ -37371,7 +37543,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+3906452108391",
         "display": "+39 06 452108391"
@@ -37385,14 +37557,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T13:18:37.741Z",
+        "number": "+3906452108391",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling Avis and offers a language choice: press 1 for Italian or 2 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Italian"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/car-rentals/providers/avis-italia",
         "reachGuide": null
@@ -37404,7 +37594,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+390645252588",
         "display": "+39 06 45252588"
@@ -37418,14 +37608,44 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T13:28:37.461Z",
+        "number": "+390645252588",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for contacting Hertz and offers a menu: 1 for a future reservation, 2 for a current rental, 3 for completed rentals, 4 for the Gold Plus Rewards program. Press 9 to repeat the options.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Future reservation"
+          },
+          {
+            "key": "2",
+            "label": "Current rental"
+          },
+          {
+            "key": "3",
+            "label": "Completed rentals"
+          },
+          {
+            "key": "4",
+            "label": "Gold Plus Rewards program"
+          },
+          {
+            "key": "9",
+            "label": "Repeat options"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/car-rentals/providers/hertz-italia",
         "reachGuide": null
@@ -37437,7 +37657,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+390294757979",
         "display": "+39 02 94757979"
@@ -37451,14 +37671,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-08"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T12:38:43.580Z",
+        "number": "+390294757979",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers on behalf of SIXT and a digital assistant asks them to say in their own words what they are looking for. No keys need to be pressed; an option to continue in English is offered.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-08",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/car-rentals/providers/sixt-italia",
         "reachGuide": null
@@ -37515,14 +37744,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-09"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-09",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/car-rentals/providers/sicily-by-car",
         "reachGuide": null
@@ -37534,7 +37763,7 @@
       "kind": "car-rental",
       "department": "Roadside assistance · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+390152559656",
         "display": "+39 015 2559656"
@@ -37548,14 +37777,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-08"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T11:58:36.549Z",
+        "number": "+390152559656",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with a welcome from Sicily by Car customer service, saying an operator in Italy will answer shortly. Press 1 for English or 2 for Italian.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          },
+          {
+            "key": "2",
+            "label": "Italian"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-08",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/car-rentals/providers/sicily-by-car",
         "reachGuide": null
@@ -37599,7 +37846,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Standard Italian number",
       "country": "IT",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+3902430201",
         "display": "+39 02 430201"
@@ -37613,14 +37860,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-08"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T12:18:42.800Z",
+        "number": "+3902430201",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Locauto Group, the Italian 360-degree mobility company. Press 1 for Italian or 2 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Italian"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "it"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-08",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/it/car-rentals/providers/locauto",
         "reachGuide": null
@@ -41411,7 +41676,7 @@
       "kind": "airline",
       "department": "Flight reservations · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6493573000",
         "display": "+64 9 357 3000"
@@ -41424,13 +41689,26 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T00:53:42.698Z",
+        "number": "+6493573000",
+        "heard": "private",
+        "firstAnnouncement": "The line welcomes callers to Air New Zealand and asks them to say or key in their Airpoints number. Callers without an Airpoints account can say \"I'm not a member\".",
+        "options": [],
+        "asksFirstFor": [
+          "customerNumber"
+        ],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/airlines/providers/air-new-zealand",
         "reachGuide": null
@@ -41442,7 +41720,7 @@
       "kind": "airline",
       "department": "Flight reservations · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6499759426",
         "display": "+64 9 975 9426"
@@ -41455,13 +41733,29 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T01:43:36.478Z",
+        "number": "+6499759426",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Jetstar and asks them to select a language. Press 1 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/airlines/providers/jetstar-new-zealand",
         "reachGuide": null
@@ -41561,7 +41855,7 @@
       "kind": "airline",
       "department": "Flight reservations · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6493578900",
         "display": "+64 9 357 8900"
@@ -41574,13 +41868,31 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T01:03:41.811Z",
+        "number": "+6493578900",
+        "heard": "private",
+        "firstAnnouncement": "The line welcomes callers to Qantas and asks for the Qantas Frequent Flyer membership number followed by the hash key. Callers who don't know it can press the star key.",
+        "options": [
+          {
+            "key": "*",
+            "label": "Don't know membership number"
+          }
+        ],
+        "asksFirstFor": [
+          "customerNumber"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/airlines/providers/qantas-new-zealand",
         "reachGuide": null
@@ -41767,7 +42079,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6499782000",
         "display": "+64 9 978 2000"
@@ -41780,13 +42092,45 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T01:53:35.834Z",
+        "number": "+6499782000",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Thank you for calling Hilton Auckland\" and offers a menu: 1 new room reservations, 2 change or cancel a reservation, 3 meetings under 35 people, 4 other meetings and events, 5 FISH restaurant. Callers can hold for general inquiries.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New room reservation"
+          },
+          {
+            "key": "2",
+            "label": "Reconfirm, modify or cancel reservation"
+          },
+          {
+            "key": "3",
+            "label": "Meetings under 35 people"
+          },
+          {
+            "key": "4",
+            "label": "Other meetings and social events"
+          },
+          {
+            "key": "5",
+            "label": "FISH restaurant"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/hotels/providers/hilton-auckland",
         "reachGuide": null
@@ -41798,7 +42142,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6493098888",
         "display": "+64 9 309 8888"
@@ -41811,13 +42155,24 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T00:43:42.858Z",
+        "number": "+6493098888",
+        "heard": "person",
+        "firstAnnouncement": "A person answered directly, without a phone menu.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/hotels/providers/jw-marriott-auckland",
         "reachGuide": null
@@ -41960,13 +42315,15 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/hotels/providers/novotel-auckland-airport",
         "reachGuide": null
@@ -42011,7 +42368,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6444881721",
         "display": "+64 4 488 1721"
@@ -42024,13 +42381,37 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T00:03:36.011Z",
+        "number": "+6444881721",
+        "heard": "menu",
+        "firstAnnouncement": "The Avis New Zealand line offers 3 options. Press 1 for a new rental quote or booking, 2 for an existing booking or current rental, 3 for after-return inquiries or FAQs.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New rental quote or booking"
+          },
+          {
+            "key": "2",
+            "label": "Existing booking or current rental"
+          },
+          {
+            "key": "3",
+            "label": "After return inquiry or FAQ"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/car-rentals/providers/avis-new-zealand",
         "reachGuide": null
@@ -42073,7 +42454,7 @@
       "kind": "car-rental",
       "department": "Roadside assistance · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6499669973",
         "display": "+64 9 966 9973"
@@ -42086,13 +42467,35 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T01:23:36.091Z",
+        "number": "+6499669973",
+        "heard": "menu",
+        "firstAnnouncement": "The Hertz New Zealand line asks callers to press 1 for an emergency or if children or animals are locked in a car, otherwise press 2. It then asks callers to say their registration number after the beep.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Emergency or children/animals locked in car"
+          },
+          {
+            "key": "2",
+            "label": "All other calls"
+          }
+        ],
+        "asksFirstFor": [
+          "other"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/car-rentals/providers/hertz-new-zealand",
         "reachGuide": null
@@ -42104,7 +42507,7 @@
       "kind": "car-rental",
       "department": "Reservations, rental and roadside support · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6492750066",
         "display": "+64 9 275 0066"
@@ -42117,13 +42520,37 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T00:23:36.398Z",
+        "number": "+6492750066",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Welcome to Europcar\" and offers a keypad menu. Press 1 for a new or existing reservation, 2 if currently driving a Europcar vehicle, or 3 to speak to an agent about a past rental.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New or existing reservation"
+          },
+          {
+            "key": "2",
+            "label": "Currently driving a vehicle"
+          },
+          {
+            "key": "3",
+            "label": "Agent about a past rental"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/car-rentals/providers/europcar-auckland-airport",
         "reachGuide": null
@@ -42168,7 +42595,7 @@
       "kind": "car-rental",
       "department": "Reservations, rental and roadside support · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6499741598",
         "display": "+64 9 974 1598"
@@ -42181,13 +42608,37 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T01:33:38.251Z",
+        "number": "+6499741598",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Thank you for calling GO Rentals\" and offers a keypad menu. Press 1 for a new booking or quote, 2 to book an airport shuttle, 3 to manage an existing booking; an option for roadside assistance, breakdowns or accidents follows.",
+        "options": [
+          {
+            "key": "1",
+            "label": "New booking or quote"
+          },
+          {
+            "key": "2",
+            "label": "Book airport shuttle"
+          },
+          {
+            "key": "3",
+            "label": "Manage existing booking"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/car-rentals/providers/go-rentals-auckland",
         "reachGuide": null
@@ -42199,7 +42650,7 @@
       "kind": "car-rental",
       "department": "After-rental customer service · Standard New Zealand number",
       "country": "NZ",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+6492752438",
         "display": "+64 9 275 2438"
@@ -42212,13 +42663,33 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-16"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-16T00:33:34.971Z",
+        "number": "+6492752438",
+        "heard": "menu",
+        "firstAnnouncement": "The Snap Rentals line offers a menu: press 1 at the airport to collect a rental vehicle, or press 2 to make or change a reservation. For roadside assistance it refers callers to AA Road Service on 080734543.",
+        "options": [
+          {
+            "key": "1",
+            "label": "At airport, collect rental vehicle"
+          },
+          {
+            "key": "2",
+            "label": "Make or change a reservation"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-28",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nz/car-rentals/providers/snap-rentals",
         "reachGuide": null
@@ -45196,7 +45667,7 @@
       "kind": "airline",
       "department": "Customer service · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31202146032",
         "display": "+31 20 214 60 32"
@@ -45210,14 +45681,28 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-07"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T10:48:35.661Z",
+        "number": "+31202146032",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Transavia and offers press 1 for Dutch. Without a choice, it continues in Dutch.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Dutch"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "nl"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-07",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nl/airlines/providers/transavia",
         "reachGuide": null
@@ -45345,14 +45830,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-07"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-07",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nl/hotels/providers/amsterdam-marriott",
         "reachGuide": null
@@ -45364,7 +45849,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31207219172",
         "display": "+31 20 721 91 72"
@@ -45378,14 +45863,28 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-07"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T11:08:36.051Z",
+        "number": "+31207219172",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"ibis Amsterdam Centre\" and offers to press 1 for Dutch.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Dutch"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "nl"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-07",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nl/hotels/providers/ibis-amsterdam-centre",
         "reachGuide": null
@@ -45397,7 +45896,7 @@
       "kind": "hotel",
       "department": "Hotel reservations · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31104390555",
         "display": "+31 10 439 05 55"
@@ -45411,14 +45910,36 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-07"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T10:38:34.649Z",
+        "number": "+31104390555",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to the reservations department of Hotel New York Rotterdam. Press 2 for an overnight stay, 3 for events or business meetings in the venues, 4 for other questions.",
+        "options": [
+          {
+            "key": "2",
+            "label": "Overnight stay"
+          },
+          {
+            "key": "3",
+            "label": "Events and business meetings"
+          },
+          {
+            "key": "4",
+            "label": "Other questions"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "nl"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-07",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nl/hotels/providers/hotel-new-york-rotterdam",
         "reachGuide": null
@@ -45430,7 +45951,7 @@
       "kind": "hotel",
       "department": "Hotel reservations and support · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31104390500",
         "display": "+31 10 439 05 00"
@@ -45444,14 +45965,40 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-04"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T10:28:34.917Z",
+        "number": "+31104390500",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers in Dutch at Hotel New York and offers press 2 for English. The Dutch menu offers 1 for the restaurant, 2 for hotel stays and 3 for events or meetings in the venues.",
+        "options": [
+          {
+            "key": "2",
+            "label": "English"
+          },
+          {
+            "key": "1",
+            "label": "Restaurant"
+          },
+          {
+            "key": "2",
+            "label": "Hotel stay"
+          },
+          {
+            "key": "3",
+            "label": "Events and meetings"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "nl"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-04",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nl/hotels/providers/hotel-new-york-rotterdam",
         "reachGuide": null
@@ -45463,7 +46010,7 @@
       "kind": "car-rental",
       "department": "Roadside assistance · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31237412414",
         "display": "+31 23 741 24 14"
@@ -45477,14 +46024,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-07"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T11:28:35.501Z",
+        "number": "+31237412414",
+        "heard": "menu",
+        "firstAnnouncement": "The SIXT line first offers a language choice: press 1 for Dutch or 2 for English. It then greets callers as SIXT Hulpdienst (assistance service) and notes that artificial intelligence is used to help callers.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Dutch"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "nl"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-07",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nl/car-rentals/providers/sixt-netherlands",
         "reachGuide": null
@@ -45496,7 +46061,7 @@
       "kind": "car-rental",
       "department": "Roadside assistance · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31332455067",
         "display": "+31 33 245 50 67"
@@ -45510,14 +46075,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-07"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T11:38:34.677Z",
+        "number": "+31332455067",
+        "heard": "menu",
+        "firstAnnouncement": "The line offers a language choice: press 1 for Dutch or 2 for English, then greets callers as Europcar Assistance.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Dutch"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "nl"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-07",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nl/car-rentals/providers/europcar-netherlands",
         "reachGuide": null
@@ -45529,7 +46112,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31889005555",
         "display": "+31 88 900 55 55"
@@ -45543,14 +46126,36 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-07"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T11:48:37.213Z",
+        "number": "+31889005555",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Avis Budget car rental. Press 1 for rentals in the Netherlands, 2 for rentals abroad, 3 for short lease, private lease or rentals longer than 30 days.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Rentals in the Netherlands"
+          },
+          {
+            "key": "2",
+            "label": "Rentals abroad"
+          },
+          {
+            "key": "3",
+            "label": "Short lease, private lease, rentals over 30 days"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "nl"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-07",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nl/car-rentals/providers/avis-netherlands",
         "reachGuide": null
@@ -45562,7 +46167,7 @@
       "kind": "car-rental",
       "department": "Reservations, rental and roadside support · Direct number",
       "country": "NL",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+31205020227",
         "display": "+31 20 502 02 27"
@@ -45576,14 +46181,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-07"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T10:58:39.661Z",
+        "number": "+31205020227",
+        "heard": "person",
+        "firstAnnouncement": "A person answered directly, without a phone menu.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "nl"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-07",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/nl/car-rentals/providers/hertz-netherlands",
         "reachGuide": null
@@ -46665,7 +47279,7 @@
       "kind": "insurance",
       "department": "Claims · Direct number",
       "country": "RO",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+40212019181",
         "display": "+40 21 201 91 81"
@@ -46679,14 +47293,28 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-01"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T07:33:33.917Z",
+        "number": "+40212019181",
+        "heard": "message",
+        "firstAnnouncement": "The line greets callers at the Allianz-Țiriac claims centre and gives a notice about call recording and personal data processing. Callers can press 9 for more details on data processing.",
+        "options": [
+          {
+            "key": "9",
+            "label": "Data processing details"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "ro"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-01",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ro/insurance/providers/allianz-tiriac",
         "reachGuide": null
@@ -46712,14 +47340,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-01"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ro/insurance/providers/omniasig",
         "reachGuide": null
@@ -46731,7 +47359,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Direct number",
       "country": "RO",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+40374110110",
         "display": "+40 374 110 110"
@@ -46745,14 +47373,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-01"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T08:03:35.060Z",
+        "number": "+40374110110",
+        "heard": "menu",
+        "firstAnnouncement": "The Groupama line plays a recording and privacy notice, then the virtual assistant Ameli asks callers to say in a few words what they need help with.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "ro"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-01",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ro/insurance/providers/groupama-sanatate",
         "reachGuide": null
@@ -46825,14 +47462,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-01"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-01",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ro/insurance/providers/mondial-assistance",
         "reachGuide": null
@@ -46910,7 +47547,7 @@
       "kind": "airline",
       "department": "Flight reservations · Direct number",
       "country": "RO",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+40212101687",
         "display": "+40 21 210 16 87"
@@ -46924,14 +47561,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-02"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T08:13:36.317Z",
+        "number": "+40212101687",
+        "heard": "queue",
+        "firstAnnouncement": "The line welcomes callers aboard AnimaWings, notes that the conversation with the consultant is recorded, and wishes them a short waiting time.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "ro"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-02",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ro/airlines/providers/animawings",
         "reachGuide": null
@@ -47168,7 +47814,7 @@
       "kind": "car-rental",
       "department": "Car rental reservations · Direct number",
       "country": "RO",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+40212104344",
         "display": "+40 21 210 43 44"
@@ -47182,14 +47828,32 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-02"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T08:23:34.320Z",
+        "number": "+40212104344",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Avis Budget România in Romanian and English. Press 1 for Romanian or 2 for English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Romanian"
+          },
+          {
+            "key": "2",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "ro"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-02",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ro/car-rentals/providers/avis-romania",
         "reachGuide": null
@@ -47445,14 +48109,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/axa-switzerland",
         "reachGuide": null
@@ -47464,7 +48128,7 @@
       "kind": "insurance",
       "department": "Claims · Direct number",
       "country": "CH",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+41446289898",
         "display": "+41 44 628 98 98"
@@ -47478,14 +48142,28 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T09:28:35.320Z",
+        "number": "+41446289898",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Zurich Versicherung and offers a language choice: press 1 for German.",
+        "options": [
+          {
+            "key": "1",
+            "label": "German"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/zurich-switzerland",
         "reachGuide": null
@@ -47511,14 +48189,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/mobiliar",
         "reachGuide": null
@@ -47530,7 +48208,7 @@
       "kind": "insurance",
       "department": "Private health plan support · Direct number",
       "country": "CH",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+41582777777",
         "display": "+41 58 277 77 77"
@@ -47544,14 +48222,28 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T09:48:35.149Z",
+        "number": "+41582777777",
+        "heard": "menu",
+        "firstAnnouncement": "The CSS International Health Plan line welcomes callers to its 24-hour emergency and medical advice service. Press 1 for German.",
+        "options": [
+          {
+            "key": "1",
+            "label": "German"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/css",
         "reachGuide": null
@@ -47577,14 +48269,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/helsana",
         "reachGuide": null
@@ -47610,14 +48302,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/sanitas",
         "reachGuide": null
@@ -47643,14 +48335,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/sanitas",
         "reachGuide": null
@@ -47676,14 +48368,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/swiss-life",
         "reachGuide": null
@@ -47742,14 +48434,14 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-16"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/allianz-travel",
         "reachGuide": null
@@ -47761,7 +48453,7 @@
       "kind": "insurance",
       "department": "Travel insurance assistance · Shared-cost number",
       "country": "CH",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+41848801803",
         "display": "+41 848 801 803"
@@ -47775,14 +48467,28 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-04"
+        "lastConfirmedOn": "2026-12-16"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-16T10:18:36.301Z",
+        "number": "+41848801803",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to the emergency centre of ERV Switzerland (Europäische Reiseversicherung). Press 1 for German.",
+        "options": [
+          {
+            "key": "1",
+            "label": "German"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "de"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-04",
+      "lastTestedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-16",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/erv",
         "reachGuide": null
