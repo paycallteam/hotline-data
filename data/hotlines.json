@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-16",
+  "lastChangedOn": "2026-12-17",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -67,13 +67,13 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-25"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-11-25T15:46:48.587Z",
+        "testedAt": "2026-12-17T15:26:00.284Z",
         "number": "+18008291040",
         "heard": "menu",
-        "firstAnnouncement": "The IRS line greets callers and a voice assistant asks them to say in a few words why they are calling.",
+        "firstAnnouncement": "The IRS line thanks callers and a voice assistant asks them to say in a few words why they are calling.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": true,
@@ -82,8 +82,8 @@
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-11-25",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -95,7 +95,7 @@
       "kind": "government",
       "department": null,
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+18007721213",
         "display": "1-800-772-1213"
@@ -112,19 +112,60 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T19:46:22.393Z",
+        "testedAt": "2026-12-17T20:22:17.122Z",
         "number": "+18007721213",
         "heard": "menu",
-        "firstAnnouncement": "The line welcomes callers to the Social Security Administration, and a virtual assistant asks what they are calling about, offering help with benefit letters, tax statements and benefit applications.",
+        "firstAnnouncement": "The line welcomes callers to the Social Security Administration, then a virtual assistant asks how it can help, offering benefit letters, tax statements and benefit applications.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": true,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "queue",
+        "confirmedOn": [
+          "2026-12-17",
+          "2026-12-16"
+        ],
+        "equalTests": 3,
+        "needsAccountData": false,
+        "wayOut": [
+          "speak to an agent"
+        ],
+        "secondsToPerson": 129,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "speak to an agent"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "say",
+            "phrase": "continue"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "say",
+            "phrase": "yes"
+          }
+        ],
+        "description": "Say \"speak to an agent\", then \"representative\" twice, say \"continue\" after the privacy notice, say \"representative\" when asked for the Social Security number and confirm with \"yes\"; you are then in the hold queue for an agent (about 129 seconds)."
+      },
       "waitOnHold": {
         "lowMinutes": 15,
         "highMinutes": 30,
@@ -137,8 +178,8 @@
         "medianMinutes": 43,
         "method": "measured"
       },
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/social-security-from-abroad",
         "reachGuide": null
@@ -485,13 +526,13 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-25"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-11-25T06:12:44.996Z",
+        "testedAt": "2026-12-17T22:33:21.730Z",
         "number": "+18003749700",
         "heard": "menu",
-        "firstAnnouncement": "The line welcomes callers to Citibank and a voice assistant asks how it can help.",
+        "firstAnnouncement": "The line greets callers with \"Welcome to Citibank\" and a voice assistant asks how it can help.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": true,
@@ -500,8 +541,8 @@
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-11-25",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/citibank-from-abroad",
         "reachGuide": null
@@ -680,7 +721,7 @@
       "kind": "government",
       "department": "IRS International Taxpayer Service (Mon–Fri 6am–11pm ET, not toll-free)",
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+12679411000",
         "display": "+1 267-941-1000"
@@ -712,13 +753,13 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T19:13:15.680Z",
+        "testedAt": "2026-12-17T20:00:26.629Z",
         "number": "+12679411000",
         "heard": "menu",
-        "firstAnnouncement": "The line welcomes callers to the IRS International and US Residency Certification Services and asks them to press 1 to continue in English.",
+        "firstAnnouncement": "The line greets callers to the IRS International and US Residency Certification Services. Callers press 1 to continue in English.",
         "options": [
           {
             "key": "1",
@@ -729,11 +770,47 @@
         "voiceAssistant": false,
         "language": "en"
       },
-      "route": null,
-      "waitOnHold": null,
-      "callLength": null,
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "route": {
+        "method": "robot",
+        "result": "queue",
+        "confirmedOn": [
+          "2026-12-17"
+        ],
+        "equalTests": 2,
+        "needsAccountData": false,
+        "wayOut": [],
+        "secondsToPerson": 197,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "press",
+            "key": "1"
+          },
+          {
+            "action": "press",
+            "key": "4"
+          },
+          {
+            "action": "press",
+            "key": "2"
+          }
+        ],
+        "description": "Press 1 (English), then 4 (calling from outside the US / international tax issue), then 2 (individual tax account); you are then in the hold queue for an agent (about 2 minutes)."
+      },
+      "waitOnHold": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 2,
+        "method": "measured"
+      },
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 2,
+        "method": "measured"
+      },
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -759,17 +836,29 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-14"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-14T19:30:05.158Z",
+        "testedAt": "2026-12-17T15:31:17.636Z",
         "number": "+15155646827",
         "heard": "menu",
-        "firstAnnouncement": "The line greets callers as the Taxpayer Advocate Service, an independent organization within the IRS, and explains it helps taxpayers facing significant hardship from an IRS tax issue. A keypad menu follows, starting with 1 for delays in processing an amended income tax return.",
+        "firstAnnouncement": "The line greets callers as the Taxpayer Advocate Service, an independent organization within the IRS, and offers options: 1 for delays with an amended return, 2 for delays with an original return, 3 for an IRS notice or letter, 4 for general IRS questions.",
         "options": [
           {
             "key": "1",
-            "label": "Delay in processing amended income tax return"
+            "label": "Amended return delay"
+          },
+          {
+            "key": "2",
+            "label": "Original return delay"
+          },
+          {
+            "key": "3",
+            "label": "IRS notice or letter"
+          },
+          {
+            "key": "4",
+            "label": "General IRS question"
           }
         ],
         "asksFirstFor": [],
@@ -779,8 +868,8 @@
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-12-14",
-      "lastChangedOn": "2026-12-14",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -1393,7 +1482,7 @@
       "kind": "bank",
       "department": "U.S. toll-free (often blocked from abroad)",
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+18005284800",
         "display": "1-800-528-4800"
@@ -1407,13 +1496,13 @@
         "type": "website"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T20:18:27.733Z",
+        "testedAt": "2026-12-17T20:20:42.518Z",
         "number": "+18005284800",
         "heard": "private",
-        "firstAnnouncement": "The American Express line greets callers and asks for the 15 digit card number or full Social Security number. Callers without an account can say \"no account\".",
+        "firstAnnouncement": "The line welcomes callers to American Express and asks for the 15-digit card number or full Social Security number. Callers without an account can say \"no account\".",
         "options": [],
         "asksFirstFor": [
           "cardNumber",
@@ -1422,11 +1511,33 @@
         "voiceAssistant": true,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "queue",
+        "confirmedOn": [
+          "2026-12-17"
+        ],
+        "equalTests": 2,
+        "needsAccountData": false,
+        "wayOut": [],
+        "secondsToPerson": 53,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "press",
+            "key": "0"
+          }
+        ],
+        "description": "Say \"representative\", then press 0 when asked for the last 4 digits of the Social Security number; you are then in the hold queue for an agent (about 53 seconds)."
+      },
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/american-express-from-abroad",
         "reachGuide": null
@@ -2061,7 +2172,7 @@
       "kind": "bank",
       "department": "U.S. toll-free (often blocked from abroad)",
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+18882211161",
         "display": "1-888-221-1161"
@@ -2075,10 +2186,10 @@
         "type": "website"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T20:19:40.694Z",
+        "testedAt": "2026-12-17T21:23:16.357Z",
         "number": "+18882211161",
         "heard": "private",
         "firstAnnouncement": "The line thanks callers for calling PayPal and asks them to say or enter the phone number on their PayPal account.",
@@ -2086,14 +2197,42 @@
         "asksFirstFor": [
           "other"
         ],
-        "voiceAssistant": false,
+        "voiceAssistant": true,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "queue",
+        "confirmedOn": [
+          "2026-12-17"
+        ],
+        "equalTests": 2,
+        "needsAccountData": false,
+        "wayOut": [
+          "I don't know it"
+        ],
+        "secondsToPerson": 92,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "say",
+            "phrase": "I don't know it"
+          },
+          {
+            "action": "say",
+            "phrase": "general question"
+          }
+        ],
+        "description": "Say \"representative\", then say \"I don't know it\" when asked for the phone number, then tell the AI assistant \"general question\"; you are then in the hold queue for an agent (about 92 seconds)."
+      },
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/paypal-from-abroad",
         "reachGuide": null
@@ -3117,7 +3256,7 @@
       "kind": "government",
       "department": "USCIS Contact Center (live agents Mon–Fri 8am–8pm ET)",
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+18003755283",
         "display": "1-800-375-5283"
@@ -3149,23 +3288,67 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T20:21:43.233Z",
+        "testedAt": "2026-12-17T22:25:36.257Z",
         "number": "+18003755283",
         "heard": "menu",
-        "firstAnnouncement": "The line greets callers as USCIS, mentions a privacy notice option and a DHS announcement about the CBP Home app, then a voice assistant asks how it can help. Callers can say things like check case status, send form, make an appointment or ask a question.",
+        "firstAnnouncement": "The USCIS line opens with a recording notice, a privacy notice option and a DHS announcement about the CBP Home app. A voice assistant then asks callers in their own words how it can help.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": true,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "private",
+        "confirmedOn": [
+          "2026-12-17"
+        ],
+        "equalTests": 2,
+        "needsAccountData": true,
+        "wayOut": [],
+        "secondsToPerson": null,
+        "triedWithoutSuccess": [
+          "make an appointment",
+          "InfoPass appointment",
+          "representative",
+          "no",
+          "key 0",
+          "silence"
+        ],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "make an appointment"
+          },
+          {
+            "action": "say",
+            "phrase": "InfoPass appointment"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "say",
+            "phrase": "no"
+          },
+          {
+            "action": "press",
+            "key": "0"
+          },
+          {
+            "action": "wait"
+          }
+        ],
+        "description": "Say \"make an appointment\", then \"InfoPass appointment\"; the line then requires a receipt number (3 letters and 10 digits). Saying \"representative\", saying \"no\", pressing 0 and staying silent did not lead to a person."
+      },
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/uscis-from-abroad",
         "reachGuide": null
@@ -3541,7 +3724,7 @@
       "kind": "airline",
       "department": "Bookings and changes · U.S. toll-free line",
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+18002211212",
         "display": "1-800-221-1212"
@@ -3575,10 +3758,10 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T20:15:35.744Z",
+        "testedAt": "2026-12-17T20:41:42.773Z",
         "number": "+18002211212",
         "heard": "menu",
         "firstAnnouncement": "The line greets callers with Delta's AI-powered voice assistant, which asks them to describe in detail why they are calling.",
@@ -3587,11 +3770,37 @@
         "voiceAssistant": true,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "queue",
+        "confirmedOn": [
+          "2026-12-17"
+        ],
+        "equalTests": 2,
+        "needsAccountData": false,
+        "wayOut": [],
+        "secondsToPerson": 108,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "general question"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          }
+        ],
+        "description": "Say \"general question\", then say \"representative\" twice; the call is transferred to the hold queue for an agent (about 108 seconds)."
+      },
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/delta-from-abroad",
         "reachGuide": null
@@ -4022,7 +4231,7 @@
       "kind": "airline",
       "department": "Bookings and changes: English · U.S. toll-free line",
       "country": "US",
-      "status": "listed",
+      "status": "tested",
       "phone": {
         "e164": "+18008648331",
         "display": "1-800-864-8331"
@@ -4036,14 +4245,47 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-17"
       },
-      "lastTestCall": null,
-      "route": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-17T22:19:34.411Z",
+        "number": "+18008648331",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling United Airlines, warns of longer than usual wait times and suggests united.com or the United app. A voice assistant then asks how it can help.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
+      "route": {
+        "method": "robot",
+        "result": "queue",
+        "confirmedOn": [
+          "2026-12-17"
+        ],
+        "equalTests": 2,
+        "needsAccountData": false,
+        "wayOut": [
+          "speak to an agent"
+        ],
+        "secondsToPerson": 56,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "speak to an agent"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          }
+        ],
+        "description": "Say \"speak to an agent\", then say \"representative\"; you are then transferred to the hold queue for an agent (about 56 seconds)."
+      },
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/united-from-abroad",
         "reachGuide": null
@@ -4338,7 +4580,7 @@
       "kind": "insurance",
       "department": "Customer service · U.S. toll-free",
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+18002077847",
         "display": "1-800-207-7847"
@@ -4352,23 +4594,66 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T20:29:54.849Z",
+        "testedAt": "2026-12-17T21:25:33.298Z",
         "number": "+18002077847",
         "heard": "menu",
-        "firstAnnouncement": "The line thanks callers for calling GEICO, notes that they may interact with AI, and GEICO's AI assistant then asks how it can help. There are no keypad options; callers state their request by voice.",
+        "firstAnnouncement": "The line greets callers on behalf of GEICO and notes that callers may interact with AI. GEICO's AI assistant then asks how it can help.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": true,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "private",
+        "confirmedOn": [
+          "2026-12-17"
+        ],
+        "equalTests": 3,
+        "needsAccountData": true,
+        "wayOut": [],
+        "secondsToPerson": null,
+        "triedWithoutSuccess": [
+          "speak to an agent",
+          "representative",
+          "key 1",
+          "key 0",
+          "silence"
+        ],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "speak to an agent"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "press",
+            "key": "1"
+          },
+          {
+            "action": "press",
+            "key": "0"
+          },
+          {
+            "action": "wait"
+          }
+        ],
+        "description": "Saying \"speak to an agent\" and \"representative\" leads to questions about policy and coverage type, then press 1 (personal coverage); the line then asks for a date of birth. Saying \"representative\", pressing 1, pressing 0 and staying silent did not lead to a person."
+      },
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/geico-from-abroad",
         "reachGuide": null
@@ -33789,7 +34074,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-14"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
         "testedAt": "2026-12-14T14:32:51.106Z",
@@ -33811,11 +34096,11 @@
       "callLength": {
         "lowMinutes": 0,
         "highMinutes": 25,
-        "medianMinutes": 13,
+        "medianMinutes": 10,
         "method": "measured"
       },
       "lastTestedOn": "2026-12-14",
-      "lastChangedOn": "2026-12-14",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/apple-from-abroad",
         "reachGuide": null
@@ -50149,7 +50434,7 @@
       "kind": "government",
       "department": "IRS Business & Specialty Tax line (U.S. toll-free, Mon–Fri 7am–7pm U.S. local time)",
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+18008294933",
         "display": "1-800-829-4933"
@@ -50166,19 +50451,45 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-14"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-14T19:28:06.369Z",
+        "testedAt": "2026-12-17T15:29:41.204Z",
         "number": "+18008294933",
         "heard": "menu",
-        "firstAnnouncement": "The IRS Business and Specialty Tax Line greets callers, points to irs.gov and irs.gov/wftc for the Working Families Tax Cuts, then a voice assistant asks in a few words why they are calling.",
+        "firstAnnouncement": "The IRS Business and Specialty Tax Line greets callers, points to irs.gov and irs.gov/wftc for the working families tax cuts, then asks in a few words why you are calling.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": true,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "queue",
+        "confirmedOn": [
+          "2026-12-17"
+        ],
+        "equalTests": 2,
+        "needsAccountData": false,
+        "wayOut": [],
+        "secondsToPerson": 75,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "general question"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "say",
+            "phrase": "representative"
+          }
+        ],
+        "description": "Say \"general question\", then say \"representative\" twice; the line transfers you to the hold queue for a representative (about 75 seconds)."
+      },
       "waitOnHold": {
         "lowMinutes": 0,
         "highMinutes": 30,
@@ -50191,8 +50502,8 @@
         "medianMinutes": 4,
         "method": "measured"
       },
-      "lastTestedOn": "2026-12-14",
-      "lastChangedOn": "2026-12-14",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -51105,13 +51416,13 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-17"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T19:15:02.279Z",
+        "testedAt": "2026-12-17T15:22:34.465Z",
         "number": "+12679411099",
         "heard": "menu",
-        "firstAnnouncement": "The line welcomes callers to the IRS International and US Residency Certification Services. Press 1 to continue in English.",
+        "firstAnnouncement": "The line greets callers to the IRS International and US Residency Certification Services and offers English with 1.",
         "options": [
           {
             "key": "1",
@@ -51130,8 +51441,8 @@
         "medianMinutes": 1,
         "method": "measured"
       },
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-17",
       "links": {
         "guide": "https://pay-call.com/call/irs-ein-from-abroad",
         "reachGuide": null
