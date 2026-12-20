@@ -220,7 +220,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-19"
       },
       "lastTestCall": {
         "testedAt": "2026-11-25T05:49:54.005Z",
@@ -272,7 +272,7 @@
         "method": "measured"
       },
       "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-19",
       "links": {
         "guide": "https://pay-call.com/call/chase-from-abroad",
         "reachGuide": null
@@ -1862,8 +1862,8 @@
       "hours": null,
       "officialTip": null,
       "source": {
-        "url": "https://www.td.com/us/en/personal-banking/customer-service",
-        "checkedOn": "2026-10-25",
+        "url": "https://www.td.com/us/en/personal-banking/contact-us",
+        "checkedOn": "2026-12-19",
         "type": "number-page"
       },
       "reachableFromAbroad": {
@@ -1895,7 +1895,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": "2026-12-03",
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-19",
       "links": {
         "guide": "https://pay-call.com/call/td-bank-from-abroad",
         "reachGuide": null
@@ -22753,8 +22753,8 @@
       "hours": null,
       "officialTip": null,
       "source": {
-        "url": "https://www.sonesta.com/support.html",
-        "checkedOn": "2026-11-15",
+        "url": "https://www.sonesta.com/support",
+        "checkedOn": "2026-12-19",
         "type": "number-page"
       },
       "reachableFromAbroad": null,
@@ -22763,7 +22763,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-19",
       "links": {
         "guide": "https://pay-call.com/directory/us/hotels/providers/sonesta",
         "reachGuide": null
@@ -22784,8 +22784,8 @@
       "hours": null,
       "officialTip": null,
       "source": {
-        "url": "https://www.sonesta.com/support.html",
-        "checkedOn": "2026-11-15",
+        "url": "https://www.sonesta.com/support",
+        "checkedOn": "2026-12-19",
         "type": "number-page"
       },
       "reachableFromAbroad": null,
@@ -22794,7 +22794,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-19",
       "links": {
         "guide": "https://pay-call.com/directory/us/hotels/providers/sonesta",
         "reachGuide": null
@@ -22815,8 +22815,8 @@
       "hours": null,
       "officialTip": null,
       "source": {
-        "url": "https://www.sonesta.com/support.html",
-        "checkedOn": "2026-11-15",
+        "url": "https://www.sonesta.com/support",
+        "checkedOn": "2026-12-19",
         "type": "number-page"
       },
       "reachableFromAbroad": null,
@@ -22825,7 +22825,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-19",
       "links": {
         "guide": "https://pay-call.com/directory/us/hotels/providers/sonesta",
         "reachGuide": null
@@ -24798,8 +24798,8 @@
       "hours": null,
       "officialTip": null,
       "source": {
-        "url": "https://k.hansemerkur.de/resource/blob/297066/f9786fd59e60a1a0585c04d4fddbce95/verbraucherinformationen-private-sterbegeldversicherung-data.pdf",
-        "checkedOn": "2026-11-26",
+        "url": "https://www.hansemerkur.de/kontakt/service-telefon",
+        "checkedOn": "2026-12-19",
         "type": "number-page"
       },
       "reachableFromAbroad": {
@@ -24810,7 +24810,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-04",
+      "lastChangedOn": "2026-12-19",
       "links": {
         "guide": "https://pay-call.com/directory/de/insurance/providers/hansemerkur-leben",
         "reachGuide": null
@@ -28365,8 +28365,8 @@
       "hours": null,
       "officialTip": null,
       "source": {
-        "url": "https://www.fiestamericanatravelty.com/tyc-mas-cerca",
-        "checkedOn": "2026-11-26",
+        "url": "https://www.fiestamericanatravelty.com/",
+        "checkedOn": "2026-12-19",
         "type": "number-page"
       },
       "reachableFromAbroad": null,
@@ -28375,7 +28375,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-19",
       "links": {
         "guide": "https://pay-call.com/directory/mx/hotels/providers/fiesta-americana",
         "reachGuide": null
@@ -31124,8 +31124,8 @@
       "hours": null,
       "officialTip": null,
       "source": {
-        "url": "https://www.sbilife.co.in/24x7-inbound-contact-centre",
-        "checkedOn": "2026-11-27",
+        "url": "https://www.sbilife.co.in/services/nri-corner",
+        "checkedOn": "2026-12-19",
         "type": "number-page"
       },
       "reachableFromAbroad": {
@@ -31150,7 +31150,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": "2026-12-02",
-      "lastChangedOn": "2026-12-02",
+      "lastChangedOn": "2026-12-19",
       "links": {
         "guide": "https://pay-call.com/directory/in/insurance/providers/sbi-life",
         "reachGuide": null
@@ -48689,8 +48689,8 @@
       "hours": null,
       "officialTip": null,
       "source": {
-        "url": "https://www.css.ch/content/dam/css/de/documents/privatkunden/richtig-versichert/produktblatt/340_d_wik_ihp.pdf",
-        "checkedOn": "2026-11-28",
+        "url": "https://www.css.ch/content/dam/css/en/documents/privatkunden/richtig-versichert/produktblatt/344_e_produktblatt_ihp.pdf",
+        "checkedOn": "2026-12-19",
         "type": "number-page"
       },
       "reachableFromAbroad": {
@@ -48715,7 +48715,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastChangedOn": "2026-12-19",
       "links": {
         "guide": "https://pay-call.com/directory/ch/insurance/providers/css",
         "reachGuide": null
