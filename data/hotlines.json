@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-19",
+  "lastChangedOn": "2026-12-20",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -67065,6 +67065,1401 @@
       "lastChangedOn": "2026-12-18",
       "links": {
         "guide": "https://pay-call.com/directory/tr/car-rentals/providers/europcar",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "charles-schwab-schwab-retirement-plan-services-401-plan",
+      "name": "Charles Schwab",
+      "kind": "bank",
+      "department": "Schwab Retirement Plan Services · 401(k) plan participants",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18007247526",
+        "display": "1-800-724-7526"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://workplace.schwab.com/contact-us",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/charles-schwab-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "charles-schwab-schwab-retirement-plan-services-401-plan-2",
+      "name": "Charles Schwab",
+      "kind": "bank",
+      "department": "Schwab Retirement Plan Services · 401(k) plan participants · Outside the US",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+13309084777",
+        "display": "+1 330-908-4777"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://workplace.schwab.com/contact-us",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/charles-schwab-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "fidelity-netbenefits-401-plan-participants",
+      "name": "Fidelity",
+      "kind": "bank",
+      "department": "Fidelity NetBenefits · 401(k) plan participants",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18008355095",
+        "display": "1-800-835-5095"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.fidelity.com/customer-service/phone-numbers/overview",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/fidelity-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "vanguard-401-plan-participants",
+      "name": "Vanguard",
+      "kind": "bank",
+      "department": "Vanguard · 401(k) plan participants",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18005231188",
+        "display": "1-800-523-1188"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/contact-us.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/vanguard-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "ally-bank-u-s-toll-free",
+      "name": "Ally Bank",
+      "kind": "bank",
+      "department": "U.S. toll-free (often blocked from abroad)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18772472559",
+        "display": "1-877-247-2559"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.ally.com/contact-us/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/ally-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "ally-bank-u-s-direct-dial",
+      "name": "Ally Bank",
+      "kind": "bank",
+      "department": "U.S. direct-dial (check your carrier's international rate)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+17572472559",
+        "display": "+1 757-247-2559"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.ally.com/contact-us/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/ally-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "ally-bank-report-fraud",
+      "name": "Ally Bank",
+      "kind": "bank",
+      "department": "Report fraud",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18332261520",
+        "display": "1-833-226-1520"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.ally.com/contact-us/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/ally-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "citizens-bank-u-s-toll-free-line",
+      "name": "Citizens Bank",
+      "kind": "bank",
+      "department": "U.S. toll-free line (check routing with your carrier)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18009229999",
+        "display": "1-800-922-9999"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.citizensbank.com/customer-service/contact-us.aspx",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/citizens-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "citizens-bank-debit-card-support",
+      "name": "Citizens Bank",
+      "kind": "bank",
+      "department": "Debit card support",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18888615700",
+        "display": "1-888-861-5700"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.citizensbank.com/customer-service/contact-us.aspx",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/citizens-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "citizens-bank-report-fraud",
+      "name": "Citizens Bank",
+      "kind": "bank",
+      "department": "Report fraud",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18009742260",
+        "display": "1-800-974-2260"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.citizensbank.com/customer-service/contact-us.aspx",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/citizens-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "regions-bank-u-s-toll-free-line",
+      "name": "Regions Bank",
+      "kind": "bank",
+      "department": "U.S. toll-free line (check routing with your carrier)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18007344667",
+        "display": "1-800-734-4667"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.regions.com/help/contact-us-by-phone",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/regions-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "regions-bank-debit-card-support",
+      "name": "Regions Bank",
+      "kind": "bank",
+      "department": "Debit card support",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18002958472",
+        "display": "1-800-295-8472"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.regions.com/help/contact-us-by-phone",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/regions-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "regions-bank-credit-card-support",
+      "name": "Regions Bank",
+      "kind": "bank",
+      "department": "Credit card support",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18002532265",
+        "display": "1-800-253-2265"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.regions.com/help/contact-us-by-phone",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/regions-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "regions-bank-online-banking-support",
+      "name": "Regions Bank",
+      "kind": "bank",
+      "department": "Online banking support",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18004722265",
+        "display": "1-800-472-2265"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.regions.com/help/contact-us-by-phone",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/regions-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "fifth-third-bank-u-s-toll-free",
+      "name": "Fifth Third Bank",
+      "kind": "bank",
+      "department": "U.S. toll-free (often blocked from abroad)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18009723030",
+        "display": "1-800-972-3030"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.53.com/content/fifth-third/en/customer-service.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/fifth-third-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "fifth-third-bank-u-s-direct-dial",
+      "name": "Fifth Third Bank",
+      "kind": "bank",
+      "department": "U.S. direct-dial (check your carrier's international rate)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+15135795353",
+        "display": "+1 513-579-5353"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.53.com/content/fifth-third/en/customer-service.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/fifth-third-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "fifth-third-bank-dispute-a-transaction",
+      "name": "Fifth Third Bank",
+      "kind": "bank",
+      "department": "Dispute a transaction",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18778336197",
+        "display": "1-877-833-6197"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.53.com/content/fifth-third/en/customer-service.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/fifth-third-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "huntington-bank-u-s-toll-free",
+      "name": "Huntington Bank",
+      "kind": "bank",
+      "department": "U.S. toll-free (often blocked from abroad)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18004802265",
+        "display": "1-800-480-2265"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.huntington.com/customer-service/contact-us",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/huntington-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "huntington-bank-u-s-direct-dial",
+      "name": "Huntington Bank",
+      "kind": "bank",
+      "department": "U.S. direct-dial (check your carrier's international rate)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+16163558828",
+        "display": "+1 616-355-8828"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.huntington.com/customer-service/contact-us",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/huntington-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "keybank-u-s-toll-free",
+      "name": "KeyBank",
+      "kind": "bank",
+      "department": "U.S. toll-free (often blocked from abroad)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18005392968",
+        "display": "1-800-539-2968"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.key.com/about/customer-service/contactus.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/keybank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "keybank-u-s-direct-dial",
+      "name": "KeyBank",
+      "kind": "bank",
+      "department": "U.S. direct-dial (check your carrier's international rate)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+17168388600",
+        "display": "+1 716-838-8600"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.key.com/about/customer-service/contactus.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/keybank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "keybank-lost-or-stolen-cards",
+      "name": "KeyBank",
+      "kind": "bank",
+      "department": "Lost or stolen cards",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18005399056",
+        "display": "1-800-539-9056"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.key.com/about/customer-service/contactus.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/keybank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "keybank-report-fraud",
+      "name": "KeyBank",
+      "kind": "bank",
+      "department": "Report fraud",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18004330124",
+        "display": "1-800-433-0124"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.key.com/about/customer-service/contactus.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/keybank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "keybank-online-banking-support",
+      "name": "KeyBank",
+      "kind": "bank",
+      "department": "Online banking support",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18005391539",
+        "display": "1-800-539-1539"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.key.com/about/customer-service/contactus.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/directory/us/banks/providers/keybank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "treasurydirect-account-access-and-unlocking",
+      "name": "TreasuryDirect",
+      "kind": "other",
+      "department": "Account access & unlocking",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18442842676",
+        "display": "1-844-284-2676"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.treasurydirect.gov/contact-us/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/treasurydirect-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "treasurydirect-international-support",
+      "name": "TreasuryDirect",
+      "kind": "other",
+      "department": "International support (FS Form 5191)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+13044806464",
+        "display": "+1 304-480-6464"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.treasurydirect.gov/contact-us/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/treasurydirect-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "u-s-department-of-state-report-loss-or-theft-outside-the-us",
+      "name": "U.S. Department of State",
+      "kind": "other",
+      "department": "Report loss or theft outside the US and Canada",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+12025014444",
+        "display": "+1 202-501-4444"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.usembassy.gov/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/us-passport-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "u-s-department-of-state-report-loss-or-theft-from-canada-or",
+      "name": "U.S. Department of State",
+      "kind": "other",
+      "department": "Report loss or theft from Canada or the US",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18884074747",
+        "display": "1-888-407-4747"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.usembassy.gov/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/us-passport-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "u-s-department-of-state-applications-filed-in-the-us",
+      "name": "U.S. Department of State",
+      "kind": "other",
+      "department": "Applications filed in the US",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18774872778",
+        "display": "1-877-487-2778"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://travel.state.gov/en/passports/contact-support/us-passports.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/us-passport-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "u-s-customs-and-border-protection-cbp-international-line-for",
+      "name": "U.S. Customs and Border Protection",
+      "kind": "other",
+      "department": "CBP international line for Global Entry",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+12023258000",
+        "display": "+1 202-325-8000"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://cbpcomplaints.cbp.gov/s/article/Article-1476?language=en_US",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/global-entry-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "experian-us-credit-freeze-fraud-and-identity-theft",
+      "name": "Experian",
+      "kind": "finance",
+      "department": "US credit freeze · Fraud and identity theft",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18883973742",
+        "display": "1-888-397-3742"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.experian.com/help/credit-freeze/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/experian-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "experian-membership",
+      "name": "Experian",
+      "kind": "finance",
+      "department": "Experian membership",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18666171894",
+        "display": "1-866-617-1894"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.experian.com/help/credit-freeze/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/experian-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "equifax-us-credit-freeze",
+      "name": "Equifax",
+      "kind": "finance",
+      "department": "US credit freeze",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18882980045",
+        "display": "1-888-298-0045"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.equifax.com/personal/help/article-list/-/h/a/how-do-i-place-temporarily-lift-or-permanently-remove-a-security-freeze-/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/equifax-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "equifax-disputes-and-fraud-alerts",
+      "name": "Equifax",
+      "kind": "finance",
+      "department": "Disputes and fraud alerts",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18883784329",
+        "display": "1-888-378-4329"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.equifax.com/personal/help/article-list/-/h/a/how-do-i-place-temporarily-lift-or-permanently-remove-a-security-freeze-/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/equifax-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "cash-app-account-access-and-transfers",
+      "name": "Cash App",
+      "kind": "other",
+      "department": "Account access and transfers",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18009691940",
+        "display": "1-800-969-1940"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://cash.app/us/en/legal/tos",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/cash-app-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "venmo-account-access-and-payments",
+      "name": "Venmo",
+      "kind": "finance",
+      "department": "Account access and payments",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18558124430",
+        "display": "1-855-812-4430"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://help.venmo.com/cs/contact-us",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/venmo-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "coinbase-us-support-in-english",
+      "name": "Coinbase",
+      "kind": "other",
+      "department": "US support in English",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18889087930",
+        "display": "1-888-908-7930"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://help.coinbase.com/en/coinbase/managing-my-account/other/coinbase-support-phone-number",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/coinbase-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "coinbase-alternative-us-support-line-in-english",
+      "name": "Coinbase",
+      "kind": "other",
+      "department": "Alternative US support line in English",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18446131499",
+        "display": "1-844-613-1499"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://help.coinbase.com/en/coinbase/managing-my-account/other/coinbase-support-phone-number",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/coinbase-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "usps-package-and-tracking-issues",
+      "name": "USPS",
+      "kind": "shipping",
+      "department": "Package and tracking issues",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18002221811",
+        "display": "1-800-222-1811"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.usps.com/help/contact-us.htm",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/usps-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "usps-general-postal-services",
+      "name": "USPS",
+      "kind": "shipping",
+      "department": "General postal services",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18002758777",
+        "display": "1-800-275-8777"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.usps.com/help/contact-us.htm",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/usps-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "usps-technical-support-for-usps-com",
+      "name": "USPS",
+      "kind": "shipping",
+      "department": "Technical support for USPS.com",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18003447779",
+        "display": "1-800-344-7779"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.usps.com/help/contact-us.htm",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/usps-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "dhl-express-usa-dhl-express-customer-service",
+      "name": "DHL Express USA",
+      "kind": "shipping",
+      "department": "DHL Express customer service",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18002255345",
+        "display": "1-800-225-5345"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.dhl.com/us-en/home/express/help-and-support/contact-dhl-express.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/dhl-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "dhl-express-usa-missed-delivery-notice",
+      "name": "DHL Express USA",
+      "kind": "shipping",
+      "department": "Missed delivery notice",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18882738876",
+        "display": "1-888-273-8876"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.dhl.com/us-en/home/express/help-and-support/contact-dhl-express.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/dhl-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "dhl-express-usa-billing-questions",
+      "name": "DHL Express USA",
+      "kind": "shipping",
+      "department": "Billing questions",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18007220081",
+        "display": "1-800-722-0081"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.dhl.com/us-en/home/express/help-and-support/contact-dhl-express.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/dhl-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "dhl-express-usa-technical-support",
+      "name": "DHL Express USA",
+      "kind": "shipping",
+      "department": "Technical support",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18005277298",
+        "display": "1-800-527-7298"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.dhl.com/us-en/home/express/help-and-support/contact-dhl-express.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-20",
+      "links": {
+        "guide": "https://pay-call.com/call/dhl-from-abroad",
         "reachGuide": null
       }
     }
