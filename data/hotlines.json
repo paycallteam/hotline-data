@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-20",
+  "lastChangedOn": "2026-12-22",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -743,7 +743,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-18"
+        "lastConfirmedOn": "2026-12-21"
       },
       "lastTestCall": {
         "testedAt": "2026-12-17T20:00:26.629Z",
@@ -795,7 +795,7 @@
         "method": "measured"
       },
       "lastTestedOn": "2026-12-17",
-      "lastChangedOn": "2026-12-18",
+      "lastChangedOn": "2026-12-21",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -2926,19 +2926,19 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-22"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": {
-        "lowMinutes": 15,
+        "lowMinutes": 0,
         "highMinutes": 20,
-        "medianMinutes": 15,
+        "medianMinutes": 9,
         "method": "measured"
       },
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-03",
+      "lastChangedOn": "2026-12-22",
       "links": {
         "guide": "https://pay-call.com/call/ato-from-abroad",
         "reachGuide": null
@@ -34014,7 +34014,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-17"
+        "lastConfirmedOn": "2026-12-21"
       },
       "lastTestCall": {
         "testedAt": "2026-12-14T14:32:51.106Z",
@@ -34031,11 +34031,11 @@
       "callLength": {
         "lowMinutes": 0,
         "highMinutes": 25,
-        "medianMinutes": 10,
+        "medianMinutes": 13,
         "method": "measured"
       },
       "lastTestedOn": "2026-12-14",
-      "lastChangedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-21",
       "links": {
         "guide": "https://pay-call.com/call/apple-from-abroad",
         "reachGuide": null
