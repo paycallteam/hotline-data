@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-22",
+  "lastChangedOn": "2026-12-23",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -13866,7 +13866,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-25"
+        "lastConfirmedOn": "2026-12-23"
       },
       "lastTestCall": {
         "testedAt": "2026-11-25T11:47:48.331Z",
@@ -13901,9 +13901,14 @@
       },
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 2,
+        "method": "measured"
+      },
       "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-11-25",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/gb/banks/providers/nationwide",
         "reachGuide": null
@@ -66374,13 +66379,20 @@
         "checkedOn": "2026-12-18",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 1,
+        "method": "measured"
+      },
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-18",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/tr/airlines/providers/pegasus",
         "reachGuide": null
@@ -68460,6 +68472,347 @@
       "lastChangedOn": "2026-12-20",
       "links": {
         "guide": "https://pay-call.com/call/dhl-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "capital-one-credit-cards-from-abroad",
+      "name": "Capital One",
+      "kind": "bank",
+      "department": "Credit cards from abroad",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18049342001",
+        "display": "+1 804-934-2001"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.capitalone.com/help-center/contact-us/traveling-with-your-card/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/capital-one-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "synchrony-bank-department-lookup",
+      "name": "Synchrony Bank",
+      "kind": "bank",
+      "department": "Department lookup",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18664194096",
+        "display": "1-866-419-4096"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.synchrony.com/help/contact-us",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/synchrony-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "visa-lost-or-stolen-card-us-hotline",
+      "name": "Visa",
+      "kind": "bank",
+      "department": "Lost or stolen card · US hotline",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18008472911",
+        "display": "1-800-847-2911"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://usa.visa.com/support/consumer/lost-stolen-card.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/visa-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "mastercard-lost-or-stolen-card-international-hotline",
+      "name": "Mastercard",
+      "kind": "bank",
+      "department": "Lost or stolen card · International hotline",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+16367227111",
+        "display": "+1 636-722-7111"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.mastercard.com/global/en/personal/get-support.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/mastercard-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "mastercard-lost-or-stolen-card-us-hotline",
+      "name": "Mastercard",
+      "kind": "bank",
+      "department": "Lost or stolen card · US hotline",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18006278372",
+        "display": "1-800-627-8372"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.mastercard.com/global/en/personal/get-support.html",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/mastercard-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "uscis-outside-the-us",
+      "name": "USCIS",
+      "kind": "government",
+      "department": "USCIS - Outside the US",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+12126203418",
+        "display": "+1 212-620-3418"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.uscis.gov/contactcenter",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/uscis-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "unitedhealthcare-global-travel-assistance-u-s-direct-line",
+      "name": "UnitedHealthcare",
+      "kind": "insurance",
+      "department": "UnitedHealthcare Global - Travel assistance · U.S. direct line",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+14104536330",
+        "display": "+1 410-453-6330"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.uhc.com/contact-us",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/unitedhealthcare-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "at-and-t-prepaid-international-travel-support",
+      "name": "AT&T",
+      "kind": "telecom",
+      "department": "AT&T Prepaid · International travel support",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+14089621025",
+        "display": "+1 408-962-1025"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.att.com/support/article/wireless/KM1045220/",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/att-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "amazon-us-package-delivery",
+      "name": "Amazon US",
+      "kind": "tech",
+      "department": "Amazon US package delivery",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18882804331",
+        "display": "1-888-280-4331"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.aboutamazon.com/news/transportation/delivering-smiles-and-amazon-packages",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/amazon-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "edfinancial-services-general-questions-and-phone-payments",
+      "name": "Edfinancial Services",
+      "kind": "other",
+      "department": "General questions and phone payments",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18553376884",
+        "display": "1-855-337-6884"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://edfinancial.studentaid.gov/contact",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/edfinancial-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "edfinancial-services-military-servicemember-liaison",
+      "name": "Edfinancial Services",
+      "kind": "other",
+      "department": "Military servicemember liaison",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18003376884",
+        "display": "1-800-337-6884"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://edfinancial.studentaid.gov/contact",
+        "checkedOn": "2026-12-20",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-22",
+      "links": {
+        "guide": "https://pay-call.com/call/edfinancial-from-abroad",
         "reachGuide": null
       }
     }
