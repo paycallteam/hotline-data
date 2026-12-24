@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-23",
+  "lastChangedOn": "2026-12-24",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -1395,7 +1395,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-27"
+        "lastConfirmedOn": "2026-12-23"
       },
       "lastTestCall": {
         "testedAt": "2026-11-27T19:33:46.676Z",
@@ -1411,9 +1411,14 @@
       },
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 2,
+        "method": "measured"
+      },
       "lastTestedOn": "2026-11-27",
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call/capital-one-from-abroad",
         "reachGuide": null
@@ -1439,7 +1444,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-08"
+        "lastConfirmedOn": "2026-12-23"
       },
       "lastTestCall": {
         "testedAt": "2026-12-08T16:15:21.986Z",
@@ -1453,9 +1458,14 @@
       },
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 25,
+        "highMinutes": 30,
+        "medianMinutes": 28,
+        "method": "measured"
+      },
       "lastTestedOn": "2026-12-08",
-      "lastChangedOn": "2026-12-08",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call/capital-one-from-abroad",
         "reachGuide": null
@@ -2738,7 +2748,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-27"
+        "lastConfirmedOn": "2026-12-23"
       },
       "lastTestCall": {
         "testedAt": "2026-11-27T13:52:39.240Z",
@@ -2757,9 +2767,14 @@
       },
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 30,
+        "highMinutes": 35,
+        "medianMinutes": 31,
+        "method": "measured"
+      },
       "lastTestedOn": "2026-11-27",
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call/truist-from-abroad",
         "reachGuide": null
@@ -11506,13 +11521,20 @@
         "checkedOn": "2026-11-15",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-24"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 15,
+        "highMinutes": 20,
+        "medianMinutes": 18,
+        "method": "measured"
+      },
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-22",
+      "lastChangedOn": "2026-12-24",
       "links": {
         "guide": "https://pay-call.com/call/air-canada-from-abroad",
         "reachGuide": null
@@ -51150,7 +51172,7 @@
       "kind": "telecom",
       "department": "Dedicated Internet without voice: trouble reporting · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18886136330",
         "display": "1-888-613-6330"
@@ -51164,9 +51186,18 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-04"
+        "lastConfirmedOn": "2026-12-23"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-23T14:50:05.003Z",
+        "number": "+18886136330",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers with \"Thank you for calling AT&T Business\" and a voice assistant asks how it can help. If there is no answer, it asks callers to say anything to confirm they are still on the line.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": true,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": {
@@ -51175,8 +51206,8 @@
         "medianMinutes": 13,
         "method": "measured"
       },
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call/att-from-abroad",
         "reachGuide": null
@@ -51409,7 +51440,7 @@
       "kind": "government",
       "department": "Passport Adviceline (from outside the UK)",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+443002220000",
         "display": "+44 300 222 0000"
@@ -51426,9 +51457,18 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-06"
+        "lastConfirmedOn": "2026-12-23"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-23T13:27:04.414Z",
+        "number": "+443002220000",
+        "heard": "message",
+        "firstAnnouncement": "The line greets callers to HM Passport Office and points them to the web chat service on www.gov.uk (search \"passport web chat\"). It then gives a data protection notice.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": {
@@ -51437,8 +51477,8 @@
         "medianMinutes": 11,
         "method": "measured"
       },
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call-uk-from-abroad",
         "reachGuide": null
@@ -51450,7 +51490,7 @@
       "kind": "government",
       "department": "Universal Credit helpline · UK freephone",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+448003285644",
         "display": "0800 328 5644"
@@ -51482,9 +51522,18 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-18"
+        "lastConfirmedOn": "2026-12-23"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-23T13:50:06.912Z",
+        "number": "+448003285644",
+        "heard": "message",
+        "firstAnnouncement": "The Universal Credit line greets callers by saying the call is free and will be recorded, and points to the DWP personal information charter at www.gov.uk. It then begins a DWP safety notice.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": {
@@ -51493,8 +51542,8 @@
         "medianMinutes": 7,
         "method": "measured"
       },
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-18",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call-uk-from-abroad",
         "reachGuide": null
@@ -51506,7 +51555,7 @@
       "kind": "government",
       "department": "PIP enquiry line · UK freephone",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+448001214433",
         "display": "0800 121 4433"
@@ -51538,9 +51587,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-03"
+        "lastConfirmedOn": "2026-12-23"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-23T13:37:04.174Z",
+        "number": "+448001214433",
+        "heard": "menu",
+        "firstAnnouncement": "The Personal Independence Payment (PIP) line asks callers to press 1 to speak to someone in English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Speak to someone in English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": {
@@ -51549,8 +51612,8 @@
         "medianMinutes": 75,
         "method": "measured"
       },
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call-uk-from-abroad",
         "reachGuide": null
@@ -51638,7 +51701,7 @@
       "kind": "bank",
       "department": "24-hour call center · U.S. direct number",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+17037065000",
         "display": "703-706-5000"
@@ -51672,9 +51735,27 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-09"
+        "lastConfirmedOn": "2026-12-23"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-23T13:17:06.031Z",
+        "number": "+17037065000",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to State Department Federal Credit Union and warns that it never calls asking for personal banking information. Press 1 for balances, recent transactions or payments, and 2 for debit or credit card help.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Account balances, recent transactions, payments"
+          },
+          {
+            "key": "2",
+            "label": "Debit or credit card assistance"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": {
@@ -51683,8 +51764,8 @@
         "medianMinutes": 7,
         "method": "measured"
       },
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call-us-banks-from-abroad",
         "reachGuide": null
@@ -51696,7 +51777,7 @@
       "kind": "finance",
       "department": "Existing clients · U.S. toll-free",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18004762538",
         "display": "1-800-476-2538"
@@ -51710,9 +51791,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-15"
+        "lastConfirmedOn": "2026-12-23"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-23T14:40:02.683Z",
+        "number": "+18004762538",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Rocket, refers them to rocketmortgage.com for tools and resources, and offers Spanish by pressing 8.",
+        "options": [
+          {
+            "key": "8",
+            "label": "Spanish"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": {
@@ -51721,8 +51816,8 @@
         "medianMinutes": 15,
         "method": "measured"
       },
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call-us-from-abroad",
         "reachGuide": null
@@ -51734,7 +51829,7 @@
       "kind": "government",
       "department": "IRS FBAR hotline from abroad (Mon–Fri 8am–4:30pm ET, not toll-free)",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+13132346146",
         "display": "+1 313-234-6146"
@@ -51747,13 +51842,29 @@
         "checkedOn": "2026-12-17",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T15:10:02.444Z",
+        "number": "+13132346146",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to the IRS Bank Secrecy Act telephone helpline in Detroit. It asks callers to press or say 1 to continue in English.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-18",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -51765,7 +51876,7 @@
       "kind": "government",
       "department": "International Pension Centre, other UK benefits such as ESA or bereavement support (Mon–Fri 8:00–18:00 UK time)",
       "country": "GB",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+441912069390",
         "display": "+44 191 206 9390"
@@ -51778,13 +51889,24 @@
         "checkedOn": "2026-12-17",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T14:00:05.912Z",
+        "number": "+441912069390",
+        "heard": "message",
+        "firstAnnouncement": "The line greets callers to International Pension Centre, part of the Department for Work and Pensions, with a notice about the one-off £10 Christmas bonus and refers them to gov.uk. It then begins a notice about benefit payment dates.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-18",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call/uk-state-pension-from-abroad",
         "reachGuide": null
@@ -51982,7 +52104,7 @@
       "kind": "bank",
       "department": "Credit cards · Standard Brazilian number",
       "country": "BR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+551121554828",
         "display": "+55 11 2155 4828"
@@ -51995,13 +52117,26 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T14:20:03.150Z",
+        "number": "+551121554828",
+        "heard": "private",
+        "firstAnnouncement": "The Itaú Unibanco credit card line greets callers and immediately asks them to enter their CPF number.",
+        "options": [],
+        "asksFirstFor": [
+          "taxId"
+        ],
+        "voiceAssistant": false,
+        "language": "pt"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-18",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/br/banks/providers/itau",
         "reachGuide": null
@@ -52013,7 +52148,7 @@
       "kind": "bank",
       "department": "Everyday banking · Standard Brazilian number",
       "country": "BR",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+551145043535",
         "display": "+55 11 4504 3535"
@@ -52026,13 +52161,26 @@
         "checkedOn": "2026-11-28",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T14:30:04.586Z",
+        "number": "+551145043535",
+        "heard": "private",
+        "firstAnnouncement": "The Santander Brasil line greets callers and immediately asks them to enter their CPF (tax ID) to identify them securely.",
+        "options": [],
+        "asksFirstFor": [
+          "taxId"
+        ],
+        "voiceAssistant": false,
+        "language": "pt"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-18",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/br/banks/providers/santander-brasil",
         "reachGuide": null
@@ -63886,7 +64034,7 @@
       "kind": "bank",
       "department": "Everyday banking · Direct number",
       "country": "BE",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+3222221201",
         "display": "+32 2 222 12 01"
@@ -63899,13 +64047,33 @@
         "checkedOn": "2026-12-18",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T14:10:00.937Z",
+        "number": "+3222221201",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Belfius Connect. Customers press 1, everyone else presses 2.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Existing customer"
+          },
+          {
+            "key": "2",
+            "label": "Not a customer"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "fr"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-18",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/be/banks/providers/belfius",
         "reachGuide": null
@@ -67117,7 +67285,7 @@
       "kind": "bank",
       "department": "Schwab Retirement Plan Services · 401(k) plan participants · Outside the US",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+13309084777",
         "display": "+1 330-908-4777"
@@ -67130,13 +67298,26 @@
         "checkedOn": "2026-12-20",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T15:20:00.799Z",
+        "number": "+13309084777",
+        "heard": "private",
+        "firstAnnouncement": "The line greets callers to Charles Schwab participant services and notes it accepts collect calls. It then asks for the last 4 digits of the caller's Social Security number to get started.",
+        "options": [],
+        "asksFirstFor": [
+          "ssn"
+        ],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-20",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call/charles-schwab-from-abroad",
         "reachGuide": null
@@ -67241,7 +67422,7 @@
       "kind": "bank",
       "department": "U.S. direct-dial (check your carrier's international rate)",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+17572472559",
         "display": "+1 757-247-2559"
@@ -67254,13 +67435,41 @@
         "checkedOn": "2026-12-20",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T16:10:05.607Z",
+        "number": "+17572472559",
+        "heard": "menu",
+        "firstAnnouncement": "The line welcomes callers to Ally and asks what kind of account they are calling about. Options: 1 bank, 2 invest, 3 vehicle, 4 home loan (by key or by saying the word).",
+        "options": [
+          {
+            "key": "1",
+            "label": "Bank"
+          },
+          {
+            "key": "2",
+            "label": "Invest"
+          },
+          {
+            "key": "3",
+            "label": "Vehicle"
+          },
+          {
+            "key": "4",
+            "label": "Home loan"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-20",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/us/banks/providers/ally-bank",
         "reachGuide": null
@@ -67427,7 +67636,7 @@
       "kind": "bank",
       "department": "Debit card support",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002958472",
         "display": "1-800-295-8472"
@@ -67440,13 +67649,33 @@
         "checkedOn": "2026-12-20",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T16:30:01.645Z",
+        "number": "+18002958472",
+        "heard": "menu",
+        "firstAnnouncement": "The line greets callers to the Regions Green Line for card services. Press 1 for personal accounts or 2 for business accounts.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Personal accounts"
+          },
+          {
+            "key": "2",
+            "label": "Business accounts"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-20",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/us/banks/providers/regions-bank",
         "reachGuide": null
@@ -67458,7 +67687,7 @@
       "kind": "bank",
       "department": "Credit card support",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+18002532265",
         "display": "1-800-253-2265"
@@ -67471,13 +67700,33 @@
         "checkedOn": "2026-12-20",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T16:20:01.736Z",
+        "number": "+18002532265",
+        "heard": "menu",
+        "firstAnnouncement": "The Regions Bank credit card line notes that calls may be recorded, then offers a menu: press 1 for consumer credit cards or 2 for business credit cards.",
+        "options": [
+          {
+            "key": "1",
+            "label": "Consumer credit cards"
+          },
+          {
+            "key": "2",
+            "label": "Business credit cards"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-20",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/us/banks/providers/regions-bank",
         "reachGuide": null
@@ -67657,13 +67906,15 @@
         "checkedOn": "2026-12-20",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-20",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/us/banks/providers/huntington-bank",
         "reachGuide": null
@@ -67706,7 +67957,7 @@
       "kind": "bank",
       "department": "U.S. direct-dial (check your carrier's international rate)",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+17168388600",
         "display": "+1 716-838-8600"
@@ -67719,13 +67970,24 @@
         "checkedOn": "2026-12-20",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T16:00:06.613Z",
+        "number": "+17168388600",
+        "heard": "person",
+        "firstAnnouncement": "A person answered directly, without a phone menu.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-20",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/directory/us/banks/providers/keybank",
         "reachGuide": null
@@ -68574,7 +68836,7 @@
       "kind": "bank",
       "department": "Lost or stolen card · International hotline",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+16367227111",
         "display": "+1 636-722-7111"
@@ -68587,13 +68849,29 @@
         "checkedOn": "2026-12-20",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
-      "lastTestCall": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
+      "lastTestCall": {
+        "testedAt": "2026-12-23T15:50:03.471Z",
+        "number": "+16367227111",
+        "heard": "menu",
+        "firstAnnouncement": "The line thanks callers for calling the Mastercard assistance center and offers a language choice: press 1 for English, with further options for Portuguese, German and other languages.",
+        "options": [
+          {
+            "key": "1",
+            "label": "English"
+          }
+        ],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-12-22",
+      "lastTestedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call/mastercard-from-abroad",
         "reachGuide": null
@@ -68649,13 +68927,15 @@
         "checkedOn": "2026-12-20",
         "type": "number-page"
       },
-      "reachableFromAbroad": null,
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-23"
+      },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": null,
-      "lastChangedOn": "2026-12-22",
+      "lastChangedOn": "2026-12-23",
       "links": {
         "guide": "https://pay-call.com/call/uscis-from-abroad",
         "reachGuide": null
