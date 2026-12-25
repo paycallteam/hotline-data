@@ -1035,14 +1035,19 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-27"
+        "lastConfirmedOn": "2026-12-24"
       },
       "lastTestCall": null,
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 15,
+        "medianMinutes": 3,
+        "method": "measured"
+      },
       "lastTestedOn": null,
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-24",
       "links": {
         "guide": "https://pay-call.com/call/bank-of-america-from-abroad",
         "reachGuide": null
@@ -4547,7 +4552,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-25"
+        "lastConfirmedOn": "2026-12-24"
       },
       "lastTestCall": {
         "testedAt": "2026-11-25T06:11:35.553Z",
@@ -4561,9 +4566,14 @@
       },
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 20,
+        "medianMinutes": 7,
+        "method": "measured"
+      },
       "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-24",
       "links": {
         "guide": "https://pay-call.com/call/progressive-from-abroad",
         "reachGuide": null
