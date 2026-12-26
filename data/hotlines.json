@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-24",
+  "lastChangedOn": "2026-12-25",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -67,7 +67,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-17"
+        "lastConfirmedOn": "2026-12-25"
       },
       "lastTestCall": {
         "testedAt": "2026-12-17T15:26:00.284Z",
@@ -83,7 +83,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": "2026-12-17",
-      "lastChangedOn": "2026-12-17",
+      "lastChangedOn": "2026-12-25",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -69103,6 +69103,409 @@
       "lastChangedOn": "2026-12-22",
       "links": {
         "guide": "https://pay-call.com/call/edfinancial-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "capital-one-bank-accounts-u-s-toll-free",
+      "name": "Capital One",
+      "kind": "bank",
+      "department": "Bank accounts: U.S. toll-free",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+18006552265",
+        "display": "1-800-655-2265"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.capitalone.com/help-center/contact-us/",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/call/capital-one-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "centrelink-medicare-from-outside-australia",
+      "name": "Centrelink",
+      "kind": "government",
+      "department": "Medicare, from outside Australia",
+      "country": "AU",
+      "status": "listed",
+      "phone": {
+        "e164": "+61286333284",
+        "display": "+61 2 8633 3284"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.servicesaustralia.gov.au/phone-us?context=64107",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/call/centrelink-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "centrelink-child-support-from-outside-australia",
+      "name": "Centrelink",
+      "kind": "government",
+      "department": "Child Support, from outside Australia",
+      "country": "AU",
+      "status": "listed",
+      "phone": {
+        "e164": "+61362160864",
+        "display": "+61 3 6216 0864"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.servicesaustralia.gov.au/phone-us?context=64107",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/call/centrelink-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "dvla-vehicle-enquiries",
+      "name": "DVLA",
+      "kind": "government",
+      "department": "DVLA vehicle enquiries (Mon–Fri 8:00–19:00, Sat 8:00–14:00 UK time)",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+443007906802",
+        "display": "+44 300 790 6802"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.gov.uk/contact-the-dvla/y/driving-licences-and-applications",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/call/dvla-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "dvla-medical-enquiries",
+      "name": "DVLA",
+      "kind": "government",
+      "department": "DVLA medical enquiries (Mon–Fri 8:00–19:00, Sat 8:00–14:00 UK time)",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+443007906806",
+        "display": "+44 300 790 6806"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.gov.uk/contact-the-dvla/y/driving-licences-and-applications",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/call/dvla-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "irs-identity-line-for-letter-5447c-from-abroad",
+      "name": "IRS",
+      "kind": "government",
+      "department": "IRS identity line for Letter 5447C, from abroad (not toll-free)",
+      "country": "US",
+      "status": "listed",
+      "phone": {
+        "e164": "+12679411083",
+        "display": "+1 267-941-1083"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.irs.gov/individuals/understanding-your-cp5447-series-notice",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/call/irs-letter-5447c-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hsbc-uk-customer-service-business-banking-uk-geographic-or",
+      "name": "HSBC UK",
+      "kind": "bank",
+      "department": "Customer service · Business banking · UK geographic or 03 number",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+441226260878",
+        "display": "+44 1226 260878"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.hsbc.co.uk/contact/",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/directory/gb/banks/providers/hsbc",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hsbc-uk-customer-service-premier-customers-uk-geographic-or",
+      "name": "HSBC UK",
+      "kind": "bank",
+      "department": "Customer service · Premier customers · UK geographic or 03 number",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+441226260260",
+        "display": "+44 1226 260260"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.hsbc.co.uk/contact/",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/directory/gb/banks/providers/hsbc",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hsbc-uk-lost-or-stolen-cards-uk-geographic-or-03-number",
+      "name": "HSBC UK",
+      "kind": "bank",
+      "department": "Lost or stolen cards · UK geographic or 03 number",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+441442422929",
+        "display": "+44 1442 422929"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.hsbc.co.uk/contact/",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/directory/gb/banks/providers/hsbc",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "halifax-lost-or-stolen-cards-uk-geographic-or-03-number",
+      "name": "Halifax",
+      "kind": "bank",
+      "department": "Lost or stolen cards · UK geographic or 03 number",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+441132428196",
+        "display": "+44 113 242 8196"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.halifax.co.uk/helpcentre/call-us.html",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/directory/gb/banks/providers/halifax",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "natwest-lost-or-stolen-cards-uk-geographic-or-03-number",
+      "name": "NatWest",
+      "kind": "bank",
+      "department": "Lost or stolen cards · UK geographic or 03 number",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+441268500813",
+        "display": "+44 1268 500 813"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.natwest.com/support-centre/contact-us.html",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/directory/gb/banks/providers/natwest",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "natwest-credit-cards-uk-geographic-or-03-number",
+      "name": "NatWest",
+      "kind": "bank",
+      "department": "Credit cards · UK geographic or 03 number",
+      "country": "GB",
+      "status": "listed",
+      "phone": {
+        "e164": "+441268508018",
+        "display": "+44 1268 508 018"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.natwest.com/support-centre/contact-us.html",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/directory/gb/banks/providers/natwest",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "national-australia-bank-nab-lost-or-stolen-cards-australian",
+      "name": "National Australia Bank (NAB)",
+      "kind": "bank",
+      "department": "Lost or stolen cards · Australian geographic or mobile number",
+      "country": "AU",
+      "status": "listed",
+      "phone": {
+        "e164": "+61386419121",
+        "display": "+61 3 8641 9121"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.nab.com.au/contact-us",
+        "checkedOn": "2026-12-23",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-25",
+      "links": {
+        "guide": "https://pay-call.com/directory/au/banks/providers/nab",
         "reachGuide": null
       }
     }
