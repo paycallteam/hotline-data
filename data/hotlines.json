@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-25",
+  "lastChangedOn": "2026-12-27",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -17598,7 +17598,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-24"
+        "lastConfirmedOn": "2026-12-27"
       },
       "lastTestCall": {
         "testedAt": "2026-11-24T22:32:40.064Z",
@@ -17612,9 +17612,14 @@
       },
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 55,
+        "highMinutes": 60,
+        "medianMinutes": 57,
+        "method": "measured"
+      },
       "lastTestedOn": "2026-11-24",
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-27",
       "links": {
         "guide": "https://pay-call.com/directory/au/banks/providers/commonwealth-bank",
         "reachGuide": null
