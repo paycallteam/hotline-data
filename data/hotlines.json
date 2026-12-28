@@ -7,7 +7,7 @@
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-27",
+  "lastChangedOn": "2026-12-28",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -220,16 +220,19 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-19"
+        "lastConfirmedOn": "2026-12-28"
       },
       "lastTestCall": {
-        "testedAt": "2026-11-25T05:49:54.005Z",
+        "testedAt": "2026-12-28T00:04:28.427Z",
         "number": "+18009359935",
         "heard": "private",
-        "firstAnnouncement": "The line welcomes callers to Chase and first asks them to enter their 9 digit Social Security number for verification.",
+        "firstAnnouncement": "The Chase line greets callers and asks right away for a 9 digit Social Security number or tax ID number, or alternatively a card or account number.",
         "options": [],
         "asksFirstFor": [
-          "ssn"
+          "ssn",
+          "taxId",
+          "cardNumber",
+          "accountNumber"
         ],
         "voiceAssistant": false,
         "language": "en"
@@ -271,8 +274,8 @@
         "medianMinutes": 7,
         "method": "measured"
       },
-      "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-12-19",
+      "lastTestedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-28",
       "links": {
         "guide": "https://pay-call.com/call/chase-from-abroad",
         "reachGuide": null
@@ -426,7 +429,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-24"
+        "lastConfirmedOn": "2026-12-28"
       },
       "lastTestCall": {
         "testedAt": "2026-11-24T14:30:41.540Z",
@@ -490,7 +493,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": "2026-11-24",
-      "lastChangedOn": "2026-11-24",
+      "lastChangedOn": "2026-12-28",
       "links": {
         "guide": "https://pay-call.com/call/wells-fargo-from-abroad",
         "reachGuide": null
@@ -648,13 +651,13 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-25"
+        "lastConfirmedOn": "2026-12-28"
       },
       "lastTestCall": {
-        "testedAt": "2026-11-25T17:02:06.101Z",
+        "testedAt": "2026-12-28T01:04:31.566Z",
         "number": "+18005318722",
         "heard": "menu",
-        "firstAnnouncement": "The USAA line greets callers, offers the pound key to reach an extension, and a voice assistant asks what they are calling about.",
+        "firstAnnouncement": "The line welcomes callers to USAA and asks what they are calling about, with a voice assistant. Callers can press # to reach an extension.",
         "options": [
           {
             "key": "#",
@@ -698,8 +701,8 @@
       },
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-11-27",
+      "lastTestedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-28",
       "links": {
         "guide": "https://pay-call.com/call/usaa-from-abroad",
         "reachGuide": null
@@ -960,13 +963,13 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-24"
+        "lastConfirmedOn": "2026-12-28"
       },
       "lastTestCall": {
-        "testedAt": "2026-11-24T19:27:38.655Z",
+        "testedAt": "2026-12-28T00:44:30.698Z",
         "number": "+17132623300",
-        "heard": "person",
-        "firstAnnouncement": "A person answered directly, without a phone menu.",
+        "heard": "queue",
+        "firstAnnouncement": "The line welcomes callers to Chase customer service and says a customer service specialist will assist them as soon as possible.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": false,
@@ -975,8 +978,8 @@
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-11-24",
-      "lastChangedOn": "2026-11-24",
+      "lastTestedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-28",
       "links": {
         "guide": "https://pay-call.com/call/chase-from-abroad",
         "reachGuide": null
@@ -1184,7 +1187,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-27"
+        "lastConfirmedOn": "2026-12-28"
       },
       "lastTestCall": {
         "testedAt": "2026-11-27T09:23:58.045Z",
@@ -1203,7 +1206,7 @@
       "waitOnHold": null,
       "callLength": null,
       "lastTestedOn": "2026-11-27",
-      "lastChangedOn": "2026-11-27",
+      "lastChangedOn": "2026-12-28",
       "links": {
         "guide": "https://pay-call.com/call/wells-fargo-from-abroad",
         "reachGuide": null
@@ -1787,13 +1790,13 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-24"
+        "lastConfirmedOn": "2026-12-28"
       },
       "lastTestCall": {
-        "testedAt": "2026-11-24T19:57:36.327Z",
+        "testedAt": "2026-12-28T00:54:26.637Z",
         "number": "+18003472683",
         "heard": "menu",
-        "firstAnnouncement": "The line thanks callers for calling Discover, notes that the voice may be used for verification, and a voice assistant asks how it can help.",
+        "firstAnnouncement": "The line thanks callers for calling Discover and notes that the voice may be used for verification. A voice assistant then asks how it can help.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": true,
@@ -1802,8 +1805,8 @@
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-11-24",
-      "lastChangedOn": "2026-11-24",
+      "lastTestedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-28",
       "links": {
         "guide": "https://pay-call.com/call/discover-from-abroad",
         "reachGuide": null
@@ -1815,7 +1818,7 @@
       "kind": "bank",
       "department": "U.S. direct-dial (check your carrier's international rate)",
       "country": "US",
-      "status": "listed",
+      "status": "checked",
       "phone": {
         "e164": "+12248887777",
         "display": "+1 224-888-7777"
@@ -1849,14 +1852,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-11-24"
+        "lastConfirmedOn": "2026-12-28"
       },
-      "lastTestCall": null,
+      "lastTestCall": {
+        "testedAt": "2026-12-28T00:34:26.552Z",
+        "number": "+12248887777",
+        "heard": "queue",
+        "firstAnnouncement": "The Discover international line asks callers to hold for an account manager and mentions ADA accommodations. It notes that callers from within the United States may have reached this number in error.",
+        "options": [],
+        "asksFirstFor": [],
+        "voiceAssistant": false,
+        "language": "en"
+      },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": null,
-      "lastChangedOn": "2026-11-24",
+      "lastTestedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-28",
       "links": {
         "guide": "https://pay-call.com/call/discover-from-abroad",
         "reachGuide": null
@@ -4552,13 +4564,13 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-24"
+        "lastConfirmedOn": "2026-12-28"
       },
       "lastTestCall": {
-        "testedAt": "2026-11-25T06:11:35.553Z",
+        "testedAt": "2026-12-28T00:14:28.649Z",
         "number": "+18886714405",
         "heard": "menu",
-        "firstAnnouncement": "The line thanks callers for calling Progressive and a voice assistant asks them to say in complete sentences how it can help.",
+        "firstAnnouncement": "The line thanks callers for calling Progressive and a voice assistant asks, in complete sentences, how it can help.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": true,
@@ -4572,8 +4584,8 @@
         "medianMinutes": 7,
         "method": "measured"
       },
-      "lastTestedOn": "2026-11-25",
-      "lastChangedOn": "2026-12-24",
+      "lastTestedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-28",
       "links": {
         "guide": "https://pay-call.com/call/progressive-from-abroad",
         "reachGuide": null
@@ -17598,7 +17610,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-27"
+        "lastConfirmedOn": "2026-12-28"
       },
       "lastTestCall": {
         "testedAt": "2026-11-24T22:32:40.064Z",
@@ -17613,13 +17625,13 @@
       "route": null,
       "waitOnHold": null,
       "callLength": {
-        "lowMinutes": 55,
-        "highMinutes": 60,
-        "medianMinutes": 57,
+        "lowMinutes": 15,
+        "highMinutes": 45,
+        "medianMinutes": 31,
         "method": "measured"
       },
       "lastTestedOn": "2026-11-24",
-      "lastChangedOn": "2026-12-27",
+      "lastChangedOn": "2026-12-28",
       "links": {
         "guide": "https://pay-call.com/directory/au/banks/providers/commonwealth-bank",
         "reachGuide": null
