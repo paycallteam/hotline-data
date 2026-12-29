@@ -405,7 +405,7 @@
                 "equalTests": {
                   "type": "integer",
                   "minimum": 1,
-                  "description": "How many tests in a row found this route; robot routes are published from 2"
+                  "description": "How many tests in a row found this route; dead ends (private, closed) are published from 2"
                 },
                 "needsAccountData": {
                   "type": "boolean"
