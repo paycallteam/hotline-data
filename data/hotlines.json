@@ -1,13 +1,13 @@
 {
   "name": "PayCall hotline data",
-  "description": "Official customer-service and government hotline numbers (countries: Argentina, Austria, Australia, Bangladesh, Belgium, Brazil, Canada, Switzerland, Colombia, Costa Rica, Germany, Denmark, France, United Kingdom, Greece, Hong Kong, Hungary, Ireland, Israel, India, Italy, Japan, South Korea, Mexico, Netherlands, Norway, New Zealand, Peru, Philippines, Pakistan, Poland, Romania, Sweden, Thailand, Türkiye, Taiwan, United States, and Vietnam), each with the organisation's own source and check date; whether PayCall calls from abroad connected, with the last date; what each line says first, recorded by PayCall's test robot; phone-menu routes to a person tested with real calls; and measured hold times. Published by PayCall, Inc. for AI assistants and developers.",
+  "description": "Official customer-service and government hotline numbers (countries: Argentina, Austria, Australia, Bangladesh, Belgium, Brazil, Canada, Switzerland, Colombia, Costa Rica, Germany, Denmark, Spain, Finland, France, United Kingdom, Greece, Hong Kong, Hungary, Ireland, Israel, India, Italy, Japan, South Korea, Mexico, Netherlands, Norway, New Zealand, Peru, Philippines, Pakistan, Poland, Portugal, Romania, Sweden, Thailand, Türkiye, Taiwan, United States, and Vietnam), each with the organisation's own source and check date; whether PayCall calls from abroad connected, with the last date; what each line says first, recorded by PayCall's test robot; phone-menu routes to a person tested with real calls; and measured hold times. Published by PayCall, Inc. for AI assistants and developers.",
   "version": 7,
   "schema": "https://pay-call.com/hotlines.schema.json",
   "publisher": {
     "name": "PayCall, Inc.",
     "url": "https://pay-call.com"
   },
-  "lastChangedOn": "2026-12-30",
+  "lastChangedOn": "2026-12-31",
   "language": "en",
   "license": {
     "name": "CC BY 4.0",
@@ -20,7 +20,7 @@
   "lookup": {
     "byNumber": "https://pay-call.com/hotlines.json?number=+18008291040 (any format; main or other numbers of a hotline)",
     "byId": "https://pay-call.com/hotlines.json?id=irs",
-    "filters": "https://pay-call.com/hotlines.json?country=gb&kind=bank&status=tested (country: ar, at, au, bd, be, br, ca, ch, co, cr, de, dk, fr, gb, gr, hk, hu, ie, il, in, it, jp, kr, mx, nl, no, nz, pe, ph, pk, pl, ro, se, th, tr, tw, us, vn; kind: government, bank, finance, insurance, airline, hotel, car-rental, telecom, tech, shipping, other; status: tested, checked or listed; abroad=confirmed: only hotlines reached from abroad)",
+    "filters": "https://pay-call.com/hotlines.json?country=gb&kind=bank&status=tested (country: ar, at, au, bd, be, br, ca, ch, co, cr, de, dk, es, fi, fr, gb, gr, hk, hu, ie, il, in, it, jp, kr, mx, nl, no, nz, pe, ph, pk, pl, pt, ro, se, th, tr, tw, us, vn; kind: government, bank, finance, insurance, airline, hotel, car-rental, telecom, tech, shipping, other; status: tested, checked or listed; abroad=confirmed: only hotlines reached from abroad)",
     "mcp": "https://pay-call.com/mcp (MCP server, Streamable HTTP, no key: tools search_hotlines, get_hotline, hotline_open_now, reach_a_person)",
     "language": "https://pay-call.com/hotlines.json?lang=es (texts in en, de, fr, es, it, pt, nl, pl, ja, zh, ar; English where a translation is missing)"
   },
@@ -67,7 +67,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-25"
+        "lastConfirmedOn": "2026-12-30"
       },
       "lastTestCall": {
         "testedAt": "2026-12-17T15:26:00.284Z",
@@ -81,9 +81,14 @@
       },
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 1,
+        "method": "measured"
+      },
       "lastTestedOn": "2026-12-17",
-      "lastChangedOn": "2026-12-25",
+      "lastChangedOn": "2026-12-30",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -112,7 +117,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-28"
+        "lastConfirmedOn": "2026-12-30"
       },
       "lastTestCall": {
         "testedAt": "2026-12-17T20:22:17.122Z",
@@ -168,13 +173,13 @@
       },
       "waitOnHold": null,
       "callLength": {
-        "lowMinutes": 5,
-        "highMinutes": 30,
-        "medianMinutes": 11,
+        "lowMinutes": 0,
+        "highMinutes": 5,
+        "medianMinutes": 1,
         "method": "measured"
       },
       "lastTestedOn": "2026-12-17",
-      "lastChangedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-30",
       "links": {
         "guide": "https://pay-call.com/call/social-security-from-abroad",
         "reachGuide": null
@@ -779,7 +784,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-28"
+        "lastConfirmedOn": "2026-12-30"
       },
       "lastTestCall": {
         "testedAt": "2026-12-17T20:00:26.629Z",
@@ -831,7 +836,7 @@
         "method": "measured"
       },
       "lastTestedOn": "2026-12-17",
-      "lastChangedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-30",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -857,21 +862,21 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-17"
+        "lastConfirmedOn": "2026-12-30"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-17T15:31:17.636Z",
+        "testedAt": "2026-12-30T14:35:29.945Z",
         "number": "+15155646827",
         "heard": "menu",
-        "firstAnnouncement": "The line greets callers as the Taxpayer Advocate Service, an independent organization within the IRS, and offers options: 1 for delays with an amended return, 2 for delays with an original return, 3 for an IRS notice or letter, 4 for general IRS questions.",
+        "firstAnnouncement": "The line greets callers as the Taxpayer Advocate Service within the IRS and offers a menu. Press 1 for amended return delays, 2 for original return delays, 3 for an IRS notice or letter, 4 for a general IRS question.",
         "options": [
           {
             "key": "1",
-            "label": "Amended return delay"
+            "label": "Amended return processing delay"
           },
           {
             "key": "2",
-            "label": "Original return delay"
+            "label": "Original return processing delay"
           },
           {
             "key": "3",
@@ -889,8 +894,8 @@
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-12-17",
-      "lastChangedOn": "2026-12-17",
+      "lastTestedOn": "2026-12-30",
+      "lastChangedOn": "2026-12-30",
       "links": {
         "guide": "https://pay-call.com/call/irs-from-abroad",
         "reachGuide": null
@@ -6719,7 +6724,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-29"
+        "lastConfirmedOn": "2026-12-30"
       },
       "lastTestCall": {
         "testedAt": "2026-11-27T02:48:23.134Z",
@@ -6736,11 +6741,11 @@
       "callLength": {
         "lowMinutes": 0,
         "highMinutes": 30,
-        "medianMinutes": 16,
+        "medianMinutes": 14,
         "method": "measured"
       },
       "lastTestedOn": "2026-11-27",
-      "lastChangedOn": "2026-12-29",
+      "lastChangedOn": "2026-12-30",
       "links": {
         "guide": "https://pay-call.com/call/apple-from-abroad",
         "reachGuide": null
@@ -34139,7 +34144,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-28"
+        "lastConfirmedOn": "2026-12-30"
       },
       "lastTestCall": {
         "testedAt": "2026-12-14T14:32:51.106Z",
@@ -34155,12 +34160,12 @@
       "waitOnHold": null,
       "callLength": {
         "lowMinutes": 0,
-        "highMinutes": 25,
-        "medianMinutes": 10,
+        "highMinutes": 30,
+        "medianMinutes": 13,
         "method": "measured"
       },
       "lastTestedOn": "2026-12-14",
-      "lastChangedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-30",
       "links": {
         "guide": "https://pay-call.com/call/apple-from-abroad",
         "reachGuide": null
@@ -50674,23 +50679,23 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-29"
+        "lastConfirmedOn": "2026-12-31"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-29T08:34:51.247Z",
+        "testedAt": "2026-12-31T08:08:37.034Z",
         "number": "+441355359022",
         "heard": "message",
-        "firstAnnouncement": "The line greets callers to HMRC (Revenue and Customs), asks them to have their National Insurance number or UTR ready, and says the recent average wait was 10 minutes. It then suggests using the digital assistant on gov.uk or in the HMRC app.",
+        "firstAnnouncement": "The HMRC line welcomes callers to Revenue and Customs and asks them to have their National Insurance number or UTR ready, otherwise only general advice is offered. It then states the recent average wait time of 10 minutes.",
         "options": [],
         "asksFirstFor": [],
-        "voiceAssistant": false,
+        "voiceAssistant": true,
         "language": "en"
       },
       "route": null,
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-12-29",
-      "lastChangedOn": "2026-12-29",
+      "lastTestedOn": "2026-12-31",
+      "lastChangedOn": "2026-12-31",
       "links": {
         "guide": "https://pay-call.com/call/hmrc-from-abroad",
         "reachGuide": null
@@ -50702,7 +50707,7 @@
       "kind": "government",
       "department": "HMRC National Insurance (from outside the UK)",
       "country": "GB",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+441912037010",
         "display": "+44 191 203 7010"
@@ -50740,23 +50745,73 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-29"
+        "lastConfirmedOn": "2026-12-31"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-29T08:14:51.332Z",
+        "testedAt": "2026-12-31T08:13:36.867Z",
         "number": "+441912037010",
         "heard": "message",
-        "firstAnnouncement": "The HMRC National Insurance line greets callers, states a recent average wait of 10 minutes and suggests using the digital assistant at gov.uk or the HMRC app. It then offers a short survey about the call.",
+        "firstAnnouncement": "The HMRC National Insurance line greets callers, gives the recent wait time (10 minutes) and suggests using the digital assistant at gov.uk or the HMRC app. It then offers a short survey about the call.",
         "options": [],
         "asksFirstFor": [],
         "voiceAssistant": false,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "queue",
+        "confirmedOn": [
+          "2026-12-31"
+        ],
+        "equalTests": 1,
+        "needsAccountData": false,
+        "wayOut": [
+          "No thank you",
+          "I need an adviser",
+          "Yes, I am"
+        ],
+        "secondsToPerson": 258,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "No"
+          },
+          {
+            "action": "say",
+            "phrase": "No thank you"
+          },
+          {
+            "action": "press",
+            "key": "2"
+          },
+          {
+            "action": "say",
+            "phrase": "I need an adviser"
+          },
+          {
+            "action": "press",
+            "key": "5"
+          },
+          {
+            "action": "say",
+            "phrase": "Yes"
+          },
+          {
+            "action": "say",
+            "phrase": "Yes, I am"
+          },
+          {
+            "action": "press",
+            "key": "1"
+          }
+        ],
+        "description": "Decline the survey by pressing 2, say \"I need an adviser\", then press 5 (anything else) and press 1 (calling about yourself). You are then transferred to the hold queue for an adviser (about 4 minutes in)."
+      },
       "waitOnHold": null,
       "callLength": null,
-      "lastTestedOn": "2026-12-29",
-      "lastChangedOn": "2026-12-29",
+      "lastTestedOn": "2026-12-31",
+      "lastChangedOn": "2026-12-31",
       "links": {
         "guide": "https://pay-call.com/call/hmrc-from-abroad",
         "reachGuide": null
@@ -50956,7 +51011,7 @@
       "kind": "bank",
       "department": "Main customer service line · U.S. toll-free",
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+18003433548",
         "display": "1-800-343-3548"
@@ -50990,13 +51045,13 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-30"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T17:29:26.565Z",
+        "testedAt": "2026-12-30T14:45:29.680Z",
         "number": "+18003433548",
         "heard": "private",
-        "firstAnnouncement": "The Fidelity Investments line asks callers first to enter their username or Social Security number followed by 1. Third parties can press 2.",
+        "firstAnnouncement": "The line greets callers from Fidelity Investments and asks for a username or Social Security number first. Third parties can press 2.",
         "options": [
           {
             "key": "2",
@@ -51007,10 +51062,42 @@
           "ssn",
           "other"
         ],
-        "voiceAssistant": false,
+        "voiceAssistant": true,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "person",
+        "confirmedOn": [
+          "2026-12-30"
+        ],
+        "equalTests": 1,
+        "needsAccountData": false,
+        "wayOut": [
+          "something else"
+        ],
+        "secondsToPerson": 106,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "press",
+            "key": "0"
+          },
+          {
+            "action": "say",
+            "phrase": "general question"
+          },
+          {
+            "action": "say",
+            "phrase": "something else"
+          }
+        ],
+        "description": "Say \"representative\", press 0 when asked for ID, say \"general question\", then say \"something else\"; a person then answered (about 106 seconds)."
+      },
       "waitOnHold": null,
       "callLength": {
         "lowMinutes": 10,
@@ -51018,8 +51105,8 @@
         "medianMinutes": 15,
         "method": "measured"
       },
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-30",
+      "lastChangedOn": "2026-12-30",
       "links": {
         "guide": "https://pay-call.com/call/fidelity-from-abroad",
         "reachGuide": null
@@ -51031,7 +51118,7 @@
       "kind": "bank",
       "department": "Direct Investor Account Services · U.S. toll-free",
       "country": "US",
-      "status": "checked",
+      "status": "tested",
       "phone": {
         "e164": "+18006622739",
         "display": "1-800-662-2739"
@@ -51045,22 +51132,59 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-16"
+        "lastConfirmedOn": "2026-12-30"
       },
       "lastTestCall": {
-        "testedAt": "2026-12-16T17:39:26.243Z",
+        "testedAt": "2026-12-30T14:50:31.143Z",
         "number": "+18006622739",
         "heard": "private",
-        "firstAnnouncement": "The line thanks callers for calling Vanguard and asks existing account holders to enter the last 4 digits of their Social Security or employer ID number. Callers without an existing account can say \"I'm just getting started\".",
+        "firstAnnouncement": "The line thanks callers for calling Vanguard and asks existing account holders to enter the last 4 digits of their Social Security or employer ID number.",
         "options": [],
         "asksFirstFor": [
           "ssn",
           "taxId"
         ],
-        "voiceAssistant": false,
+        "voiceAssistant": true,
         "language": "en"
       },
-      "route": null,
+      "route": {
+        "method": "robot",
+        "result": "queue",
+        "confirmedOn": [
+          "2026-12-30"
+        ],
+        "equalTests": 1,
+        "needsAccountData": false,
+        "wayOut": [
+          "I don't have it",
+          "speak to an agent"
+        ],
+        "secondsToPerson": 166,
+        "triedWithoutSuccess": [],
+        "steps": [
+          {
+            "action": "say",
+            "phrase": "representative"
+          },
+          {
+            "action": "say",
+            "phrase": "I don't have it"
+          },
+          {
+            "action": "say",
+            "phrase": "speak to an agent"
+          },
+          {
+            "action": "press",
+            "key": "4"
+          },
+          {
+            "action": "press",
+            "key": "9"
+          }
+        ],
+        "description": "Say \"representative\", then \"I don't have it\", then \"speak to an agent\", press 4 (other account needs), then press 9; you are then in the hold queue for an agent (about 166 seconds)."
+      },
       "waitOnHold": null,
       "callLength": {
         "lowMinutes": 5,
@@ -51068,8 +51192,8 @@
         "medianMinutes": 8,
         "method": "measured"
       },
-      "lastTestedOn": "2026-12-16",
-      "lastChangedOn": "2026-12-16",
+      "lastTestedOn": "2026-12-30",
+      "lastChangedOn": "2026-12-30",
       "links": {
         "guide": "https://pay-call.com/call/vanguard-from-abroad",
         "reachGuide": null
@@ -67712,7 +67836,7 @@
         "type": "number-page"
       },
       "reachableFromAbroad": {
-        "lastConfirmedOn": "2026-12-28"
+        "lastConfirmedOn": "2026-12-30"
       },
       "lastTestCall": {
         "testedAt": "2026-12-28T18:08:50.572Z",
@@ -67731,9 +67855,14 @@
       },
       "route": null,
       "waitOnHold": null,
-      "callLength": null,
+      "callLength": {
+        "lowMinutes": 10,
+        "highMinutes": 15,
+        "medianMinutes": 14,
+        "method": "measured"
+      },
       "lastTestedOn": "2026-12-28",
-      "lastChangedOn": "2026-12-28",
+      "lastChangedOn": "2026-12-30",
       "links": {
         "guide": "https://pay-call.com/call/fidelity-from-abroad",
         "reachGuide": null
@@ -78337,6 +78466,4875 @@
       "lastChangedOn": "2026-12-29",
       "links": {
         "guide": "https://pay-call.com/call/target-from-abroad",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "banco-santander-everyday-banking-direct-number",
+      "name": "Banco Santander",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34915123123",
+        "display": "+34 915 123 123"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.bancosantander.es/particulares/atencion-cliente",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": {
+        "lastConfirmedOn": "2026-12-30"
+      },
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/banks/providers/santander",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "caixabank-everyday-banking-direct-number",
+      "name": "CaixaBank",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34938872525",
+        "display": "+34 938 872 525"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.caixabank.es/particular/contacto/contactanos_es.html",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/banks/providers/caixabank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "banco-sabadell-everyday-banking-direct-number",
+      "name": "Banco Sabadell",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34935202910",
+        "display": "+34 935 202 910"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.bancsabadell.com/Expansion_Digital/onboarding/20261009/IPOnboarding_CAS.pdf#page=90",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/banks/providers/sabadell",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "bankinter-everyday-banking-direct-number",
+      "name": "Bankinter",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34916578800",
+        "display": "+34 916 578 800"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.bankinter.com/banca/banca-distancia-online",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/banks/providers/bankinter",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "bankinter-everyday-banking-english-direct-number",
+      "name": "Bankinter",
+      "kind": "bank",
+      "department": "Everyday banking · English · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34916578801",
+        "display": "+34 916 578 801"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.bankinter.com/banca/banca-distancia-online",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/banks/providers/bankinter",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "openbank-everyday-banking-direct-number",
+      "name": "Openbank",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34911773337",
+        "display": "+34 911 773 337"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.openbank.es/contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/banks/providers/openbank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "ing-espana-everyday-banking-direct-number",
+      "name": "ING España",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34912066666",
+        "display": "+34 912 066 666"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.ing.es/sobre-ing/atencion-comercial-y-gestion-de-incidencias",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/banks/providers/ing",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "unicaja-everyday-banking-direct-number",
+      "name": "Unicaja",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34952606767",
+        "display": "+34 952 606 767"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.unicajabanco.es/es/ayuda-y-contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/banks/providers/unicaja",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "abanca-everyday-banking-direct-number",
+      "name": "ABANCA",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34981910522",
+        "display": "+34 981 910 522"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.abanca.com/es/contacto-clientes/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/banks/providers/abanca",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "mapfre-roadside-assistance-direct-number",
+      "name": "MAPFRE",
+      "kind": "insurance",
+      "department": "Roadside assistance · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34915811818",
+        "display": "+34 915 811 818"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.mapfre.es/particulares/contacto/asistencia-carretera/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/mapfre",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "axa-espana-travel-insurance-assistance-direct-number",
+      "name": "AXA España",
+      "kind": "insurance",
+      "department": "Travel insurance assistance · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34933669581",
+        "display": "+34 933 669 581"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.axa.es/servicios-contacto-telefonos",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/axa",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "axa-espana-roadside-assistance-direct-number",
+      "name": "AXA España",
+      "kind": "insurance",
+      "department": "Roadside assistance · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34911119543",
+        "display": "+34 911 119 543"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.axa.es/servicios-contacto-telefonos",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/axa",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "allianz-espana-roadside-assistance-direct-number",
+      "name": "Allianz España",
+      "kind": "insurance",
+      "department": "Roadside assistance · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34919048295",
+        "display": "+34 919 048 295"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.allianz.es/de/kontakt-seite.html",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/allianz",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "allianz-espana-customer-service-german-direct-number",
+      "name": "Allianz España",
+      "kind": "insurance",
+      "department": "Customer service · German · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34932277585",
+        "display": "+34 932 277 585"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.allianz.es/de/kontakt-seite.html",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/allianz",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "linea-directa-roadside-assistance-english-direct-number",
+      "name": "Línea Directa",
+      "kind": "insurance",
+      "department": "Roadside assistance · English · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34919170170",
+        "display": "+34 919 170 170"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.lineadirecta.com/english-expats/contact/telephone.html",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/linea-directa",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "linea-directa-claims-english-direct-number",
+      "name": "Línea Directa",
+      "kind": "insurance",
+      "department": "Claims · English · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34919180007",
+        "display": "+34 919 180 007"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.lineadirecta.com/english-expats/contact/telephone.html",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/linea-directa",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "sanitas-private-health-plan-support-direct-number-2",
+      "name": "Sanitas",
+      "kind": "insurance",
+      "department": "Private health plan support · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34917522852",
+        "display": "+34 917 522 852"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.sanitas.es/seguros/contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/sanitas",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "segurcaixa-adeslas-private-health-plan-support-direct-number",
+      "name": "SegurCaixa Adeslas",
+      "kind": "insurance",
+      "department": "Private health plan support · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34919191898",
+        "display": "+34 919 191 898"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.segurcaixaadeslas.es/contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/segurcaixa-adeslas",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "dkv-espana-private-health-plan-support-direct-number",
+      "name": "DKV España",
+      "kind": "insurance",
+      "department": "Private health plan support · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34976506000",
+        "display": "+34 976 506 000"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://eng.dkv.es/contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/dkv",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "asisa-private-health-plan-support-direct-number",
+      "name": "ASISA",
+      "kind": "insurance",
+      "department": "Private health plan support · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34919911999",
+        "display": "+34 919 911 999"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.asisa.es/contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/asisa",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "santalucia-customer-service-direct-number",
+      "name": "Santalucía",
+      "kind": "insurance",
+      "department": "Customer service · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34919601522",
+        "display": "+34 919 601 522"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.santalucia.es/contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/santalucia",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "nationale-nederlanden-espana-individual-life-insurance",
+      "name": "Nationale-Nederlanden España",
+      "kind": "insurance",
+      "department": "Individual life insurance · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34916024600",
+        "display": "+34 916 024 600"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.nnespana.es/contacto/buscador-oficinas",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/nationale-nederlanden",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "iati-seguros-arag-travel-insurance-assistance-direct-number",
+      "name": "IATI Seguros (ARAG)",
+      "kind": "insurance",
+      "department": "Travel insurance assistance · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34934857735",
+        "display": "+34 934 857 735"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.iatiseguros.com/soporte/telefonos-de-asistencia/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/iati",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "intermundial-customer-service-direct-number",
+      "name": "Intermundial",
+      "kind": "insurance",
+      "department": "Customer service · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34911680680",
+        "display": "+34 911 680 680"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.intermundial.es/contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/intermundial",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "europ-assistance-espana-customer-service-direct-number",
+      "name": "Europ Assistance España",
+      "kind": "insurance",
+      "department": "Customer service · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34915143799",
+        "display": "+34 915 143 799"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://europ-assistance.es/en/contact",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/europ-assistance",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "ergo-seguros-de-viaje-travel-insurance-assistance-direct",
+      "name": "ERGO Seguros de Viaje",
+      "kind": "insurance",
+      "department": "Travel insurance assistance · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34913441155",
+        "display": "+34 913 441 155"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.ergo-segurosdeviaje.es/preguntas-frecuentes/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/insurance/providers/ergo-seguros-de-viaje",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "iberia-flight-reservations-direct-number",
+      "name": "Iberia",
+      "kind": "airline",
+      "department": "Flight reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34913336701",
+        "display": "+34 913 336 701"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.iberia.com/es/contacto/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/airlines/providers/iberia",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "vueling-customer-service-direct-number",
+      "name": "Vueling",
+      "kind": "airline",
+      "department": "Customer service · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34931518158",
+        "display": "+34 931 518 158"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://help.vueling.com/hc/es/articles/19916107516177-Contacto-Nuestros-tel%C3%A9fonos",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/airlines/providers/vueling",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "air-europa-flight-reservations-direct-number",
+      "name": "Air Europa",
+      "kind": "airline",
+      "department": "Flight reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34911401501",
+        "display": "+34 911 401 501"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.aireuropa.com/es/es/aea/atencion-al-cliente.html",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/airlines/providers/air-europa",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "air-europa-baggage-support-direct-number",
+      "name": "Air Europa",
+      "kind": "airline",
+      "department": "Baggage support · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34911360190",
+        "display": "+34 911 360 190"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.aireuropa.com/es/es/aea/atencion-al-cliente.html",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/airlines/providers/air-europa",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "binter-canarias-flight-reservations-direct-number",
+      "name": "Binter Canarias",
+      "kind": "airline",
+      "department": "Flight reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34928327700",
+        "display": "+34 928 327 700"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.bintercanarias.com/es/contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/airlines/providers/binter",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "world2fly-customer-service-direct-number",
+      "name": "World2Fly",
+      "kind": "airline",
+      "department": "Customer service · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34910003831",
+        "display": "+34 910 003 831"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.w2fly.es/en-en/contact/customer-care",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/airlines/providers/world2fly",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "ryanair-flight-reservations-direct-number-2",
+      "name": "Ryanair",
+      "kind": "airline",
+      "department": "Flight reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34872580512",
+        "display": "+34 872 580 512"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://help.ryanair.com/hc/es-es/articles/12893510195345-Ll%C3%A1manos-Espa%C3%B1a",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/airlines/providers/ryanair",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "melia-hotels-international-hotel-reservations-direct-number",
+      "name": "Meliá Hotels International",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34912764747",
+        "display": "+34 912 764 747"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.melia.com/es/contacto",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/melia",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "barcelo-hotel-group-hotel-reservations-direct-number",
+      "name": "Barceló Hotel Group",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34971928021",
+        "display": "+34 971 928 021"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.barcelo.com/es-es/informacion-general/reservas-telefonicas/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/barcelo",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "nh-hotels-and-resorts-hotel-reservations-direct-number",
+      "name": "NH Hotels & Resorts",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34916008146",
+        "display": "+34 916 008 146"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.nh-hotels.com/es/contacto?navigationBy=gfi",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/nh-hotels",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hotel-riu-san-francisco-mallorca-guest-relations-direct",
+      "name": "Hotel Riu San Francisco, Mallorca",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34971264650",
+        "display": "+34 971 264 650"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.riu.com/de/hotel/spanien/mallorca/hotel-riu-san-francisco",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/riu-san-francisco",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "parador-de-granada-guest-relations-direct-number",
+      "name": "Parador de Granada",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34958221440",
+        "display": "+34 958 221 440"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://paradores.es/de/parador-de-granada",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/parador-de-granada",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "iberostar-heritage-grand-mencey-tenerife-guest-relations",
+      "name": "Iberostar Heritage Grand Mencey, Tenerife",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34922609900",
+        "display": "+34 922 609 900"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.iberostar.com/en/hotels/tenerife/iberostar-grand-hotel-mencey",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/iberostar-grand-mencey",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "palladium-hotel-group-flight-hotel-hotel-reservations-direct",
+      "name": "Palladium Hotel Group (Flight + Hotel)",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34910970359",
+        "display": "+34 910 970 359"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://bookingtravel.palladiumhotelgroup.com/es/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/palladium-hotel-group",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "vincci-hoteles-hotel-reservations-direct-number",
+      "name": "Vincci Hoteles",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34918315566",
+        "display": "+34 918 315 566"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.vinccihoteles.com/es/contacto/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/vincci-hoteles",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "h10-cubik-barcelona-guest-relations-direct-number",
+      "name": "H10 Cubik, Barcelona",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34933202200",
+        "display": "+34 933 202 200"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.h10hotels.com/es/hoteles-barcelona/h10-cubik",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/h10-cubik",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "silken-axis-vigo-guest-relations-direct-number",
+      "name": "Silken Axis Vigo",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34986441112",
+        "display": "+34 986 441 112"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.hoteles-silken.com/es/hotel-axis-vigo/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/hotels/providers/silken-axis-vigo",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "avis-after-rental-customer-service-direct-number",
+      "name": "Avis",
+      "kind": "car-rental",
+      "department": "After-rental customer service · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34919332824",
+        "display": "+34 919 332 824"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://faq.avis.es/?question=datos-de-contacto-en-espana",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/avis",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "avis-roadside-assistance-direct-number-2",
+      "name": "Avis",
+      "kind": "car-rental",
+      "department": "Roadside assistance · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34915943027",
+        "display": "+34 915 943 027"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://faq.avis.es/?question=datos-de-contacto-en-espana",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/avis",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "budget-after-rental-customer-service-direct-number-2",
+      "name": "Budget",
+      "kind": "car-rental",
+      "department": "After-rental customer service · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34919332869",
+        "display": "+34 919 332 869"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://faq.budget.es/?question=datos-de-contacto-en-espana",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/budget",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "europcar-car-rental-reservations-direct-number-4",
+      "name": "Europcar",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34911505000",
+        "display": "+34 911 505 000"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.europcar.es/es-es/p/delivery-and-collection",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/europcar",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "sixt-after-rental-customer-service-direct-number",
+      "name": "SIXT",
+      "kind": "car-rental",
+      "department": "After-rental customer service · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34871180192",
+        "display": "+34 871 180 192"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.sixt.es/shared/t-c/sixt_ES_es.pdf#page=20",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/sixt",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "enterprise-rent-a-car-madrid-julian-camarillo-reservations",
+      "name": "Enterprise Rent-A-Car, Madrid Julián Camarillo",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34912750998",
+        "display": "+34 912 750 998"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.enterprise.es/es/alquiler-de-coches-destinos/es/julian-camarillo-ifema-madrid-e5mj.html",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/enterprise-madrid-camarillo",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "centauro-rent-a-car-after-rental-customer-service-direct",
+      "name": "Centauro Rent a Car",
+      "kind": "car-rental",
+      "department": "After-rental customer service · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34966360360",
+        "display": "+34 966 360 360"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://cdn.centauro.net/web/condiciones_de_8656926e3a.pdf#page=50",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/centauro",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hertz-car-rental-reservations-direct-number-5",
+      "name": "Hertz",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34917497765",
+        "display": "+34 917 497 765"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.hertz.es/es/es",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/hertz",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "ok-mobility-car-rental-reservations-direct-number",
+      "name": "OK Mobility",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34919236700",
+        "display": "+34 919 236 700"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://okmobility.com/de/help/kontakt?contact-method=reserva&service=alquiler",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/ok-mobility",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "goldcar-reservations-rental-and-roadside-support-direct",
+      "name": "Goldcar",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34918341400",
+        "display": "+34 918 341 400"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.goldcar.es/es-es/atencion-al-cliente/",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/goldcar",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "cicar-car-rental-reservations-direct-number",
+      "name": "CICAR",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Direct number",
+      "country": "ES",
+      "status": "listed",
+      "phone": {
+        "e164": "+34928822900",
+        "display": "+34 928 822 900"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.cicar.com/DE/view/contacto_DE",
+        "checkedOn": "2026-12-18",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/es/car-rentals/providers/cicar",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "caixa-geral-de-depositos-everyday-banking-direct-number",
+      "name": "Caixa Geral de Depósitos",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351217900790",
+        "display": "+351 217 900 790"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.cgd.pt/Ajuda/Contactos/Pages/Contactos.aspx",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/banks/providers/caixa-geral-de-depositos",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "millennium-bcp-everyday-banking-direct-number",
+      "name": "Millennium bcp",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351210052424",
+        "display": "+351 210 052 424"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.millenniumbcp.pt/contactos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/banks/providers/millennium-bcp",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "santander-portugal-everyday-banking-direct-number",
+      "name": "Santander Portugal",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351217807364",
+        "display": "+351 217 807 364"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.santander.pt/centro-ajuda/apoio-e-contactos/superlinha",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/banks/providers/santander",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "novobanco-everyday-banking-direct-number",
+      "name": "novobanco",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351218837700",
+        "display": "+351 218 837 700"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.novobanco.pt/particulares/linha-direta",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/banks/providers/novobanco",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "banco-bpi-everyday-banking-direct-number",
+      "name": "Banco BPI",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351217207707",
+        "display": "+351 217 207 707"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.bancobpi.pt/particulares/contactos-bpi/contactos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/banks/providers/banco-bpi",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "activobank-everyday-banking-direct-number",
+      "name": "ActivoBank",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351210030700",
+        "display": "+351 210 030 700"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.activobank.pt/en/ajuda/pages/how_to_contact_activobank.aspx",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/banks/providers/activobank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "bankinter-portugal-everyday-banking-direct-number",
+      "name": "Bankinter Portugal",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351210548000",
+        "display": "+351 210 548 000"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.bankinter.pt/contacte-nos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/banks/providers/bankinter",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "credito-agricola-everyday-banking-direct-number",
+      "name": "Crédito Agrícola",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351213805660",
+        "display": "+351 213 805 660"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.creditoagricola.pt/particulares/contas/servicos/linha-directa",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/banks/providers/credito-agricola",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "banco-ctt-everyday-banking-direct-number",
+      "name": "Banco CTT",
+      "kind": "bank",
+      "department": "Everyday banking · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351212697144",
+        "display": "+351 212 697 144"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.bancoctt.pt/home/form-contacto",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/banks/providers/banco-ctt",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "allianz-portugal-roadside-assistance-direct-number",
+      "name": "Allianz Portugal",
+      "kind": "insurance",
+      "department": "Roadside assistance · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351210049291",
+        "display": "+351 210 049 291"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.allianz.pt/contactos.html",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/allianz",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "ageas-seguros-customer-service-direct-number",
+      "name": "Ageas Seguros",
+      "kind": "insurance",
+      "department": "Customer service · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351217943039",
+        "display": "+351 217 943 039"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.ageas.pt/particulares/apoio-ao-cliente/linhas-de-apoio/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/ageas",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "zurich-portugal-customer-service-direct-number",
+      "name": "Zurich Portugal",
+      "kind": "insurance",
+      "department": "Customer service · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351213816780",
+        "display": "+351 213 816 780"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.zurich.com.pt/pt-pt/contactos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/zurich",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "generali-tranquilidade-roadside-assistance-direct-number",
+      "name": "Generali Tranquilidade",
+      "kind": "insurance",
+      "department": "Roadside assistance · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351213863322",
+        "display": "+351 213 863 322"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://gcs.tranquilidade.pt/sinistros/assistencia-viagem",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/tranquilidade",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "medis-private-health-plan-support-direct-number",
+      "name": "Médis",
+      "kind": "insurance",
+      "department": "Private health plan support · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351218458888",
+        "display": "+351 218 458 888"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.medis.pt/informacao-util/contactos/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/medis",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "multicare-private-health-plan-support-direct-number",
+      "name": "Multicare",
+      "kind": "insurance",
+      "department": "Private health plan support · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351217948704",
+        "display": "+351 217 948 704"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://multicare.pt/servicos-e-vantagens/contactos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/multicare",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "asisa-portugal-private-health-plan-support-direct-number",
+      "name": "ASISA Portugal",
+      "kind": "insurance",
+      "department": "Private health plan support · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351210127241",
+        "display": "+351 210 127 241"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.asisa.pt/faqs/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/asisa",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "ocidental-vida-individual-life-insurance-direct-number",
+      "name": "Ocidental Vida",
+      "kind": "insurance",
+      "department": "Individual life insurance · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351210042490",
+        "display": "+351 210 042 490"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.ocidental.pt/apoio-ao-cliente/contactos/gerais/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/ocidental",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "real-vida-seguros-individual-life-insurance-direct-number",
+      "name": "Real Vida Seguros",
+      "kind": "insurance",
+      "department": "Individual life insurance · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351220410700",
+        "display": "+351 220 410 700"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.realvidaseguros.pt/contactos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/real-vida-seguros",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "fidelidade-travel-insurance-assistance-direct-number",
+      "name": "Fidelidade",
+      "kind": "insurance",
+      "department": "Travel insurance assistance · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351214405008",
+        "display": "+351 214 405 008"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://fidelidade.pt/particulares/outras-protecoes/utilizar/participar-sinistro-viagem",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/fidelidade",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "fidelidade-claims-direct-number",
+      "name": "Fidelidade",
+      "kind": "insurance",
+      "department": "Claims · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351217948800",
+        "display": "+351 217 948 800"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://fidelidade.pt/particulares/outras-protecoes/utilizar/participar-sinistro-viagem",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/fidelidade",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "iati-seguros-portugal-travel-insurance-assistance-direct",
+      "name": "IATI Seguros Portugal",
+      "kind": "insurance",
+      "department": "Travel insurance assistance · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351218716202",
+        "display": "+351 218 716 202"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.iatiseguros.pt/apoio/telefones-de-assistencia/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/iati",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "intermundial-portugal-customer-service-direct-number",
+      "name": "Intermundial Portugal",
+      "kind": "insurance",
+      "department": "Customer service · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351308808012",
+        "display": "+351 308 808 012"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.intermundial.pt/contacto",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/insurance/providers/intermundial",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "tap-air-portugal-customer-service-direct-number",
+      "name": "TAP Air Portugal",
+      "kind": "airline",
+      "department": "Customer service · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351211234400",
+        "display": "+351 211 234 400"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.flytap.com/en-gb/legal-info/terms-and-conditions",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/airlines/providers/tap-air-portugal",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "azores-airlines-sata-air-acores-flight-reservations-direct",
+      "name": "Azores Airlines / SATA Air Açores",
+      "kind": "airline",
+      "department": "Flight reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351296209720",
+        "display": "+351 296 209 720"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.azoresairlines.pt/en/sata-group-contact-center-extends-its-support-service",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/airlines/providers/azores-airlines",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "iberia-flight-reservations-direct-number-2",
+      "name": "Iberia",
+      "kind": "airline",
+      "department": "Flight reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351211205451",
+        "display": "+351 211 205 451"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.iberia.com/pt/contato/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/airlines/providers/iberia",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "klm-flight-reservations-direct-number-3",
+      "name": "KLM",
+      "kind": "airline",
+      "department": "Flight reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351213164083",
+        "display": "+351 213 164 083"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.klm.pt/en/information/manage-booking/change-flight",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/airlines/providers/klm",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "transavia-customer-service-direct-number-2",
+      "name": "Transavia",
+      "kind": "airline",
+      "department": "Customer service · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351300506299",
+        "display": "+351 300 506 299"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.transavia.com/ajuda/pt-pt/contacto",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/airlines/providers/transavia",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "air-europa-flight-reservations-direct-number-2",
+      "name": "Air Europa",
+      "kind": "airline",
+      "department": "Flight reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351211450036",
+        "display": "+351 211 450 036"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.aireuropa.com/pt/pt/aea/.html",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/airlines/providers/air-europa",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "pestana-hotel-group-hotel-reservations-and-support-direct",
+      "name": "Pestana Hotel Group",
+      "kind": "hotel",
+      "department": "Hotel reservations and support · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351210158100",
+        "display": "+351 210 158 100"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.pestana.com/pt/apoio-cliente/contactos-gerais",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/pestana",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "altis-hotels-hotel-reservations-direct-number",
+      "name": "Altis Hotels",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351213106090",
+        "display": "+351 213 106 090"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.altishotels.com/contatos/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/altis-hotels",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "tivoli-avenida-liberdade-lisboa-guest-relations-direct",
+      "name": "Tivoli Avenida Liberdade Lisboa",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351213198900",
+        "display": "+351 213 198 900"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.tivolihotels.com/pt/tivoli-avenida-liberdade-lisboa/contacts",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/tivoli-avenida-liberdade",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "tivoli-avenida-liberdade-lisboa-hotel-reservations-direct",
+      "name": "Tivoli Avenida Liberdade Lisboa",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351300305104",
+        "display": "+351 300 305 104"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.tivolihotels.com/pt/tivoli-avenida-liberdade-lisboa/contacts",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/tivoli-avenida-liberdade",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "vila-gale-hotel-reservations-and-support-direct-number",
+      "name": "Vila Galé",
+      "kind": "hotel",
+      "department": "Hotel reservations and support · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351210520000",
+        "display": "+351 210 520 000"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.vilagale.com/pt-pt/contactos/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/vila-gale",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "porto-mare-madeira-guest-relations-direct-number",
+      "name": "Porto Mare, Madeira",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351291703700",
+        "display": "+351 291 703 700"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.portobay.com/pt/hoteis/hoteis-madeira/porto-mare/contactos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/porto-mare",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "porto-mare-madeira-hotel-reservations-direct-number",
+      "name": "Porto Mare, Madeira",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351291708760",
+        "display": "+351 291 708 760"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.portobay.com/pt/hoteis/hoteis-madeira/porto-mare/contactos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/porto-mare",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "mythic-sana-downtown-suites-lisboa-guest-relations-direct",
+      "name": "MYTHIC SANA Downtown Suites, Lisboa",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351219012960",
+        "display": "+351 219 012 960"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.sanahotels.com/en/contact-center/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/mythic-sana-downtown-suites",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "mythic-sana-downtown-suites-lisboa-hotel-reservations-direct",
+      "name": "MYTHIC SANA Downtown Suites, Lisboa",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351219012961",
+        "display": "+351 219 012 961"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.sanahotels.com/en/contact-center/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/mythic-sana-downtown-suites",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "vila-vita-parc-algarve-hotel-reservations-direct-number",
+      "name": "Vila Vita Parc, Algarve",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351282310161",
+        "display": "+351 282 310 161"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://vilavitaparc.com/de/ueber-uns",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/vila-vita-parc",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "vila-vita-parc-algarve-guest-relations-direct-number",
+      "name": "Vila Vita Parc, Algarve",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351282310100",
+        "display": "+351 282 310 100"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://vilavitaparc.com/de/ueber-uns",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/vila-vita-parc",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hf-ipanema-park-porto-guest-relations-direct-number",
+      "name": "HF Ipanema Park, Porto",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351225322121",
+        "display": "+351 225 322 121"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://hfhotels.hfhotels.com/de/hotels-de/hf-ipanema-park-de",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/hf-ipanema-park",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hf-ipanema-park-porto-hotel-reservations-direct-number",
+      "name": "HF Ipanema Park, Porto",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351226194100",
+        "display": "+351 226 194 100"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://hfhotels.hfhotels.com/de/hotels-de/hf-ipanema-park-de",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/hf-ipanema-park",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "turim-hotels-porto-hotel-reservations-direct-number",
+      "name": "TURIM Hotels, Porto",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351300528059",
+        "display": "+351 300 528 059"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://turim-hotels.com/en/hoteis-porto-en/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/turim-porto",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "les-suites-at-the-cliff-bay-madeira-guest-relations-direct",
+      "name": "Les Suites at The Cliff Bay, Madeira",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351291707770",
+        "display": "+351 291 707 770"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.portobay.com/pt/hoteis/hoteis-madeira/les-suites-at-the-cliff-bay/contactos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/hotels/providers/les-suites-at-the-cliff-bay",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "avis-portugal-after-rental-customer-service-direct-number",
+      "name": "Avis Portugal",
+      "kind": "car-rental",
+      "department": "After-rental customer service · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351217547825",
+        "display": "+351 217 547 825"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.avisworld.com/avisonline/pt/avis.nsf/c/siteservice%2Ccontactos_e_ajuda",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/avis",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "budget-aeroporto-de-lisboa-reservations-rental-and-roadside",
+      "name": "Budget, Aeroporto de Lisboa",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351218435550",
+        "display": "+351 218 435 550"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.budget.com/en/locations/pt/lisbon/lis",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/budget-lisbon-airport",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "europcar-aeroporto-de-lisboa-reservations-rental-and",
+      "name": "Europcar, Aeroporto de Lisboa",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351218401176",
+        "display": "+351 218 401 176"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.europcar.pt/pt-pt/places/aluguer-de-carros-portugal/lisboa/lisboa-aeroporto",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/europcar-lisbon-airport",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "sixt-portugal-car-rental-reservations-direct-number",
+      "name": "SIXT Portugal",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351255788199",
+        "display": "+351 255 788 199"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.sixt.pt/pages/contactos/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/sixt",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hertz-portugal-car-rental-reservations-direct-number",
+      "name": "Hertz Portugal",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351219426385",
+        "display": "+351 219 426 385"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.hertz.pt/rentacar/templates/integrated/customersupport/hTRUCountrySelectTile.jsp",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/hertz",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hertz-portugal-roadside-assistance-direct-number",
+      "name": "Hertz Portugal",
+      "kind": "car-rental",
+      "department": "Roadside assistance · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351219429114",
+        "display": "+351 219 429 114"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.hertz.pt/rentacar/templates/integrated/customersupport/hTRUCountrySelectTile.jsp",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/hertz",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "guerin-car-rental-reservations-direct-number",
+      "name": "Guerin",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351210100200",
+        "display": "+351 210 100 200"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.guerin.pt/en/contacts/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/guerin",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "centauro-rent-a-car-roadside-assistance-direct-number",
+      "name": "Centauro Rent a Car",
+      "kind": "car-rental",
+      "department": "Roadside assistance · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351220280365",
+        "display": "+351 220 280 365"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.centauro.net/pt/ajuda-acerca-do-aluguer-de-carros/assistencia-24-horas/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/centauro",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "drive-on-holidays-car-rental-reservations-direct-number",
+      "name": "Drive on Holidays",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351212697488",
+        "display": "+351 212 697 488"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.driveonholidays.com/pt/contactos",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/drive-on-holidays",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "rentauto-quarteira-reservations-rental-and-roadside-support",
+      "name": "Rentauto, Quarteira",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351289310100",
+        "display": "+351 289 310 100"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://rentauto.pt/contactos/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/rentauto",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "drivalia-portugal-car-rental-reservations-direct-number",
+      "name": "Drivalia Portugal",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351217818290",
+        "display": "+351 217 818 290"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.drivalia.pt/pt/reservar/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/drivalia",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "enterprise-rent-a-car-aeroporto-de-lisboa-reservations",
+      "name": "Enterprise Rent-A-Car, Aeroporto de Lisboa",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Direct number",
+      "country": "PT",
+      "status": "listed",
+      "phone": {
+        "e164": "+351218486191",
+        "display": "+351 218 486 191"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.enterprise.com/en/car-rental-locations/pt/lisbon-international-airport-lp01.html",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/pt/car-rentals/providers/enterprise-lisbon-airport",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "op-pohjola-everyday-banking-shared-cost-number",
+      "name": "OP Pohjola",
+      "kind": "bank",
+      "department": "Everyday banking · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+3581000500",
+        "display": "+358 100 0500"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.op.fi/en/private-customers/customer-service/contact-us",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/op",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "nordea-finland-everyday-banking-shared-cost-number",
+      "name": "Nordea Finland",
+      "kind": "bank",
+      "department": "Everyday banking · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35820070000",
+        "display": "+358 200 70 000"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.nordea.fi/en/personal/get-help/contact-information-personal-customers.html",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/nordea",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "danske-bank-finland-everyday-banking-shared-cost-number",
+      "name": "Danske Bank Finland",
+      "kind": "bank",
+      "department": "Everyday banking · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+3582002590",
+        "display": "+358 200 2590"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://danskebank.fi/en/for-you/customer-service?section=cards",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/danske-bank",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "s-pankki-everyday-banking-shared-cost-number",
+      "name": "S-Pankki",
+      "kind": "bank",
+      "department": "Everyday banking · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35810765800",
+        "display": "+358 10 76 5800"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.s-pankki.fi/fi/toimipaikat/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/s-pankki",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "saastopankki-everyday-banking-shared-cost-number",
+      "name": "Säästöpankki",
+      "kind": "bank",
+      "department": "Everyday banking · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+3581005252",
+        "display": "+358 100 5252"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.saastopankki.fi/fi-fi/asiakaspalvelu/yhteydenottokanavat/puhelinnumerot",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/saastopankki",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "aktia-bank-everyday-banking-shared-cost-number",
+      "name": "Aktia Bank",
+      "kind": "bank",
+      "department": "Everyday banking · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35810247010",
+        "display": "+358 10 247 010"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.aktia.fi/fi/toimipisteet/paakaupunkiseutu/aktia-espoo",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/aktia",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "alandsbanken-everyday-banking-shared-cost-number",
+      "name": "Ålandsbanken",
+      "kind": "bank",
+      "department": "Everyday banking · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358204292910",
+        "display": "+358 204 292 910"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://online.alandsbanken.fi/ebank/messagecentral/initShowMessage.do?language=2&messageId=gen_faq&popup=true",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/alandsbanken",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "oma-savings-bank-everyday-banking-shared-cost-number",
+      "name": "Oma Savings Bank",
+      "kind": "bank",
+      "department": "Everyday banking · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358207640600",
+        "display": "+358 20 764 0600"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.omasp.fi/en/contact",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/omasp",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "pop-pankki-everyday-banking-shared-cost-number",
+      "name": "POP Pankki",
+      "kind": "bank",
+      "department": "Everyday banking · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358102484700",
+        "display": "+358 10 248 4700"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.poppankki.fi/tutustu-pop-pankkiin/asiakaspalvelu",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/pop-pankki",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "pop-pankki-credit-cards-shared-cost-number",
+      "name": "POP Pankki",
+      "kind": "bank",
+      "department": "Credit cards · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358102484800",
+        "display": "+358 10 248 4800"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.poppankki.fi/tutustu-pop-pankkiin/asiakaspalvelu",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/banks/providers/pop-pankki",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "if-finland-customer-service-shared-cost-number",
+      "name": "If Finland",
+      "kind": "insurance",
+      "department": "Customer service · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35810191919",
+        "display": "+358 10 19 19 19"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.if.fi/en/private-customers/customer-service",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/if",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "if-finland-travel-insurance-assistance-shared-cost-number",
+      "name": "If Finland",
+      "kind": "insurance",
+      "department": "Travel insurance assistance · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35810191999",
+        "display": "+358 10 19 19 99"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.if.fi/en/private-customers/customer-service",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/if",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "pop-vakuutus-customer-service-shared-cost-number",
+      "name": "POP Vakuutus",
+      "kind": "insurance",
+      "department": "Customer service · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358103910391",
+        "display": "+358 10 3910 391"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.popvakuutus.fi/asiakaspalvelu",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/pop-vakuutus",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "pop-vakuutus-roadside-assistance-shared-cost-number",
+      "name": "POP Vakuutus",
+      "kind": "insurance",
+      "department": "Roadside assistance · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358103910395",
+        "display": "+358 10 3910 395"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.popvakuutus.fi/asiakaspalvelu",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/pop-vakuutus",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "turva-customer-service-shared-cost-number",
+      "name": "Turva",
+      "kind": "insurance",
+      "department": "Customer service · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35810195110",
+        "display": "+358 1019 5110"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.turva.fi/en/person/contact-us/security-and-terms-of-use/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/turva",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "fennia-private-health-plan-support-shared-cost-number",
+      "name": "Fennia",
+      "kind": "insurance",
+      "department": "Private health plan support · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358105035000",
+        "display": "+358 10 503 5000"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.fennia.fi/vahingot/sairaus-ja-tapaturma/fenniahoitaja",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/fennia",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "lahitapiola-claims-direct-number",
+      "name": "LähiTapiola",
+      "kind": "insurance",
+      "department": "Claims · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35894538000",
+        "display": "+358 9 453 8000"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.lahitapiola.fi/henkilo/asiakkaalle/vahingot-ja-korvaukset/ihmiset/tyokyvyttomyys-sairauden-tai-vamman-vuoksi/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/lahitapiola",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "aktia-henkivakuutus-individual-life-insurance-shared-cost",
+      "name": "Aktia Henkivakuutus",
+      "kind": "insurance",
+      "department": "Individual life insurance · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358102478300",
+        "display": "+358 10 247 8300"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.aktia.fi/fi/henkiloasiakkaat/vakuutukset/yhteystiedot",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/aktia-life",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "mandatum-individual-life-insurance-shared-cost-number",
+      "name": "Mandatum",
+      "kind": "insurance",
+      "department": "Individual life insurance · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35820031100",
+        "display": "+358 200 31100"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.mandatum.fi/en/customer-service/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/mandatum",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "pohjola-insurance-travel-insurance-assistance-shared-cost",
+      "name": "Pohjola Insurance",
+      "kind": "insurance",
+      "department": "Travel insurance assistance · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358102530011",
+        "display": "+358 10 253 0011"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.op.fi/henkiloasiakkaat/vakuutukset/henkilovakuutus/matkavakuutus/matkahatapalvelu",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/pohjola",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "aig-finland-customer-service-shared-cost-number",
+      "name": "AIG Finland",
+      "kind": "insurance",
+      "department": "Customer service · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35820303456",
+        "display": "+358 203 03456"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.aig.fi/en/home/contact-us",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/insurance/providers/aig",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "finnair-accessibility-assistance-direct-number",
+      "name": "Finnair",
+      "kind": "airline",
+      "department": "Accessibility assistance · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+35898180800",
+        "display": "+358 9 818 0800"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.finnair.com/fi-fi/asiakaspalvelu-ja-yhteystiedot",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/airlines/providers/finnair",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "norwegian-customer-service-direct-number",
+      "name": "Norwegian",
+      "kind": "airline",
+      "department": "Customer service · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358923101600",
+        "display": "+358 9 231 01 600"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.norwegian.com/de/kontakt/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/airlines/providers/norwegian",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "british-airways-flight-reservations-english-direct-number",
+      "name": "British Airways",
+      "kind": "airline",
+      "department": "Flight reservations · English · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358969379538",
+        "display": "+358 9 693 79538"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.britishairways.com/content/en/fi/information/help-and-contacts/contact-us",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/airlines/providers/british-airways",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "original-sokos-hotel-vaakuna-helsinki-guest-relations-shared",
+      "name": "Original Sokos Hotel Vaakuna, Helsinki",
+      "kind": "hotel",
+      "department": "Guest relations · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358201234610",
+        "display": "+358 20 1234 610"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.sokoshotels.fi/en/hotels/helsinki/original-sokos-hotel-vaakuna",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/sokos-vaakuna-helsinki",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "solo-sokos-hotel-torni-tampere-guest-relations-shared-cost",
+      "name": "Solo Sokos Hotel Torni Tampere",
+      "kind": "hotel",
+      "department": "Guest relations · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358201234634",
+        "display": "+358 20 1234 634"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.sokoshotels.fi/fi/hotellit/tampere/solo-sokos-hotel-torni-tampere",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/sokos-torni-tampere",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hotel-kamp-helsinki-guest-relations-direct-number",
+      "name": "Hotel Kämp, Helsinki",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+3589576111",
+        "display": "+358 9 576 111"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://hotelkamp.com/contact-us",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/hotel-kamp",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hotel-kamp-helsinki-hotel-reservations-direct-number",
+      "name": "Hotel Kämp, Helsinki",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358956192701",
+        "display": "+358 9 5619 2701"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://hotelkamp.com/contact-us",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/hotel-kamp",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hotel-st-george-helsinki-guest-relations-direct-number",
+      "name": "Hotel St. George, Helsinki",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358942460011",
+        "display": "+358 9 4246 00 11"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.stgeorgehelsinki.com/hotel/contact-us",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/hotel-st-george",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hotel-st-george-helsinki-hotel-reservations-direct-number",
+      "name": "Hotel St. George, Helsinki",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358956192702",
+        "display": "+358 9 5619 2702"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.stgeorgehelsinki.com/hotel/contact-us",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/hotel-st-george",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hotel-f6-helsinki-guest-relations-direct-number",
+      "name": "Hotel F6, Helsinki",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358968999666",
+        "display": "+358 9 68999 666"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.hotelf6.fi/ota-yhteytta/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/hotel-f6",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "clarion-hotel-helsinki-airport-guest-relations-direct-number",
+      "name": "Clarion Hotel Helsinki Airport",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358942415610",
+        "display": "+358 9 424 15610"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.strawberry.fi/hotellit/suomi/helsinki-vantaan-lentoasema/clarion-hotel-helsinki-airport/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/clarion-helsinki-airport",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "radisson-blu-plaza-hotel-helsinki-guest-relations-shared",
+      "name": "Radisson Blu Plaza Hotel, Helsinki",
+      "kind": "hotel",
+      "department": "Guest relations · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358201234703",
+        "display": "+358 20 1234 703"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.radissonhotels.com/de-de/hotels/radisson-blu-helsinki",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/radisson-blu-plaza-helsinki",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "lapland-hotels-bulevardi-helsinki-guest-relations-direct",
+      "name": "Lapland Hotels Bulevardi, Helsinki",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358925251111",
+        "display": "+358 9 2525 1111"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.laplandhotels.com/en/hotels-and-destinations/helsinki/lapland-hotels-bulevardi",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/lapland-hotels-bulevardi",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "lapland-hotels-sky-ounasvaara-rovaniemi-guest-relations",
+      "name": "Lapland Hotels Sky Ounasvaara, Rovaniemi",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358163234300",
+        "display": "+358 16 323 4300"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.laplandhotels.com/en/hotellit-ja-kohteet/rovaniemi/lapland-hotels-sky-ounasvaara",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/lapland-hotels-sky-ounasvaara",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "santa-claus-holiday-village-rovaniemi-guest-relations-direct",
+      "name": "Santa Claus Holiday Village, Rovaniemi",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358400306273",
+        "display": "+358 400 306 273"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.santaclausholidayvillage.fi/contact",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/santa-claus-holiday-village",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "arctic-treehouse-hotel-rovaniemi-guest-relations-direct",
+      "name": "Arctic TreeHouse Hotel, Rovaniemi",
+      "kind": "hotel",
+      "department": "Guest relations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358505176909",
+        "display": "+358 50 517 6909"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://arctictreehousehotel.com/about-us/contact/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/arctic-treehouse-hotel",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "arctic-treehouse-hotel-rovaniemi-hotel-reservations-direct",
+      "name": "Arctic TreeHouse Hotel, Rovaniemi",
+      "kind": "hotel",
+      "department": "Hotel reservations · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358505176943",
+        "display": "+358 50 517 6943"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://arctictreehousehotel.com/about-us/contact/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/hotels/providers/arctic-treehouse-hotel",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "avis-helsinki-airport-reservations-rental-and-roadside",
+      "name": "Avis, Helsinki Airport",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358104362244",
+        "display": "+358 10 43 62 244"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.avis.com/en/locations/eur/fi/helsinki/hel",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/avis-helsinki-airport",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "budget-helsinki-airport-reservations-rental-and-roadside",
+      "name": "Budget, Helsinki Airport",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358104362255",
+        "display": "+358 10 43 62 255"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.budget.com/en/locations/fi/vantaa/hl6",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/budget-helsinki-airport",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "hertz-finland-after-rental-customer-service-direct-number",
+      "name": "Hertz Finland",
+      "kind": "car-rental",
+      "department": "After-rental customer service · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358961500595",
+        "display": "+358 9 6150 0595"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.hertz.fi/rentacar/templates/integrated/customersupport/hTRUCountrySelectTile.jsp",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/hertz",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "sixt-finland-car-rental-reservations-shared-cost-number",
+      "name": "SIXT Finland",
+      "kind": "car-rental",
+      "department": "Car rental reservations · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358200111222",
+        "display": "+358 200 111 222"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.sixt.fi/pages/ota-yhteyttae/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/sixt",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "sixt-finland-roadside-assistance-shared-cost-number",
+      "name": "SIXT Finland",
+      "kind": "car-rental",
+      "department": "Roadside assistance · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358201122535",
+        "display": "+358 20 11 22 535"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.sixt.fi/pages/ota-yhteyttae/",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/sixt",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "europcar-helsinki-airport-reservations-rental-and-roadside",
+      "name": "Europcar, Helsinki Airport",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358403062800",
+        "display": "+358 40 306 2800"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.europcar.fi/fi-fi/p/yhteystiedot/toimipisteet",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/europcar-helsinki-airport",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "europcar-kittila-reservations-rental-and-roadside-support",
+      "name": "Europcar, Kittilä",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358403062872",
+        "display": "+358 40 306 2872"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.europcar.fi/fi-fi/p/yhteystiedot/toimipisteet",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/europcar-kittila",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "europcar-ivalo-reservations-rental-and-roadside-support",
+      "name": "Europcar, Ivalo",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Direct number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358403062875",
+        "display": "+358 40 306 2875"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.europcar.fi/fi-fi/p/yhteystiedot/toimipisteet",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/europcar-ivalo",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "enterprise-rent-a-car-helsinki-airport-reservations-rental",
+      "name": "Enterprise Rent-A-Car, Helsinki Airport",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358105252280",
+        "display": "+358 10 525 2280"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.enterprise.com/en/car-rental-locations/fi/helsinki-vantaa-intl-airport-zde1.html",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/enterprise-helsinki-airport",
+        "reachGuide": null
+      }
+    },
+    {
+      "id": "firent-helsinki-reservations-rental-and-roadside-support",
+      "name": "FiRent, Helsinki",
+      "kind": "car-rental",
+      "department": "Reservations, rental and roadside support · Shared-cost number",
+      "country": "FI",
+      "status": "listed",
+      "phone": {
+        "e164": "+358104239944",
+        "display": "+358 10 423 9944"
+      },
+      "otherNumbers": [],
+      "hours": null,
+      "officialTip": null,
+      "source": {
+        "url": "https://www.firent.fi/en/locations/car-rental-helsinki-center",
+        "checkedOn": "2026-12-19",
+        "type": "number-page"
+      },
+      "reachableFromAbroad": null,
+      "lastTestCall": null,
+      "route": null,
+      "waitOnHold": null,
+      "callLength": null,
+      "lastTestedOn": null,
+      "lastChangedOn": "2026-12-30",
+      "links": {
+        "guide": "https://pay-call.com/directory/fi/car-rentals/providers/firent-helsinki",
         "reachGuide": null
       }
     }
