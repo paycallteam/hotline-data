@@ -391,10 +391,11 @@
                     "queue",
                     "person",
                     "state",
+                    "zip",
                     "private",
                     "closed"
                   ],
-                  "description": "state: tested up to the question for the state of the caller's home, which the line needs before it connects"
+                  "description": "state: tested up to the question for the state of the caller's home, which the line needs before it connects; zip: tested up to the question for the caller's ZIP code"
                 },
                 "confirmedOn": {
                   "type": "array",
